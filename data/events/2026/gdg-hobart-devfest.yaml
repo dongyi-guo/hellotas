@@ -71,4 +71,4 @@ linkedin_posts:
       zh: "GDG Hobart 对当晚的回顾：Kartik Arora 带来用 Android Studio 中的 Gemini 更快开发 Android 应用的实操工作坊，Cynthia Wilanda 讲解如何把 Google Analytics 和 Play Console 数据做成 Looker Studio 仪表板。帖子感谢 UTAS 提供场地，感谢组织团队和志愿者，也感谢参与者的提问。"
       ne: "रातबारे GDG Hobart को समीक्षा: Android Studio मा Gemini प्रयोग गरेर Android एप छिटो बनाउने Kartik Arora को व्यावहारिक कार्यशाला, र Google Analytics तथा Play Console को डेटालाई Looker Studio ड्यासबोर्डमा बदल्ने Cynthia Wilanda को मास्टरक्लास। पोस्टले ठाउँका लागि UTAS, आयोजक टोली र स्वयंसेवक, र प्रश्न सोध्ने सहभागीहरूलाई धन्यवाद दिन्छ।"
     url: "https://www.linkedin.com/posts/gdghobart-devfest2026-googledevelopergroups-ugcPost-7529178573643919361-p7s5/"
-weight: 0
+weight: -1
