@@ -204,7 +204,7 @@
     {{ range $g, $group := . }}
     <section class="award-group" data-rail aria-labelledby="award-group-{{ $g }}">
       <div class="award-group-head">
-        <h3 class="award-group-title" id="award-group-{{ $g }}">{{ with .icon }}<span class="award-group-icon" aria-hidden="true">{{ . }}</span>{{ end }}<span>{{ .title }}</span><span class="award-group-count">{{ len .items }}</span></h3>
+        <h3 class="award-group-title" id="award-group-{{ $g }}"><span>{{ .title }}</span><span class="award-group-count">{{ len .items }}</span></h3>
         <div class="rail-nav" hidden>
           <button type="button" class="rail-btn rail-prev" aria-label="{{ i18n "railPrev" }}">‹</button>
           <button type="button" class="rail-btn rail-next" aria-label="{{ i18n "railNext" }}">›</button>
