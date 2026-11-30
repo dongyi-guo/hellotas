@@ -132,7 +132,7 @@
       {{ else }}
       {{/* 4+ people, or 2-3 when someone posted more than once: reader view, one face per person (with a badge
            saying how many posts), one person at a time; without JS every post shows stacked */}}
-      <div class="lp-reader" data-reader>
+      <div class="lp-reader{{ if $repeat }} lp-reader--series{{ end }}" data-reader>
         <div class="lp-tabs">
           <div class="lp-tablist" role="tablist" aria-label="{{ $.Params.linkedin_heading | default (i18n "whatStudentsSaid") }}">
             {{ range $i, $person := $people }}
@@ -150,11 +150,14 @@
             <button type="button" class="lp-next" aria-label="{{ i18n "personNext" }}">›</button>
           </div>
         </div>
-        {{ range $i, $person := $people }}
-        <div class="lp-panel" role="tabpanel" id="lp-post-{{ $i }}" aria-labelledby="lp-tab-{{ $i }}">
-          {{ partial "linkedin-person.html" (dict "person" $person "page" $) }}
+        {{/* All posts share one spot, as tall as the tallest, so the page below never jumps (initReader) */}}
+        <div class="lp-stage">
+          {{ range $i, $person := $people }}
+          <div class="lp-panel" role="tabpanel" id="lp-post-{{ $i }}" aria-labelledby="lp-tab-{{ $i }}">
+            {{ partial "linkedin-person.html" (dict "person" $person "page" $) }}
+          </div>
+          {{ end }}
         </div>
-        {{ end }}
       </div>
       {{ end }}
       {{ else }}
