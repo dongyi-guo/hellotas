@@ -17,13 +17,21 @@
 {{- $years := slice -}}
 {{- range $past }}{{ if not (in $years .Date.Year) }}{{ $years = $years | append .Date.Year }}{{ end }}{{ end -}}
 
+{{- /* Slides in under the header once the title has scrolled away, as on event pages (initSubbar in carousel.js) */ -}}
+<div class="event-subbar" data-subbar aria-hidden="true">
+  <div class="container event-subbar-inner">
+    <a href="{{ "events/" | relLangURL }}" class="event-subbar-back" tabindex="-1">{{ i18n "backToEvents" }}</a>
+    <button type="button" class="event-subbar-title gdg-subbar-title" tabindex="-1" title="{{ i18n "backToTop" }}"><img src="{{ "images/events/2026/gdg-hobart-ai-agents/linkedin-gdg-hobart-avatar.jpg" | relURL }}" alt="" width="24" height="24">{{ .Title }}</button>
+  </div>
+</div>
+
 <section class="hero-section gdg-hero">
   <div class="container">
     <a class="gdg-back" href="{{ "events/" | relLangURL }}">{{ i18n "backToEvents" }}</a>
     <div class="gdg-hero-row">
       <img class="gdg-hero-logo" src="{{ "images/events/2026/gdg-hobart-ai-agents/linkedin-gdg-hobart-avatar.jpg" | relURL }}" alt="" width="88" height="88">
       <div>
-        <h1>{{ .Title }}</h1>
+        <h1 data-subbar-anchor>{{ .Title }}</h1>
         <p class="hero-sub">{{ i18n "gdgLead" }}</p>
       </div>
     </div>

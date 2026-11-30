@@ -5662,6 +5662,8 @@ button[aria-busy="true"] { opacity: 0.6; cursor: progress; }
 /* ===== GDG Hobart events (layouts/events/gdg-hobart.html, partials/gdg-past.html, issue #109) ===== */
 .gdg-back { display: inline-block; margin-bottom: 18px; font-size: 14px; color: var(--text-mid); }
 .gdg-back:hover { color: var(--brand); }
+.gdg-subbar-title { display: inline-flex; align-items: center; gap: 8px; }
+.gdg-subbar-title img { width: 24px; height: 24px; flex: none; border-radius: 50%; background: #FFFFFF; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12); }
 .gdg-hero-row { display: flex; align-items: center; gap: 24px; }
 .gdg-hero-row h1 { margin-bottom: 10px; }
 .gdg-hero-row .hero-sub { margin-bottom: 0; }
