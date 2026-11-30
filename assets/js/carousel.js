@@ -1,4 +1,4 @@
-// Site scripts: mobile menu, image carousels, the TUSA event tabs, LinkedIn reader view and post series, events filter and search, event sub-bar, copy-link buttons,
+// Site scripts: mobile menu, image carousels, the TUSA event tabs, LinkedIn reader view and post series, cards / list switches, events filter and search, event sub-bar, copy-link buttons,
 // the photo viewer, sliding toggle pills and animated in-page changes.
 // Sliding is plain CSS scroll-snap, so swiping and scrolling still work if this file fails to load.
 (function () {
@@ -52,6 +52,30 @@
     requestAnimationFrame(function () { group.classList.add('seg-animate'); }); // no slide-in on first paint
     new MutationObserver(place).observe(group, { subtree: true, attributes: true, attributeFilter: ['aria-pressed'] });
     if (window.ResizeObserver) new ResizeObserver(place).observe(group);
+  }
+
+  // Cards / List switch on a section ([data-switch="storage key"]): buttons [data-switch-to="cards"|"list"] show the
+  // matching [data-switch-view] blocks and hide the others; the choice is remembered on this device. Without this
+  // script the views the HTML leaves visible stay as they are (cards on the GDG Hobart page).
+  function initSwitch(section) {
+    var key = section.getAttribute('data-switch');
+    var buttons = section.querySelectorAll('[data-switch-to]');
+    var views = section.querySelectorAll('[data-switch-view]');
+    function set(value) {
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-switch-to') === value ? 'true' : 'false'); });
+      views.forEach(function (v) { v.hidden = v.getAttribute('data-switch-view') !== value; });
+    }
+    var start = null;
+    try { start = localStorage.getItem(key); } catch (err) { /* private mode */ }
+    if (start === 'list' || start === 'cards') set(start);
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var value = b.getAttribute('data-switch-to');
+        if (b.getAttribute('aria-pressed') === 'true') return;
+        transition(function () { set(value); });
+        try { localStorage.setItem(key, value); } catch (err) { /* private mode */ }
+      });
+    });
   }
 
   // Auto-advance ring, shared by the photo carousels and the Happening page (window.siteAutoAdvance).
@@ -1067,6 +1091,7 @@
   document.querySelectorAll('[data-subbar]').forEach(initSubbar);
   document.querySelectorAll('[data-series]').forEach(initSeries);
   document.querySelectorAll('[data-reader]').forEach(initReader);
+  document.querySelectorAll('[data-switch]').forEach(initSwitch);
   initLightbox();
   // After the deferred page scripts (happening.js builds its calendar toggle) have run
   document.addEventListener('DOMContentLoaded', function () {

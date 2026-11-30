@@ -6,6 +6,13 @@ start: "2026-11-19T17:15:00+11:00"
 end: "2026-11-19T18:45:00+11:00"
 type: "workshop"
 topics: [ai, networking]
+host: "GDG Hobart"
+speakers:
+  - name: "Kartik Arora"
+    role: { en: "Lead Engineer, Bilue", zh: "Bilue 首席工程师", ne: "Bilue का प्रमुख इन्जिनियर" }
+  - name: "Cynthia Wilanda"
+    role: { en: "Digital Analytics Lead, MyState", zh: "MyState 数字分析负责人", ne: "MyState का डिजिटल एनालिटिक्स प्रमुख" }
+organisers: ["Roshani Ghimire"]
 location:
   en: "Room 132, Centenary Building, UTAS Sandy Bay"
   zh: "UTAS Sandy Bay校区Centenary Building 132室"

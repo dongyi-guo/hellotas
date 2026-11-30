@@ -86,6 +86,30 @@
     </li>
     {{ end }}
   </ul>
+  {{- /* A creator's other channels (elsewhere), in a section of their own */ -}}
+  {{ range . }}{{ $who := . }}{{ with .elsewhere }}
+  <section class="yt-more" aria-label="{{ i18n "funFitnessElsewhere" (dict "name" $who.name) }}">
+    <div class="yt-more-head">
+      <img class="yt-more-avatar" src="{{ strings.TrimPrefix "/" $who.avatar | relURL }}" alt="" width="48" height="48" loading="lazy">
+      <div>
+        <h4 class="yt-more-title">{{ i18n "funFitnessElsewhere" (dict "name" $who.name) }}</h4>
+        <p class="yt-more-sub">{{ i18n "funFitnessElsewhereSub" }}</p>
+      </div>
+    </div>
+    <ul class="yt-more-grid">
+      {{ range . }}
+      <li>
+        <a class="yt-platform yt-platform--{{ .icon }}" href="{{ .href }}" target="_blank" rel="noopener">
+          <span class="yt-platform-icon">{{ partial "channel-icon.html" .icon }}</span>
+          <span class="yt-platform-name">{{ .name }} <span aria-hidden="true">↗</span></span>
+          <span class="yt-platform-handle">{{ .handle }}</span>
+          <span class="yt-platform-text">{{ .text }}</span>
+        </a>
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}{{ end }}
   {{ end }}
   {{ with $it.showcase }}
   <div class="ff-showcase">

@@ -27,6 +27,7 @@
     {{ with $facts.location }}<p class="event-detail-meta">{{ . }}</p>{{ end }}
     {{ with $facts.when }}<p class="event-detail-meta">{{ . }}</p>{{ end }}
     {{ end }}
+    {{ partial "event-people.html" (dict "speakers" .Params.speakers "organisers" .Params.organisers "host" .Params.host) }}
 
     {{ $photos := slice }}
     {{ with .Params.image }}{{ $photos = $photos | append . }}{{ end }}

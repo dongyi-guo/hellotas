@@ -6,6 +6,13 @@ start: "2026-03-05T17:15:00+11:00"
 end: "2026-03-05T18:45:00+11:00"
 type: "meetup"
 topics: [careers, networking]
+host: "GDG Hobart"
+speakers:
+  - name: "Thiébaud Weksteen"
+    role: { en: "Senior Security Engineer, Google", zh: "Google 高级安全工程师", ne: "Google का वरिष्ठ सुरक्षा इन्जिनियर" }
+  - name: "Yash Mehta"
+    role: { en: "Google Developer Expert, Senior Consultant at Vivanti", zh: "Google Developer Expert，Vivanti 高级顾问", ne: "Google Developer Expert, Vivanti का वरिष्ठ परामर्शदाता" }
+organisers: ["Roshani Ghimire"]
 location: "Room 132, Centenary Building, UTAS Sandy Bay"
 cost:
   en: "Free"

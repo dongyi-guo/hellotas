@@ -6,6 +6,13 @@ start: "2026-07-30T17:15:00+10:00"
 end: "2026-07-30T18:45:00+10:00"
 type: "meetup"
 topics: [networking, ai]
+host: "GDG Hobart"
+speakers:
+  - name: "Brodie Farrell-Oates"
+    role: { en: "Web Developer, Australian Antarctic Division", zh: "Australian Antarctic Division 网页开发者", ne: "Australian Antarctic Division का वेब डेभलपर" }
+  - name: "Yuba Raj Panta"
+    role: { en: "Senior SRE/DevOps Engineer, PageUp", zh: "PageUp 高级 SRE/DevOps 工程师", ne: "PageUp का वरिष्ठ SRE/DevOps इन्जिनियर" }
+organisers: ["Roshani Ghimire"]
 location: "Room 132, Centenary Building, UTAS Sandy Bay"
 cost:
   en: "RSVP via GDG Hobart"

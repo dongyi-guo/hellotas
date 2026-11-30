@@ -1,0 +1,51 @@
+title:
+  en: "GDG Hobart: How to Land a Job in the Tech Industry as a Recent Graduate"
+  zh: "GDG Hobart：应届毕业生如何进入科技行业"
+  ne: "GDG Hobart: नयाँ स्नातकले प्रविधि क्षेत्रमा जागिर कसरी पाउने"
+start: "2025-02-20T17:30:00+11:00"
+end: "2025-02-20T19:00:00+11:00"
+type: "forum"
+topics: [careers, networking]
+host: "GDG Hobart"
+speakers:
+  - name: "Chunnian Jiang"
+    role: { en: "Business Analyst, Aurora Energy", zh: "Aurora Energy 业务分析师", ne: "Aurora Energy का बिजनेस एनालिस्ट" }
+  - name: "Sandip Adhikari"
+    role: { en: "ICT Officer, Department of Treasury and Finance Tasmania", zh: "Department of Treasury and Finance Tasmania ICT 专员", ne: "Department of Treasury and Finance Tasmania का ICT अधिकृत" }
+organisers: ["Roshani Ghimire", "Ruby Shilpakar", "Sachin Kharel"]
+location:
+  en: "Centenary Building, UTAS Sandy Bay"
+  zh: "UTAS Sandy Bay校区Centenary Building"
+  ne: "Centenary Building, UTAS स्यान्डी बे"
+cost:
+  en: "Free"
+  zh: "免费"
+  ne: "निःशुल्क"
+eligibility:
+  en: "Open to students and recent graduates"
+  zh: "面向在校学生和应届毕业生"
+  ne: "विद्यार्थी र भर्खरै स्नातक गरेकाहरूका लागि खुला"
+summary:
+  en: "A GDG Hobart panel at UTAS where two UTAS alumni, now at Aurora Energy and the Department of Treasury and Finance, shared how they moved from study into Tasmanian tech jobs."
+  zh: "GDG Hobart 在 UTAS 举办的座谈会：两位分别就职于 Aurora Energy 和 Department of Treasury and Finance 的 UTAS 校友，分享了他们如何从学业走进塔斯马尼亚的科技岗位。"
+  ne: "UTAS मा GDG Hobart को प्यानल छलफल, जहाँ अहिले Aurora Energy र Department of Treasury and Finance मा काम गर्ने UTAS का दुई पूर्वविद्यार्थीले पढाइबाट तस्मानियाको प्रविधि जागिरसम्म कसरी पुगे भनेर सुनाए।"
+image: "/images/events/2025/gdg-hobart-land-a-tech-job/gdg-hobart-banner.jpg"
+about:
+  en:
+    - "GDG Hobart held How to Land a Job in the Tech Industry as a Recent Graduate on Thursday 20 February 2025, from 5:30 PM to 7:00 PM, at the Centenary Building on the University of Tasmania's Sandy Bay campus."
+    - "The panel featured two UTAS alumni who made the move into the tech workforce: Chunnian Jiang, Business Analyst at Aurora Energy, and Sandip Adhikari, ICT Officer at the Department of Treasury and Finance (Tasmania). Roshani Ghimire moderated, with Ruby Shilpakar and Sachin Kharel hosting."
+    - "The panellists talked about their own journeys, the challenges they faced and how to stand out in a competitive job market, from building a resume to getting through interviews and the first months of a career. Light refreshments gave everyone time to meet the panel and each other afterwards."
+    - "For UTAS ICT students about to graduate, it was straight advice from people who were in the same seats not long ago."
+  zh:
+    - "GDG Hobart 于 2025 年 2 月 20 日（星期四）下午 5:30 至 7:00，在 University of Tasmania Sandy Bay 校区 Centenary Building 举办了 How to Land a Job in the Tech Industry as a Recent Graduate。"
+    - "座谈会邀请了两位成功进入科技行业的 UTAS 校友：Aurora Energy 业务分析师 Chunnian Jiang，以及 Department of Treasury and Finance（Tasmania）ICT 专员 Sandip Adhikari。Roshani Ghimire 担任主持，Ruby Shilpakar 和 Sachin Kharel 负责接待。"
+    - "两位嘉宾分享了自己的经历、遇到的挑战，以及如何在竞争激烈的求职市场中脱颖而出，从写简历、准备面试到职业生涯的头几个月。活动结束后还有茶点，大家可以和嘉宾以及彼此交流。"
+    - "对即将毕业的 UTAS ICT 学生来说，这是来自不久前还和他们坐在同一间教室里的人的直接建议。"
+  ne:
+    - "GDG Hobart ले बिहीबार 20 फेब्रुअरी 2025, साँझ 5:30 देखि 7:00 सम्म University of Tasmania को स्यान्डी बे क्याम्पसको Centenary Building मा How to Land a Job in the Tech Industry as a Recent Graduate आयोजना गर्‍यो।"
+    - "प्यानलमा प्रविधि क्षेत्रमा प्रवेश गरिसकेका UTAS का दुई पूर्वविद्यार्थी थिए: Aurora Energy का बिजनेस एनालिस्ट Chunnian Jiang र Department of Treasury and Finance (Tasmania) का ICT अधिकृत Sandip Adhikari। Roshani Ghimire ले सञ्चालन गर्नुभयो, र Ruby Shilpakar तथा Sachin Kharel आयोजकको भूमिकामा हुनुहुन्थ्यो।"
+    - "प्यानलिस्टहरूले आफ्नो यात्रा, भोगेका चुनौती, र रेजुमे बनाउनेदेखि अन्तर्वार्ता र करियरका सुरुका महिनासम्म प्रतिस्पर्धी जागिर बजारमा कसरी फरक देखिने भन्नेबारे कुरा गरे। पछि हल्का खाजासँगै सबैले प्यानल र एकअर्कालाई भेट्ने मौका पाए।"
+    - "स्नातक हुन लागेका UTAS का ICT विद्यार्थीहरूका लागि यो केही समयअघि उनीहरूकै ठाउँमा बसेका मानिसहरूबाट पाएको सीधा सल्लाह थियो।"
+references:
+  - title: "GDG Hobart – Official Event Listing"
+    url: "https://gdg.community.dev/events/details/google-gdg-hobart-presents-how-to-land-a-job-in-the-tech-industry-as-a-recent-graduate/"

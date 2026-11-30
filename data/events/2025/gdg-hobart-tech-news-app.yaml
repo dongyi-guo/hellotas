@@ -1,0 +1,56 @@
+title:
+  en: "GDG Hobart: Build with AI – Build Your Own Tech News TL;DR App"
+  zh: "GDG Hobart：用 AI 构建——做一个属于你的科技新闻摘要应用"
+  ne: "GDG Hobart: AI सँग निर्माण – आफ्नै प्रविधि समाचार सारांश (TL;DR) एप बनाउनुहोस्"
+start: "2025-04-10T17:30:00+10:00"
+end: "2025-04-10T20:00:00+10:00"
+type: "workshop"
+topics: [ai, development]
+host: "GDG Hobart"
+speakers:
+  - name: "Lovee Jain"
+    role: { en: "Senior Software Engineer, Prezzee", zh: "Prezzee 高级软件工程师", ne: "Prezzee का वरिष्ठ सफ्टवेयर इन्जिनियर" }
+location:
+  en: "Centenary Building, UTAS Sandy Bay"
+  zh: "UTAS Sandy Bay校区Centenary Building"
+  ne: "Centenary Building, UTAS स्यान्डी बे"
+cost:
+  en: "Free"
+  zh: "免费"
+  ne: "निःशुल्क"
+eligibility:
+  en: "Open to students, developers and anyone who wants to build with cloud tools"
+  zh: "面向学生、开发者以及所有想用云工具动手做项目的人"
+  ne: "विद्यार्थी, डेभलपर र क्लाउड उपकरणले केही बनाउन चाहने सबैका लागि खुला"
+summary:
+  en: "A hands-on Build with AI workshop at UTAS: Lovee Jain showed how to build a tech news summary app with Node.js and Google Search grounding, run it on Cloud Run and email a daily digest."
+  zh: "在 UTAS 举办的 Build with AI 实操工作坊：Lovee Jain 演示如何用 Node.js 和 Google 搜索增强做一个科技新闻摘要应用，部署到 Cloud Run，并每天发送邮件摘要。"
+  ne: "UTAS मा Build with AI व्यावहारिक कार्यशाला: Lovee Jain ले Node.js र Google Search grounding ले प्रविधि समाचार सारांश एप बनाउने, Cloud Run मा चलाउने र दैनिक इमेल सारांश पठाउने तरिका देखाउनुभयो।"
+image: "/images/events/2025/gdg-hobart-tech-news-app/gdg-hobart-2.jpg"
+gallery:
+  - "/images/events/2025/gdg-hobart-tech-news-app/gdg-hobart-6.jpg"
+  - "/images/events/2025/gdg-hobart-tech-news-app/gdg-hobart-3.jpg"
+  - "/images/events/2025/gdg-hobart-tech-news-app/gdg-hobart-4.jpg"
+  - "/images/events/2025/gdg-hobart-tech-news-app/gdg-hobart-5.jpg"
+  - "/images/events/2025/gdg-hobart-tech-news-app/gdg-hobart-8.jpg"
+  - "/images/events/2025/gdg-hobart-tech-news-app/gdg-hobart-7.jpg"
+  - "/images/events/2025/gdg-hobart-tech-news-app/gdg-hobart-1.jpg"
+about:
+  en:
+    - "GDG Hobart ran Build with AI: Build Your Own Tech News TL;DR App on Thursday 10 April 2025, from 5:30 PM to 8:00 PM, at the Centenary Building on the University of Tasmania's Sandy Bay campus. It was part of Google's Build with AI season of workshops, and RSVPs were capped at 60 to fit the room."
+    - "Lovee Jain, Senior Software Engineer at Prezzee, led attendees through building their own TL;DR (too long; didn't read) tech news app. They created an API in Node.js that uses Google Cloud's Grounding with Google Search to fetch and summarise the latest tech news, then deployed it on Cloud Run so it works from anywhere."
+    - "To finish, they set up a daily email digest with Google Cloud's no-code Application Integration, so curated tech news arrives in their inbox without any extra work."
+    - "For UTAS ICT students, it was a full evening of hands-on API building, cloud deployment and automation, ending with a working app they could keep using."
+  zh:
+    - "GDG Hobart 于 2025 年 4 月 10 日（星期四）下午 5:30 至 8:00，在 University of Tasmania Sandy Bay 校区 Centenary Building 举办了 Build with AI: Build Your Own Tech News TL;DR App。这是 Google Build with AI 系列工作坊的一部分，因场地限制，报名上限为 60 人。"
+    - "Prezzee 高级软件工程师 Lovee Jain 带领大家动手做一个属于自己的 TL;DR（太长不看）科技新闻应用。参与者用 Node.js 搭建 API，借助 Google Cloud 的 Grounding with Google Search 获取并总结最新科技新闻，再部署到 Cloud Run，随时随地都能使用。"
+    - "最后，大家用 Google Cloud 的无代码 Application Integration 设置了每日邮件摘要，精选的科技新闻会自动送到邮箱。"
+    - "对 UTAS ICT 学生来说，这是一整晚动手实践 API 开发、云端部署和自动化的机会，结束时还能带走一个可以继续使用的应用。"
+  ne:
+    - "GDG Hobart ले बिहीबार 10 अप्रिल 2025, साँझ 5:30 देखि 8:00 सम्म University of Tasmania को स्यान्डी बे क्याम्पसको Centenary Building मा Build with AI: Build Your Own Tech News TL;DR App चलायो। यो Google को Build with AI कार्यशाला शृङ्खलाको भाग थियो, र कोठा अनुसार RSVP 60 मा सीमित थियो।"
+    - "Prezzee का वरिष्ठ सफ्टवेयर इन्जिनियर Lovee Jain ले सहभागीहरूलाई आफ्नै TL;DR (धेरै लामो भयो, पढिएन) प्रविधि समाचार एप बनाउन लगाउनुभयो। उनीहरूले Node.js मा API बनाए, जसले Google Cloud को Grounding with Google Search प्रयोग गरेर ताजा प्रविधि समाचार ल्याउँछ र सारांश बनाउँछ, अनि जहाँबाट पनि चल्ने गरी Cloud Run मा राखे।"
+    - "अन्त्यमा, उनीहरूले Google Cloud को कोडबिनाको Application Integration ले दैनिक इमेल सारांश मिलाए, जसले छानिएका प्रविधि समाचार आफैं इनबक्समा पुर्‍याउँछ।"
+    - "UTAS का ICT विद्यार्थीहरूका लागि यो API बनाउने, क्लाउडमा राख्ने र स्वचालन गर्ने पूरै साँझको व्यावहारिक अनुभव थियो, जुन चलिरहने एपसहित सकियो।"
+references:
+  - title: "GDG Hobart – Official Event Listing"
+    url: "https://gdg.community.dev/events/details/google-gdg-hobart-presents-build-with-ai-build-your-own-tech-news-tldr-app/"
