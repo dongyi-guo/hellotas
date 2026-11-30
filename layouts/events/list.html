@@ -102,7 +102,10 @@
   <div class="year-divider"></div>
 
   <div class="events-grid">
-    {{ range $.Pages.ByWeight }}
+    {{- /* Newest first by date; events with no date yet go last, in weight order. Pinned ones are also up top. */ -}}
+    {{ $dated := slice }}{{ $undated := slice }}
+    {{ range $.Pages.ByWeight }}{{ if eq .Params.year $year }}{{ if .Date.IsZero }}{{ $undated = $undated | append . }}{{ else }}{{ $dated = $dated | append . }}{{ end }}{{ end }}{{ end }}
+    {{ range (sort $dated "Date" "desc") | append $undated }}
     {{ if eq .Params.year $year }}
     {{ $event := . }}
     {{- /* Everything a visitor might search for: name, type and topics (kept as search words), place, date, cost, write-up and LinkedIn posts */ -}}
