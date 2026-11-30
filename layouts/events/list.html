@@ -68,6 +68,20 @@
 </section>
 {{ end }}
 
+{{- /* GDG Hobart's own events page (issue #109, layouts/events/gdg-hobart.html) */ -}}
+{{ with site.GetPage "/events/gdg-hobart" }}
+<div class="container">
+  <a class="gdg-promo" href="{{ .RelPermalink }}">
+    <img class="gdg-promo-logo" src="{{ "images/events/2026/gdg-hobart-ai-agents/linkedin-gdg-hobart-avatar.jpg" | relURL }}" alt="" width="56" height="56" loading="lazy">
+    <span class="gdg-promo-text">
+      <span class="gdg-promo-title">{{ i18n "gdgPromoTitle" }}</span>
+      <span class="gdg-promo-sub">{{ i18n "gdgPromoText" }}</span>
+    </span>
+    <span class="gdg-promo-cta">{{ i18n "gdgPromoButton" }} <span aria-hidden="true">→</span></span>
+  </a>
+</div>
+{{ end }}
+
 <section class="container" data-event-filter>
   {{- /* Years come from the events themselves, newest first */ -}}
   {{ $years := slice }}

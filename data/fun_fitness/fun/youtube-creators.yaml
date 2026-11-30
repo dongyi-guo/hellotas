@@ -1,0 +1,50 @@
+weight: 2
+title:
+  en: "UTAS Tech Creators on YouTube"
+  zh: "UTAS 科技创作者的 YouTube 频道"
+  ne: "YouTube मा UTAS का प्रविधि सर्जकहरू"
+intro:
+  - en: "Get to know our ICT lecturers beyond the classroom. From coding Discord bots to investigating haunted tech, there's always something fascinating to explore."
+    zh: "认识课堂之外的 ICT 讲师。从编写 Discord 机器人到调查“闹鬼”的科技，总有新奇有趣的内容等你探索。"
+    ne: "कक्षाकोठाबाहिर हाम्रा ICT लेक्चररहरूलाई चिन्नुहोस्। Discord बट कोड गर्नेदेखि भूत लागेको भनिने प्रविधिको खोजीसम्म, हेर्न लायक रोचक कुरा सधैं हुन्छ।"
+# One card per channel. Numbers were taken from the channels on 30 November 2026.
+#   banner  channel banner; without one the card uses the site's red tint
+#   videos  two videos: YouTube id, title, length, year
+creators:
+  - name: "Lindsay Wells"
+    href: "https://www.youtube.com/@LindsayWells"
+    avatar: "/images/fun-fitness/youtube-creators/lindsay-wells-avatar.jpg"
+    subscribers: 107
+    count: 55
+    text:
+      en: "Dr Lindsay Wells teaches games, graphics and web development in the School of ICT. The channel has Discord bots, game demos, student showcases from ICT units and videos from School of ICT events."
+      zh: "Lindsay Wells 博士在 School of ICT 教授游戏、图形和网页开发。频道里有 Discord 机器人、游戏演示、ICT 课程的学生作品展示，以及 School of ICT 活动的视频。"
+      ne: "Dr Lindsay Wells ले School of ICT मा गेम, ग्राफिक्स र वेब डेभलपमेन्ट पढाउनुहुन्छ। च्यानलमा Discord बट, गेम डेमो, ICT युनिटका विद्यार्थी प्रदर्शनी र School of ICT का कार्यक्रमका भिडियोहरू छन्।"
+    videos:
+      - id: "3r4f-KLSauQ"
+        title: "Discord for Community Building - University of Tasmania"
+        length: "5:58"
+        year: 2022
+      - id: "r3mNBUV1FFc"
+        title: "KIT307 - Computer Graphics and Animation - University of Tasmania"
+        length: "5:34"
+        year: 2025
+  - name: "Meredith Castles"
+    href: "https://www.youtube.com/@MeredithCastles"
+    avatar: "/images/fun-fitness/youtube-creators/meredith-castles-avatar.jpg"
+    banner: "/images/fun-fitness/youtube-creators/meredith-castles-banner.jpg"
+    subscribers: 439
+    count: 142
+    text:
+      en: "Dr Meredith Castles is a researcher and science communicator fascinated by human experience. The channel investigates haunted tech, terrifying places and weird science by going and trying them first-hand."
+      zh: "Meredith Castles 博士是一位研究人员和科学传播者，对人类体验充满好奇。频道会亲身前往、亲自体验，调查“闹鬼”的科技、令人害怕的地方和奇怪的科学。"
+      ne: "Dr Meredith Castles मानव अनुभवप्रति रुचि राख्ने अनुसन्धानकर्ता र विज्ञान सञ्चारकर्ता हुनुहुन्छ। च्यानलले भूत लागेको भनिने प्रविधि, डरलाग्दा ठाउँ र अनौठो विज्ञानलाई आफैं गएर अनुभव गरेर खोजी गर्छ।"
+    videos:
+      - id: "rXEr2t9tvwE"
+        title: "The Black Mirror That Could Contact the Dead | Halloween Case File"
+        length: "7:13"
+        year: 2026
+      - id: "o8Z5pCrmNpU"
+        title: "I Went Deep Underwater to Feel Real Fear"
+        length: "17:33"
+        year: 2026

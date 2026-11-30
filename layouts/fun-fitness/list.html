@@ -12,6 +12,8 @@
               href links the first line, or a line can be { text, href } to carry its own link
     links     buttons under the text: { label, href }
     showcase  games or projects made with it: { title, by, text, image, href }
+    creators  YouTube channels: { name, href, avatar, banner, subscribers, count, text, videos: [{ id, title, length, year }] };
+              video thumbnails are images/fun-fitness/youtube-creators/video-<id>.jpg
 */ -}}
 {{ define "main" }}
 {{- $lang := .Language.Lang -}}

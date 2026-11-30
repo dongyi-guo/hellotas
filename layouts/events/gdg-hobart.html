@@ -1,0 +1,85 @@
+{{- /*
+  GDG Hobart events (issue #109): every event Google Developer Group Hobart ran from 2025 on, newest first and
+  grouped by year, from data/gdg_hobart.yaml. Each card has only the date and time, speakers and organisers; the
+  title links to our recap page when there is one, otherwise to the event on gdg.community.dev. A button at the
+  end opens GDG Hobart's LinkedIn for everything else.
+*/ -}}
+{{ define "main" }}
+{{- $lang := .Language.Lang -}}
+{{- $data := hugo.Data.gdg_hobart -}}
+{{- $months := split (i18n "happeningMonthsShort") "," -}}
+
+{{- /* One entry per event with its title, link and dates resolved for this language */ -}}
+{{- $events := slice -}}
+{{- range $data.events -}}
+  {{- $e := partial "event-localize.html" (dict "v" . "lang" $lang) -}}
+  {{- $title := $e.title -}}{{- $href := $e.url -}}{{- $own := false -}}
+  {{- with $e.page }}{{ with site.GetPage . }}{{ $title = .Title }}{{ $href = .RelPermalink }}{{ $own = true }}{{ end }}{{ end -}}
+  {{- $events = $events | append (merge $e (dict "title" $title "href" $href "own" $own "t" (time $e.start))) -}}
+{{- end -}}
+{{- $events = sort $events "start" "desc" -}}
+{{- $years := slice -}}
+{{- range $events }}{{ if not (in $years .t.Year) }}{{ $years = $years | append .t.Year }}{{ end }}{{ end -}}
+
+<section class="hero-section">
+  <div class="container">
+    <a class="gdg-back" href="{{ "events/" | relLangURL }}">{{ i18n "backToEvents" }}</a>
+    <h1>{{ .Title }}</h1>
+    <p class="hero-sub">{{ i18n "gdgLead" }}</p>
+  </div>
+</section>
+
+<div class="container gdg-page">
+  {{ range $years }}
+  {{ $year := . }}
+  <section class="gdg-year" aria-labelledby="gdg-{{ $year }}">
+    <h2 class="year-heading" id="gdg-{{ $year }}">{{ $year }}</h2>
+    <div class="year-divider"></div>
+    <ol class="gdg-list">
+      {{ range $events }}{{ if eq .t.Year $year }}
+      <li class="gdg-card">
+        <span class="hp-date gdg-date" aria-hidden="true">
+          <span class="hp-date-month">{{ index $months (sub (int .t.Month) 1) }}</span>
+          <span class="hp-date-day">{{ .t.Day }}</span>
+        </span>
+        <div class="gdg-body">
+          <h3 class="gdg-title"><a href="{{ .href }}"{{ if not .own }} target="_blank" rel="noopener"{{ end }}>{{ .title }}{{ if not .own }} <span aria-hidden="true">↗</span>{{ end }}</a></h3>
+          <p class="gdg-when">{{ partial "event-when.html" (dict "start" .start "end" .end) }}</p>
+          <dl class="gdg-people">
+            {{ with .speakers }}
+            <div class="gdg-row">
+              <dt>{{ i18n "gdgSpeakers" }}</dt>
+              <dd>
+                <ul class="gdg-names">
+                  {{ range . }}<li><span class="gdg-name">{{ .name }}</span>{{ with .role }}<span class="gdg-role">{{ . }}</span>{{ end }}</li>{{ end }}
+                </ul>
+              </dd>
+            </div>
+            {{ end }}
+            <div class="gdg-row">
+              <dt>{{ i18n "gdgOrganisers" }}</dt>
+              <dd>
+                <ul class="gdg-names gdg-names--inline">
+                  <li><span class="gdg-name">GDG Hobart</span></li>
+                  {{ range .organisers }}<li><span class="gdg-name">{{ . }}</span></li>{{ end }}
+                </ul>
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </li>
+      {{ end }}{{ end }}
+    </ol>
+  </section>
+  {{ end }}
+
+  <div class="gdg-more">
+    <span class="linkedin-icon" aria-hidden="true">in</span>
+    <div class="gdg-more-text">
+      <h2>{{ i18n "gdgMoreTitle" }}</h2>
+      <p>{{ i18n "gdgMoreText" }}</p>
+    </div>
+    <a class="btn-primary" href="{{ $data.linkedin }}" target="_blank" rel="noopener">{{ i18n "gdgMoreButton" }} <span aria-hidden="true">↗</span></a>
+  </div>
+</div>
+{{ end }}

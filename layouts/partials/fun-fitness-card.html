@@ -52,6 +52,41 @@
     </aside>
     {{ end }}
   </div>
+  {{ with $it.creators }}
+  {{- /* YouTube channels (issue #93): banner, face, name, numbers, a line about the channel, two videos and a button */ -}}
+  <ul class="ff-creators">
+    {{ range . }}
+    <li class="yt-card">
+      <div class="yt-banner"{{ with .banner }} style="background-image: url('{{ strings.TrimPrefix "/" . | relURL }}')"{{ end }}></div>
+      <div class="yt-head">
+        <img class="yt-avatar" src="{{ strings.TrimPrefix "/" .avatar | relURL }}" alt="" width="88" height="88" loading="lazy">
+        <div class="yt-who">
+          <h4 class="yt-name">{{ .name }}</h4>
+          <p class="yt-stats">{{ i18n "funFitnessSubscribers" (int .subscribers) }} · {{ i18n "funFitnessVideos" (int .count) }}</p>
+        </div>
+      </div>
+      <p class="yt-text">{{ .text }}</p>
+      <ul class="yt-videos">
+        {{ range .videos }}
+        <li>
+          <a class="yt-video" href="https://www.youtube.com/watch?v={{ .id }}" target="_blank" rel="noopener">
+            <span class="yt-thumb">
+              {{- $img := partial "img.html" (dict "src" (printf "/images/fun-fitness/youtube-creators/video-%s.jpg" .id) "width" 320) }}
+              <img src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}"{{ end }} alt="" loading="lazy" decoding="async" width="480" height="270">
+              <span class="yt-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+              <span class="yt-length">{{ .length }}</span>
+            </span>
+            <span class="yt-video-title">{{ .title }}</span>
+            <span class="yt-video-year">{{ .year }}</span>
+          </a>
+        </li>
+        {{ end }}
+      </ul>
+      <a class="btn-primary yt-visit" href="{{ .href }}" target="_blank" rel="noopener">{{ i18n "funFitnessVisitChannel" }} <span aria-hidden="true">↗</span><span class="sr-only">: {{ .name }}</span></a>
+    </li>
+    {{ end }}
+  </ul>
+  {{ end }}
   {{ with $it.showcase }}
   <div class="ff-showcase">
     <h4 class="ff-showcase-title">{{ i18n "funFitnessShowcaseTitle" }}</h4>
