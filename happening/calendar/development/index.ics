@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:telstra-iot-fest-2026@hellotas
-DTSTAMP:20261130T054809Z
+DTSTAMP:20261130T061720Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261204
 SUMMARY:Telstra IoT Fest 2026 Hackathon
@@ -23,24 +23,6 @@ LOCATION:Build online · finale at Telstra\, 242 Exhibition Street\, Melbou
  rne
 URL:https://telstra.brightidea.com/TIF2026
 CATEGORIES:development,data,ai
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:gdg-hobart-devfest-2026@hellotas
-DTSTAMP:20261130T054809Z
-DTSTART:20261119T061500Z
-DTEND:20261119T074500Z
-SUMMARY:GDG Hobart DevFest 2026: AI-Powered Development & Digital Analytics
-DESCRIPTION:Get hands-on with Gemini in Android Studio (Kartik Arora\, Bilu
- e)\, then turn Google Analytics and Play Console data into Looker Studio d
- ashboards (Cynthia Wilanda\, MyState).\n\nFree · RSVP required\, limited 
- seats\n\nhttps://gdg.community.dev/events/details/google-gdg-hobart-presen
- ts-devfest-2026-explore-ai-powered-development-amp-digital-analytics/
-LOCATION:Room 132\, Centenary Building\, UTAS Sandy Bay
-URL:https://gdg.community.dev/events/details/google-gdg-hobart-presents-dev
- fest-2026-explore-ai-powered-development-amp-digital-analytics/
-CATEGORIES:ai,development,data
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

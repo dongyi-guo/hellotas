@@ -14,7 +14,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ai-in-your-job-search-webinar@hellotas
-DTSTAMP:20261130T054809Z
+DTSTAMP:20261130T061720Z
 DTSTART:20261029T010000Z
 DTEND:20261029T020000Z
 SUMMARY:जागिर खोजीमा AI को नैतिक र 
@@ -37,7 +37,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:telstra-iot-fest-2026@hellotas
-DTSTAMP:20261130T054809Z
+DTSTAMP:20261130T061720Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261204
 SUMMARY:Telstra IoT Fest 2026 ह्याकाथन
@@ -58,31 +58,8 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:gdg-hobart-devfest-2026@hellotas
-DTSTAMP:20261130T054809Z
-DTSTART:20261119T061500Z
-DTEND:20261119T074500Z
-SUMMARY:GDG Hobart DevFest 2026: AI-संचालित विकास 
- र डिजिटल एनालिटिक्स
-DESCRIPTION:Android Studio मा Gemini सँग प्रत्यक्
- ष अभ्यास (Bilue का Kartik Arora)\, त्यसपछि
-  Google Analytics र Play Console को डेटालाई Looker Stu
- dio ड्यासबोर्डमा बदल्ने (MyState क
- ी Cynthia Wilanda)।\n\nनिःशुल्क · सीमित स
- िट\, RSVP आवश्यक\n\nhttps://gdg.community.dev/events/detai
- ls/google-gdg-hobart-presents-devfest-2026-explore-ai-powered-development-
- amp-digital-analytics/
-LOCATION:कोठा 132\, Centenary Building\, UTAS स्यान्ड
- ी बे
-URL:https://gdg.community.dev/events/details/google-gdg-hobart-presents-dev
- fest-2026-explore-ai-powered-development-amp-digital-analytics/
-CATEGORIES:ai,development,data
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:aisa-webinar-attackers-use-ai@hellotas
-DTSTAMP:20261130T054809Z
+DTSTAMP:20261130T061720Z
 DTSTART:20261125T010000Z
 DTEND:20261125T020000Z
 SUMMARY:AISA वेबिनार: आक्रमणकारीले AI
@@ -104,7 +81,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-industry-insights-beyond-ai-hype-building@hellotas
-DTSTAMP:20261130T054809Z
+DTSTAMP:20261130T061720Z
 DTSTART:20270225T063000Z
 DTEND:20270225T073000Z
 SUMMARY:Industry Insights: Beyond the AI Hype - Building the AI-ready enter
