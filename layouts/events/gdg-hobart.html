@@ -1,0 +1,71 @@
+{{- /*
+  GDG Hobart events (issue #109). Everything comes from the events themselves: any file in data/happening/ or
+  data/events/<year>/ with host: "GDG Hobart" shows up here, so a new GDG Hobart event appears on Happening and on
+  this page at once, and stays here when it moves to the archive.
+    Upcoming   the Happening board (partials/happening-board.html) with only GDG Hobart events
+    Past       every GDG Hobart archive page, newest first, as cards or a list (switch remembered on this device);
+               each shows the date and time, speakers and organisers, and opens the event's page
+    Calendar   the Happening calendar with only GDG Hobart events, past and upcoming
+  linkedin (front matter) is GDG Hobart's LinkedIn page, for the button at the end.
+*/ -}}
+{{ define "main" }}
+{{- $host := "GDG Hobart" -}}
+{{- $months := split (i18n "happeningMonthsShort") "," -}}
+{{- $past := slice -}}
+{{- range where site.RegularPages "Section" "events" }}{{ if and (eq (.Params.host | default "") $host) (not .Date.IsZero) }}{{ $past = $past | append . }}{{ end }}{{ end -}}
+{{- $past = sort $past "Date" "desc" -}}
+{{- $years := slice -}}
+{{- range $past }}{{ if not (in $years .Date.Year) }}{{ $years = $years | append .Date.Year }}{{ end }}{{ end -}}
+
+{{- /* Slides in under the header once the title has scrolled away, as on event pages (initSubbar in carousel.js) */ -}}
+<div class="event-subbar" data-subbar aria-hidden="true">
+  <div class="container event-subbar-inner">
+    <a href="{{ "events/" | relLangURL }}" class="event-subbar-back" tabindex="-1">{{ i18n "backToEvents" }}</a>
+    <button type="button" class="event-subbar-title gdg-subbar-title" tabindex="-1" title="{{ i18n "backToTop" }}"><img src="{{ "images/events/2026/gdg-hobart-ai-agents/linkedin-gdg-hobart-avatar.jpg" | relURL }}" alt="" width="24" height="24">{{ .Title }}</button>
+  </div>
+</div>
+
+<section class="hero-section gdg-hero">
+  <div class="container">
+    <a class="gdg-back" href="{{ "events/" | relLangURL }}">{{ i18n "backToEvents" }}</a>
+    <div class="gdg-hero-row">
+      <img class="gdg-hero-logo" src="{{ "images/events/2026/gdg-hobart-ai-agents/linkedin-gdg-hobart-avatar.jpg" | relURL }}" alt="" width="88" height="88">
+      <div>
+        <h1 data-subbar-anchor>{{ .Title }}</h1>
+        <p class="hero-sub">{{ i18n "gdgLead" }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{- /* Past events, rendered here and placed by the board between its upcoming events and the calendar */ -}}
+{{- $pastHTML := "" -}}
+{{- with $past }}
+{{- $pastHTML = partial "gdg-past.html" (dict "events" $past "years" $years "months" $months) -}}
+{{- end }}
+
+{{ partial "happening-board.html" (dict
+    "page" .
+    "host" $host
+    "upcoming" (dict "title" "gdgUpcomingTitle" "sub" "gdgUpcomingSub" "empty" "gdgUpcomingEmpty")
+    "calendar" "gdgCalendarSub"
+    "calendarTitle" "gdgCalendarTitle"
+    "middle" $pastHTML) }}
+
+<div class="container gdg-page">
+  <div class="gdg-more">
+    <span class="linkedin-icon" aria-hidden="true">in</span>
+    <div class="gdg-more-text">
+      <h2>{{ i18n "gdgMoreTitle" }}</h2>
+      <p>{{ i18n "gdgMoreText" }}</p>
+    </div>
+    <a class="btn-primary" href="{{ .Params.linkedin }}" target="_blank" rel="noopener">{{ i18n "gdgMoreButton" }} <span aria-hidden="true">↗</span></a>
+  </div>
+</div>
+{{ end }}
+
+{{ define "scripts" }}
+{{ with resources.Get "js/happening.js" }}{{ with . | minify | fingerprint }}
+<script src="{{ .RelPermalink }}" defer></script>
+{{ end }}{{ end }}
+{{ end }}

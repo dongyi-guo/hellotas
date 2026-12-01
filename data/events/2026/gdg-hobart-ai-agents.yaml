@@ -6,6 +6,12 @@ start: "2026-06-18T17:15:00+10:00"
 end: "2026-06-18T18:45:00+10:00"
 type: "meetup"
 topics: [networking, ai]
+host: "GDG Hobart"
+speakers:
+  - name: "Graham Walker"
+  - name: "Anupam Phoghat"
+    role: { en: "Founder, Core-X", zh: "Core-X 创始人", ne: "Core-X का संस्थापक" }
+organisers: ["Yu Wang"]
 location: "Room 2038, Level 2, The Forest Building, University of Tasmania, 83 Melville Street, Hobart TAS 7000"
 cost:
   en: "Free"

@@ -1,0 +1,95 @@
+weight: 2
+title:
+  en: "UTAS Tech Creators on YouTube"
+  zh: "UTAS 科技创作者的 YouTube 频道"
+  ne: "YouTube मा UTAS का प्रविधि सर्जकहरू"
+intro:
+  - en: "Get to know our ICT lecturers beyond the classroom. From coding Discord bots to investigating haunted tech, there's always something fascinating to explore."
+    zh: "认识课堂之外的 ICT 讲师。从编写 Discord 机器人到调查“闹鬼”的科技，总有新奇有趣的内容等你探索。"
+    ne: "कक्षाकोठाबाहिर हाम्रा ICT लेक्चररहरूलाई चिन्नुहोस्। Discord बट कोड गर्नेदेखि भूत लागेको भनिने प्रविधिको खोजीसम्म, हेर्न लायक रोचक कुरा सधैं हुन्छ।"
+# One card per channel. Numbers were taken from the channels on 30 November 2026.
+#   banner     channel banner; without one the card uses the site's red tint. Lindsay's channel has none, so that card's
+#              is a still from the channel's Computer Graphics and Animations Reel
+#   videos     two videos: YouTube id, title, length, year
+#   elsewhere  the creator's other channels, shown in a section of their own under the cards:
+#              icon (twitch, tiktok, instagram, youtube, discord), name, handle, href, text
+creators:
+  - name: "Lindsay Wells"
+    href: "https://www.youtube.com/@LindsayWells"
+    avatar: "/images/fun-fitness/youtube-creators/lindsay-wells-avatar.jpg"
+    banner: "/images/fun-fitness/youtube-creators/lindsay-wells-banner.jpg"
+    subscribers: 107
+    count: 55
+    text:
+      en: "Dr Lindsay Wells teaches games, graphics and web development in the School of ICT. The channel has Discord bots, game demos, student showcases from ICT units and videos from School of ICT events."
+      zh: "Lindsay Wells 博士在 School of ICT 教授游戏、图形和网页开发。频道里有 Discord 机器人、游戏演示、ICT 课程的学生作品展示，以及 School of ICT 活动的视频。"
+      ne: "Dr Lindsay Wells ले School of ICT मा गेम, ग्राफिक्स र वेब डेभलपमेन्ट पढाउनुहुन्छ। च्यानलमा Discord बट, गेम डेमो, ICT युनिटका विद्यार्थी प्रदर्शनी र School of ICT का कार्यक्रमका भिडियोहरू छन्।"
+    videos:
+      - id: "3r4f-KLSauQ"
+        title: "Discord for Community Building - University of Tasmania"
+        length: "5:58"
+        year: 2022
+      - id: "r3mNBUV1FFc"
+        title: "KIT307 - Computer Graphics and Animation - University of Tasmania"
+        length: "5:34"
+        year: 2025
+  - name: "Meredith Castles"
+    href: "https://www.youtube.com/@MeredithCastles"
+    avatar: "/images/fun-fitness/youtube-creators/meredith-castles-avatar.jpg"
+    banner: "/images/fun-fitness/youtube-creators/meredith-castles-banner.jpg"
+    subscribers: 439
+    count: 142
+    text:
+      en: "Dr Meredith Castles lectures in interaction design at UTAS and is one of Australia's Superstars of STEM. The channel investigates haunted tech, terrifying places and weird science by going and trying them first-hand."
+      zh: "Meredith Castles 博士在 UTAS 教授交互设计，也是澳大利亚 Superstars of STEM 之一。频道会亲身前往、亲自体验，调查“闹鬼”的科技、令人害怕的地方和奇怪的科学。"
+      ne: "Dr Meredith Castles ले UTAS मा इन्टरएक्सन डिजाइन पढाउनुहुन्छ र अस्ट्रेलियाका Superstars of STEM मध्ये एक हुनुहुन्छ। च्यानलले भूत लागेको भनिने प्रविधि, डरलाग्दा ठाउँ र अनौठो विज्ञानलाई आफैं गएर अनुभव गरेर खोजी गर्छ।"
+    videos:
+      - id: "rXEr2t9tvwE"
+        title: "The Black Mirror That Could Contact the Dead | Halloween Case File"
+        length: "7:13"
+        year: 2026
+      - id: "o8Z5pCrmNpU"
+        title: "I Went Deep Underwater to Feel Real Fear"
+        length: "17:33"
+        year: 2026
+    elsewhere:
+      - icon: "twitch"
+        name: "Twitch"
+        handle: "MeredithCastles"
+        href: "https://www.twitch.tv/MeredithCastles"
+        text:
+          en: "A weekly live science show: science basics through chat and video games."
+          zh: "每周一次的直播科学节目：边聊天边玩游戏，学习科学基础。"
+          ne: "हरेक हप्ताको प्रत्यक्ष विज्ञान कार्यक्रम: कुराकानी र भिडियो गेमबाट विज्ञानका आधारभूत कुरा।"
+      - icon: "tiktok"
+        name: "TikTok"
+        handle: "@meredithcastles"
+        href: "https://www.tiktok.com/@meredithcastles"
+        text:
+          en: "Short clips of haunted tech, weird science and the Tesla ghost experiments."
+          zh: "“闹鬼”科技、奇怪科学和 Tesla 见鬼实验的短视频。"
+          ne: "भूत लागेको भनिने प्रविधि, अनौठो विज्ञान र Tesla भूत प्रयोगका छोटा भिडियो।"
+      - icon: "instagram"
+        name: "Instagram"
+        handle: "@meredithcastles"
+        href: "https://www.instagram.com/meredithcastles/"
+        text:
+          en: "Photos and reels from the investigations and behind the scenes."
+          zh: "调查现场和幕后花絮的照片与短视频。"
+          ne: "खोजीका क्रम र पर्दा पछाडिका फोटो तथा रिल्स।"
+      - icon: "youtube"
+        name: "Meredith Castles Gaming"
+        handle: "@MeredithCastlesGaming"
+        href: "https://www.youtube.com/@MeredithCastlesGaming"
+        text:
+          en: "Gaming videos, full stream replays and side quests."
+          zh: "游戏视频、完整直播回放和各种支线冒险。"
+          ne: "गेमिङ भिडियो, पूरा स्ट्रिमका रिप्ले र साइड क्वेस्टहरू।"
+      - icon: "discord"
+        name: "Discord"
+        handle: {en: "Community server", zh: "社区服务器", ne: "समुदाय सर्भर"}
+        href: "https://discord.gg/BZXctTrKSX"
+        text:
+          en: "Hang out with other viewers between streams."
+          zh: "直播之外，和其他观众一起聊天。"
+          ne: "स्ट्रिमबीचको समयमा अरू दर्शकसँग गफ गर्नुहोस्।"

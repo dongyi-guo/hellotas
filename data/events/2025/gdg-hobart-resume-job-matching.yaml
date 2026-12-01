@@ -1,0 +1,51 @@
+title:
+  en: "GDG Hobart: Build with AI – Resume to Job Matching with Gemini and Vertex AI"
+  zh: "GDG Hobart：用 AI 构建——用 Gemini 和 Vertex AI 做简历与职位匹配"
+  ne: "GDG Hobart: AI सँग निर्माण – Gemini र Vertex AI सँग रेजुमे र जागिर मिलान"
+start: "2025-06-20T17:00:00+10:00"
+end: "2025-06-20T18:30:00+10:00"
+type: "workshop"
+topics: [ai, careers]
+host: "GDG Hobart"
+speakers:
+  - name: "Prasiddha Bista"
+    role: { en: "Senior Software Engineer (Cloud and DevOps), Versent", zh: "Versent 高级软件工程师（云与 DevOps）", ne: "Versent का वरिष्ठ सफ्टवेयर इन्जिनियर (क्लाउड र DevOps)" }
+organisers: ["Roshani Ghimire"]
+location:
+  en: "Centenary Building, UTAS Sandy Bay"
+  zh: "UTAS Sandy Bay校区Centenary Building"
+  ne: "Centenary Building, UTAS स्यान्डी बे"
+cost:
+  en: "Free"
+  zh: "免费"
+  ne: "निःशुल्क"
+eligibility:
+  en: "Open to developers, job seekers and anyone curious about generative AI"
+  zh: "面向开发者、求职者以及所有对生成式 AI 感兴趣的人"
+  ne: "डेभलपर, जागिर खोज्नेहरू र जेनेरेटिभ AI मा रुचि राख्ने सबैका लागि खुला"
+summary:
+  en: "A hands-on Build with AI workshop at UTAS: Prasiddha Bista showed CareerMatch AI, built with Gemini and Vertex AI, which reads a resume, matches it to jobs and suggests cover letters."
+  zh: "在 UTAS 举办的 Build with AI 实操工作坊：Prasiddha Bista 展示了用 Gemini 和 Vertex AI 打造的 CareerMatch AI，它能读取简历、匹配职位并给出求职信建议。"
+  ne: "UTAS मा Build with AI व्यावहारिक कार्यशाला: Prasiddha Bista ले Gemini र Vertex AI बाट बनेको CareerMatch AI देखाउनुभयो, जसले रेजुमे पढ्छ, जागिरसँग मिलाउँछ र कभर लेटर सुझाव दिन्छ।"
+image: "/images/events/2025/gdg-hobart-resume-job-matching/gdg-hobart-banner.jpg"
+gallery:
+  - "/images/events/2025/gdg-hobart-resume-job-matching/gdg-hobart-careermatch.jpg"
+about:
+  en:
+    - "GDG Hobart ran Build with AI: Using Gemini and Vertex AI for Resume to Job Matching on Friday 20 June 2025, from 5:00 PM to 6:30 PM, at the Centenary Building on the University of Tasmania's Sandy Bay campus. It was part of Google's Build with AI season of workshops."
+    - "Prasiddha Bista, Senior Software Engineer for Cloud and DevOps at Versent and a Google Developer Expert for Google Cloud, introduced CareerMatch AI, a generative AI tool built with Google Gemini, Streamlit and Vertex AI for the Australian job market."
+    - "The session looked at why job hunting is hard today, then showed live resume parsing, similarity scoring between candidates and jobs, and tailored job and cover letter suggestions. Attendees also saw how to deploy their own copy on Google Cloud Run in one click, using cloud credits provided on the night."
+    - "For UTAS ICT students, it was a practical look at building a real generative AI app with Python, and a useful tool for their own job search."
+  zh:
+    - "GDG Hobart 于 2025 年 6 月 20 日（星期五）下午 5:00 至 6:30，在 University of Tasmania Sandy Bay 校区 Centenary Building 举办了 Build with AI: Using Gemini and Vertex AI for Resume to Job Matching，这是 Google Build with AI 系列工作坊的一部分。"
+    - "Versent 云与 DevOps 方向高级软件工程师、Google Cloud 方向的 Google Developer Expert Prasiddha Bista 介绍了 CareerMatch AI。这是一个面向澳大利亚求职市场、用 Google Gemini、Streamlit 和 Vertex AI 打造的生成式 AI 工具。"
+    - "活动先讨论了如今求职为何困难，然后现场演示了简历解析、候选人与职位的相似度评分，以及量身定制的职位和求职信建议。参与者还学会了如何用当晚提供的云额度，一键把自己的版本部署到 Google Cloud Run。"
+    - "对 UTAS ICT 学生来说，这是一次用 Python 打造真实生成式 AI 应用的实践机会，也能直接帮到自己的求职。"
+  ne:
+    - "GDG Hobart ले शुक्रबार 20 जुन 2025, साँझ 5:00 देखि 6:30 सम्म University of Tasmania को स्यान्डी बे क्याम्पसको Centenary Building मा Build with AI: Using Gemini and Vertex AI for Resume to Job Matching चलायो। यो Google को Build with AI कार्यशाला शृङ्खलाको भाग थियो।"
+    - "Versent का क्लाउड र DevOps वरिष्ठ सफ्टवेयर इन्जिनियर तथा Google Cloud का Google Developer Expert Prasiddha Bista ले अस्ट्रेलियाको जागिर बजारका लागि Google Gemini, Streamlit र Vertex AI ले बनाइएको जेनेरेटिभ AI उपकरण CareerMatch AI परिचय गराउनुभयो।"
+    - "सत्रमा आजकल जागिर खोज्न किन गाह्रो छ भन्ने हेरियो, अनि रेजुमे पढ्ने, उम्मेदवार र जागिरबीच मिलान अंक दिने, र मिल्दो जागिर तथा कभर लेटर सुझाव दिने काम प्रत्यक्ष देखाइयो। सहभागीहरूले त्यही साँझ दिइएको क्लाउड क्रेडिट प्रयोग गरेर आफ्नै संस्करण एक क्लिकमा Google Cloud Run मा राख्ने तरिका पनि सिके।"
+    - "UTAS का ICT विद्यार्थीहरूका लागि यो Python ले साँच्चिकै जेनेरेटिभ AI एप बनाउने व्यावहारिक अनुभव र आफ्नै जागिर खोजमा काम लाग्ने उपकरण थियो।"
+references:
+  - title: "GDG Hobart – Official Event Listing"
+    url: "https://gdg.community.dev/events/details/google-gdg-hobart-presents-build-with-ai-using-gemini-and-vertex-ai-for-resume-to-job-matching-workshop/"

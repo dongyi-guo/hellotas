@@ -1885,6 +1885,7 @@ img.author-avatar {
   border-radius: 20px;
   padding: 28px;
   box-shadow: var(--tint-shadow);
+  align-content: center;
 }
 
 .lp--flip .lp-media { order: 2; }
@@ -2072,10 +2073,71 @@ img.author-avatar {
 
 .lp-author {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 12px;
   margin-bottom: 18px;
 }
+
+/* ---- Someone's several posts about one event (partials/linkedin-person.html, initSeries in carousel.js) ----
+   The posts share one grid cell, so the card is as tall as the longest post and the page below never jumps;
+   ‹ dots › "1 / 3" and the ring sit centred under the card. Without JS the posts stack. */
+.lp-series:not(.is-ready) > .lp-series-item + .lp-series-item { margin-top: 28px; }
+.lp-series.is-ready { display: grid; grid-template-rows: minmax(0, 1fr) auto; }
+.lp-series.is-ready > .lp-series-item {
+  grid-area: 1 / 1;
+  min-width: 0;
+  visibility: hidden;
+}
+.lp-series.is-ready > .lp-series-item.is-current,
+.lp-series.is-ready > .lp-series-item.is-leaving { visibility: visible; }
+.lp-series.is-ready > .lp-series-item > .lp { height: 100%; }
+
+/* A new post or person fades in on top of the old one (fadeSwap in carousel.js); the old one stays put underneath
+   until it's done, and the new card's shadow waits, so the card itself never flickers */
+.is-entering { position: relative; z-index: 1; animation: lp-fade-in 0.35s ease both; }
+.is-entering .lp { box-shadow: none; }
+.is-leaving { pointer-events: none; }
+.is-leaving .lp-series-nav { visibility: hidden; }
+@keyframes lp-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .is-entering { animation: none; } }
+
+.lp-series-nav {
+  grid-area: 2 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 34px;
+  margin-top: 16px;
+}
+.lp-series-btn {
+  width: 32px;
+  height: 32px;
+  border: 1.5px solid var(--brand);
+  border-radius: 50%;
+  background: #FFFFFF;
+  color: var(--brand);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.lp-series-btn:hover { background: var(--brand); color: #FFFFFF; }
+.lp-series-dots { display: flex; gap: 5px; }
+.lp-series-dot {
+  width: 7px;
+  height: 7px;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: #F4B6C0;
+  cursor: pointer;
+  transition: width 0.2s, background 0.2s;
+}
+.lp-series-dot[aria-current="true"] { width: 18px; background: var(--brand); }
+.lp-series-count { min-width: 36px; font-size: 12px; font-weight: 700; color: var(--text-mid); text-align: center; font-variant-numeric: tabular-nums; }
+.lp-series-ring { width: 34px; height: 34px; }
 
 .lp-text {
   max-width: 65ch;
@@ -2124,6 +2186,13 @@ img.author-avatar {
 .lp-reader:not(.is-ready) .lp-tabs { display: none; }
 .lp-reader:not(.is-ready) .lp-panel + .lp-panel { margin-top: 28px; }
 
+/* Every person's post in one spot, as tall as the tallest (initReader sets min-height), each card filling it.
+   When someone has several posts, the others keep the same room under the card that their ‹ › takes. */
+.lp-reader.is-ready .lp-stage { display: grid; }
+.lp-reader.is-ready .lp-stage > .lp-panel { grid-area: 1 / 1; display: grid; min-width: 0; }
+.lp-reader.is-ready .lp-stage > .lp-panel[hidden] { display: none; }
+.lp-reader--series.is-ready .lp-panel > .lp { margin-bottom: 50px; }
+
 /* One line of faces; with many posts it scrolls sideways and fades at the edge (initReader keeps the
    selected face in view) */
 .lp-tablist {
@@ -2134,8 +2203,8 @@ img.author-avatar {
   gap: 10px;
   overflow-x: auto;
   scrollbar-width: none;
-  padding: 4px;
-  margin: -4px;
+  padding: 6px;
+  margin: -6px;
 }
 
 .lp-tablist::-webkit-scrollbar { display: none; }
@@ -2152,11 +2221,14 @@ img.author-avatar {
   border-radius: 50%;
   background: var(--card);
   box-shadow: 0 2px 8px rgba(0,0,0,0.06);
-  overflow: hidden;
-  opacity: 0.55;
+  position: relative;
   cursor: pointer;
-  transition: opacity 0.2s, border-color 0.2s;
+  transition: border-color 0.2s;
 }
+
+/* The face fades when not selected; the post-count badge stays readable */
+.lp-tab > img,
+.lp-tab > .author-initials { opacity: 0.55; transition: opacity 0.2s; }
 
 .lp-tab img {
   display: block;
@@ -2166,11 +2238,30 @@ img.author-avatar {
   object-fit: cover;
 }
 
-.lp-tab:hover { opacity: 0.85; }
+.lp-tab:hover > img,
+.lp-tab:hover > .author-initials { opacity: 0.85; }
 
-.lp-tab[aria-selected="true"] {
-  opacity: 1;
-  border-color: var(--brand);
+.lp-tab[aria-selected="true"] { border-color: var(--brand); }
+.lp-tab[aria-selected="true"] > img,
+.lp-tab[aria-selected="true"] > .author-initials { opacity: 1; }
+
+/* How many posts this person wrote about the event, on the bottom-right of their face */
+.lp-tab-badge {
+  position: absolute;
+  right: -5px;
+  bottom: -5px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 10px;
+  background: var(--brand);
+  box-shadow: 0 0 0 2px #FFFFFF;
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 20px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
 }
 
 .lp-nav {
@@ -2209,6 +2300,7 @@ img.author-avatar {
   }
   .lp--flip .lp-media { order: 0; }
   .lp-media { position: static; }
+  .lp:not(.lp--text-only) { align-content: start; } /* photo on top; a post with no photo stays centred */
 }
 
 .bottom-quote {
@@ -5565,4 +5657,233 @@ button[aria-busy="true"] { opacity: 0.6; cursor: progress; }
 .events-picks .hp-card-media .carousel { position: absolute; inset: 0; }
 @media (max-width: 768px) {
   .events-picks .hp-card-media { min-height: 0; } /* back to the deck's 16:9 photo on phones */
+}
+
+/* ===== GDG Hobart events (layouts/events/gdg-hobart.html, partials/gdg-past.html, issue #109) ===== */
+.gdg-back { display: inline-block; margin-bottom: 18px; font-size: 14px; color: var(--text-mid); }
+.gdg-back:hover { color: var(--brand); }
+.gdg-subbar-title { display: inline-flex; align-items: center; gap: 8px; }
+.gdg-subbar-title img { width: 24px; height: 24px; flex: none; border-radius: 50%; background: #FFFFFF; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12); }
+.gdg-hero-row { display: flex; align-items: center; gap: 24px; }
+.gdg-hero-row h1 { margin-bottom: 10px; }
+.gdg-hero-row .hero-sub { margin-bottom: 0; }
+.gdg-hero-logo { width: 88px; height: 88px; flex: none; border-radius: 50%; background: #FFFFFF; box-shadow: var(--tint-shadow); }
+.gdg-page { padding-bottom: 80px; }
+
+/* Speakers and organisers: on GDG cards, Happening cards and event pages (partials/event-people.html) */
+.gdg-people { margin: 0; display: grid; gap: 10px; }
+.gdg-row { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 10px; align-items: baseline; }
+.gdg-row dt { font-size: 11px; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase; color: var(--brand); }
+.gdg-row dd { margin: 0; }
+.gdg-names { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 8px; }
+.gdg-names li { display: flex; flex-direction: column; padding: 7px 11px; border-radius: 12px; background: var(--tint-surface); line-height: 1.35; }
+.gdg-name { font-size: 14px; font-weight: 700; color: var(--text-dark); }
+.gdg-role { font-size: 12.5px; color: var(--text-mid); }
+.gdg-names--inline li { padding: 4px 11px; border-radius: 999px; }
+.event-hero .gdg-people { margin: 4px 0 24px; max-width: 820px; }
+.hp-card-body .gdg-people { margin: 4px 0 12px; }
+
+/* Past events: year, then cards (photo + details) or a list */
+.gdg-past .hp-head { margin-bottom: 8px; }
+.gdg-year-title { font-size: 26px; font-weight: 800; color: var(--brand); letter-spacing: -0.4px; margin: 28px 0 16px; }
+.gdg-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.gdg-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--card);
+  box-shadow: var(--tint-shadow);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.gdg-card:hover { transform: translateY(-3px); box-shadow: var(--tint-shadow-hover); }
+.gdg-card-media { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--brand-light); }
+.gdg-card-backdrop { position: absolute; inset: -24px; width: calc(100% + 48px); height: calc(100% + 48px); object-fit: cover; filter: blur(20px) brightness(0.85); }
+.gdg-card-photo { position: relative; width: 100%; height: 100%; object-fit: contain; }
+.gdg-card-date { position: absolute; left: 16px; top: 16px; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25); }
+.gdg-card-count { position: absolute; right: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px; border-radius: 999px; background: rgba(15, 23, 42, 0.75); color: #FFFFFF; font-size: 12px; font-weight: 700; }
+.gdg-card-count svg { fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linejoin: round; }
+.gdg-card-body { flex: 1; display: flex; flex-direction: column; padding: 20px 22px 22px; }
+.gdg-card-title { font-size: 19px; font-weight: 800; line-height: 1.3; color: var(--text-dark); margin-bottom: 4px; }
+.gdg-card-title a { color: inherit; }
+.gdg-card-title a::after { content: ""; position: absolute; inset: 0; } /* the whole card opens the event */
+.gdg-card:hover .gdg-card-title a { color: var(--brand); }
+.gdg-when { font-size: 14px; color: var(--text-mid); margin-bottom: 14px; }
+
+.gdg-rows { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.gdg-cards[hidden], .gdg-rows[hidden] { display: none; }
+.gdg-line {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1.2fr) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 18px;
+  padding: 14px 18px;
+  border-radius: 16px;
+  background: var(--card);
+  box-shadow: var(--tint-shadow);
+  color: var(--text-dark);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.gdg-line:hover { transform: translateY(-2px); box-shadow: var(--tint-shadow-hover); }
+.gdg-line-main { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.gdg-line-title { font-weight: 800; line-height: 1.35; }
+.gdg-line:hover .gdg-line-title { color: var(--brand); }
+.gdg-line-when { font-size: 13px; color: var(--text-mid); }
+.gdg-line-people { display: flex; flex-direction: column; gap: 3px; font-size: 13px; color: #334155; min-width: 0; }
+.gdg-line-people b { font-size: 10.5px; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; color: var(--brand); margin-right: 4px; }
+.gdg-line-go { font-size: 18px; color: var(--brand); }
+
+/* The LinkedIn button at the end */
+.gdg-more {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 24px 28px;
+  border-radius: 20px;
+  background: var(--tint-surface);
+  box-shadow: var(--tint-shadow);
+}
+.gdg-more .linkedin-icon { width: 44px; height: 44px; border-radius: 10px; font-size: 22px; flex: none; }
+.gdg-more-text { flex: 1; min-width: 0; }
+.gdg-more-text h2 { font-size: 20px; font-weight: 800; color: var(--text-dark); margin-bottom: 2px; }
+.gdg-more-text p { font-size: 15px; color: var(--text-mid); margin: 0; }
+.gdg-more .btn-primary { flex: none; }
+
+/* Link to the page from the events list */
+.gdg-promo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 48px;
+  padding: 18px 22px;
+  border-radius: 18px;
+  background: var(--tint-surface);
+  box-shadow: var(--tint-shadow);
+  color: var(--text-dark);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.gdg-promo:hover { transform: translateY(-2px); box-shadow: var(--tint-shadow-hover); }
+.gdg-promo-logo { width: 56px; height: 56px; border-radius: 50%; background: #FFFFFF; object-fit: cover; flex: none; }
+.gdg-promo-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.gdg-promo-title { font-size: 18px; font-weight: 800; }
+.gdg-promo-sub { font-size: 14px; color: var(--text-mid); }
+.gdg-promo-cta { flex: none; font-size: 14px; font-weight: 700; color: var(--brand); }
+
+@media (max-width: 900px) {
+  .gdg-cards { grid-template-columns: minmax(0, 1fr); }
+  .gdg-line { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .gdg-line-people { grid-column: 2 / 3; }
+  .gdg-line-go { grid-row: 1; grid-column: 3; }
+}
+@media (max-width: 700px) {
+  .gdg-hero-row { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .gdg-hero-logo { width: 64px; height: 64px; }
+  .gdg-row { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .gdg-card-body { padding: 18px; }
+  .gdg-line { gap: 12px; padding: 12px 14px; }
+  .gdg-more { flex-direction: column; align-items: flex-start; }
+  .gdg-promo { flex-wrap: wrap; }
+  .gdg-promo-cta { width: 100%; padding-left: 72px; }
+}
+
+/* ===== UTAS Tech Creators on YouTube (Fun Time, issue #93; partials/fun-fitness-card.html) ===== */
+.ff-creators { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.yt-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--card);
+  box-shadow: var(--tint-shadow);
+}
+.yt-banner {
+  aspect-ratio: 6 / 1;
+  background: var(--tint-surface);
+  background-size: cover;
+  background-position: center;
+}
+.yt-head { display: flex; align-items: flex-start; gap: 14px; margin: -40px 24px 0; }
+.yt-avatar { width: 88px; height: 88px; border-radius: 50%; border: 4px solid #FFFFFF; background: #FFFFFF; object-fit: cover; flex: none; box-shadow: 0 4px 14px rgba(15, 23, 42, 0.12); }
+.yt-who { min-width: 0; padding-top: 48px; }
+.yt-name { font-size: 22px; font-weight: 800; line-height: 1.2; color: var(--text-dark); }
+.yt-stats { font-size: 13px; color: var(--text-mid); margin: 2px 0 0; }
+.yt-text { margin: 16px 24px 0; font-size: 15px; line-height: 1.65; color: #334155; }
+.yt-videos { list-style: none; margin: 18px 24px 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.yt-video { display: flex; flex-direction: column; gap: 6px; color: var(--text-dark); }
+.yt-thumb { position: relative; display: block; border-radius: 12px; overflow: hidden; background: var(--brand-light); }
+.yt-thumb img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; transition: transform 0.3s; }
+.yt-video:hover .yt-thumb img { transform: scale(1.04); }
+.yt-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 46px;
+  height: 46px;
+  margin: -23px 0 0 -23px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(200, 16, 46, 0.92);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s;
+}
+.yt-play svg { width: 22px; height: 22px; fill: #FFFFFF; margin-left: 2px; }
+.yt-video:hover .yt-play { transform: scale(1.1); }
+.yt-length { position: absolute; right: 6px; bottom: 6px; padding: 1px 6px; border-radius: 4px; background: rgba(15, 23, 42, 0.8); color: #FFFFFF; font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.yt-video-title { font-size: 14px; font-weight: 700; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.yt-video:hover .yt-video-title { color: var(--brand); }
+.yt-video-year { font-size: 12px; color: var(--text-mid); }
+.yt-visit { align-self: flex-start; margin: auto 24px 24px; }
+.yt-videos { margin-bottom: 22px; }
+
+@media (max-width: 900px) {
+  .ff-creators { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 480px) {
+  .yt-head { margin: -32px 18px 0; }
+  .yt-who { padding-top: 38px; }
+  .yt-videos { grid-template-columns: minmax(0, 1fr); }
+  .yt-avatar { width: 72px; height: 72px; }
+  .yt-name { font-size: 19px; }
+  .yt-text, .yt-videos { margin-left: 18px; margin-right: 18px; }
+  .yt-visit { margin: auto 18px 20px; }
+}
+
+/* A creator's other channels (Meredith's Twitch, TikTok, Instagram…), under the YouTube cards */
+.yt-more { margin-top: 28px; padding: 24px; border-radius: 20px; background: var(--tint-surface); box-shadow: var(--tint-shadow); }
+.yt-more-head { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+.yt-more-avatar { width: 48px; height: 48px; border-radius: 50%; border: 2px solid #FFFFFF; object-fit: cover; flex: none; }
+.yt-more-title { font-size: 20px; font-weight: 800; color: var(--text-dark); }
+.yt-more-sub { font-size: 14px; color: var(--text-mid); margin: 2px 0 0; }
+.yt-more-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; }
+.yt-platform {
+  --platform: var(--brand);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 16px;
+  border-radius: 16px;
+  background: var(--card);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+  color: var(--text-dark);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.yt-platform:hover { transform: translateY(-3px); box-shadow: var(--tint-shadow-hover); }
+.yt-platform--twitch { --platform: #9146FF; }
+.yt-platform--tiktok { --platform: #111111; }
+.yt-platform--instagram { --platform: #E1306C; }
+.yt-platform--youtube { --platform: #FF0000; }
+.yt-platform--discord { --platform: #5865F2; }
+.yt-platform-icon { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; margin-bottom: 8px; border-radius: 12px; background: var(--platform); color: #FFFFFF; }
+.yt-platform-icon svg { width: 22px; height: 22px; }
+.yt-platform-name { font-weight: 800; }
+.yt-platform:hover .yt-platform-name { color: var(--platform); }
+.yt-platform-handle { font-size: 13px; color: var(--text-mid); }
+.yt-platform-text { font-size: 13.5px; line-height: 1.5; color: #334155; margin-top: 6px; }
+@media (max-width: 480px) {
+  .yt-more { padding: 18px; }
+  .yt-more-grid { grid-template-columns: minmax(0, 1fr); }
 }

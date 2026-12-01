@@ -1,0 +1,78 @@
+{{- /*
+  Past GDG Hobart events for layouts/events/gdg-hobart.html, as cards (photo, date, speakers, organisers) or a
+  list. The switch ([data-switch] in assets/js/carousel.js) shows one view at a time and remembers it; without
+  JavaScript the cards show. Every card and row opens the event's page.
+  Call with a dict: events (pages, newest first), years, months (short month names).
+*/ -}}
+{{- $months := .months -}}
+<div class="hp-section gdg-past" id="past" data-switch="gdg-view">
+  <div class="hp-head hp-head--row">
+    <div>
+      <h2>{{ i18n "gdgPastTitle" }}</h2>
+      <p>{{ i18n "gdgPastSub" (len .events) }}</p>
+    </div>
+    <div class="hp-view-toggle" data-segmented role="group" aria-label="{{ i18n "happeningViewLabel" }}">
+      <button type="button" class="hp-view-btn" data-switch-to="cards" aria-pressed="true">
+        <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false"><rect x="1.5" y="1.5" width="5.5" height="5.5" rx="1.2"/><rect x="9" y="1.5" width="5.5" height="5.5" rx="1.2"/><rect x="1.5" y="9" width="5.5" height="5.5" rx="1.2"/><rect x="9" y="9" width="5.5" height="5.5" rx="1.2"/></svg>{{ i18n "happeningViewCards" }}
+      </button>
+      <button type="button" class="hp-view-btn" data-switch-to="list" aria-pressed="false">
+        <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false"><path d="M5 3.5h9.5M5 8h9.5M5 12.5h9.5"/><circle cx="2" cy="3.5" r="1"/><circle cx="2" cy="8" r="1"/><circle cx="2" cy="12.5" r="1"/></svg>{{ i18n "happeningViewList" }}
+      </button>
+    </div>
+  </div>
+
+  {{- range $year := .years }}
+  <h3 class="gdg-year-title">{{ $year }}</h3>
+
+  <div class="gdg-cards" data-switch-view="cards">
+    {{- range $.events }}{{ if eq .Date.Year $year }}
+    {{- $facts := partial "event-facts.html" . }}
+    {{- $photos := slice }}{{ with .Params.image }}{{ $photos = $photos | append . }}{{ end }}{{ with .Params.gallery }}{{ $photos = $photos | append . }}{{ end }}
+    <article class="gdg-card">
+      <div class="gdg-card-media">
+        {{- with index $photos 0 }}
+        {{- $img := partial "img.html" (dict "src" . "widths" (slice 480 960)) }}
+        <img class="gdg-card-backdrop" src="{{ $img.src }}" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <img class="gdg-card-photo" src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}" sizes="(max-width: 900px) 100vw, 560px"{{ end }} alt="" loading="lazy" decoding="async"{{ with $img.width }} width="{{ . }}"{{ end }}{{ with $img.height }} height="{{ . }}"{{ end }}>
+        {{- end }}
+        <span class="hp-date gdg-card-date" aria-hidden="true">
+          <span class="hp-date-month">{{ index $months (sub (int .Date.Month) 1) }}</span>
+          <span class="hp-date-day">{{ .Date.Day }}</span>
+        </span>
+        {{- if gt (len $photos) 1 }}<span class="gdg-card-count" aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13"><rect x="1.5" y="3" width="13" height="10" rx="2"/><circle cx="5.5" cy="7" r="1.3"/><path d="m3 12 3.5-3.5 2.5 2.5 2-2 2.5 2.5"/></svg>{{ len $photos }}</span>{{ end }}
+      </div>
+      <div class="gdg-card-body">
+        <h4 class="gdg-card-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h4>
+        <p class="gdg-when">{{ $facts.when }}</p>
+        {{ partial "event-people.html" (dict "speakers" .Params.speakers "organisers" .Params.organisers "host" .Params.host) }}
+      </div>
+    </article>
+    {{- end }}{{ end }}
+  </div>
+
+  <ol class="gdg-rows" data-switch-view="list" hidden>
+    {{- range $.events }}{{ if eq .Date.Year $year }}
+    {{- $facts := partial "event-facts.html" . }}
+    {{- $organisers := slice .Params.host }}{{ range .Params.organisers }}{{ $organisers = $organisers | append . }}{{ end }}
+    {{- $speakers := slice }}{{ range .Params.speakers }}{{ $speakers = $speakers | append .name }}{{ end }}
+    <li>
+      <a class="gdg-line" href="{{ .RelPermalink }}">
+        <span class="hp-row-date gdg-line-date">
+          <span class="hp-row-month">{{ index $months (sub (int .Date.Month) 1) }}</span>
+          <span class="hp-row-day">{{ .Date.Day }}</span>
+        </span>
+        <span class="gdg-line-main">
+          <span class="gdg-line-title">{{ .Title }}</span>
+          <span class="gdg-line-when">{{ $facts.when }}</span>
+        </span>
+        <span class="gdg-line-people">
+          {{ with $speakers }}<span><b>{{ i18n "gdgSpeakers" }}</b> {{ delimit . ", " }}</span>{{ end }}
+          <span><b>{{ i18n "gdgOrganisers" }}</b> {{ delimit $organisers ", " }}</span>
+        </span>
+        <span class="gdg-line-go" aria-hidden="true">→</span>
+      </a>
+    </li>
+    {{- end }}{{ end }}
+  </ol>
+  {{- end }}
+</div>

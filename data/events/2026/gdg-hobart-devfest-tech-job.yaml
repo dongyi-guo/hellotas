@@ -1,0 +1,72 @@
+title:
+  en: "GDG Hobart DevFest 2026: Bag Your First or Next Tech Job"
+  zh: "GDG Hobart DevFest 2026：拿下你的第一份或下一份科技工作"
+  ne: "GDG Hobart DevFest 2026: आफ्नो पहिलो वा अर्को प्रविधि जागिर पाउनुहोस्"
+start: "2026-10-16T17:15:00+11:00"
+end: "2026-10-16T18:30:00+11:00"
+type: "talk"
+topics: [ai, careers]
+host: "GDG Hobart"
+speakers:
+  - name: "Geshan Manandhar"
+    role: { en: "Technical Lead, Safewill", zh: "Safewill 技术负责人", ne: "Safewill का प्राविधिक प्रमुख" }
+organisers: ["Roshani Ghimire"]
+location:
+  en: "Room 132, Centenary Building, UTAS Sandy Bay"
+  zh: "UTAS Sandy Bay校区Centenary Building 132室"
+  ne: "कोठा 132, Centenary Building, UTAS स्यान्डी बे"
+cost:
+  en: "Free"
+  zh: "免费"
+  ne: "निःशुल्क"
+eligibility:
+  en: "Open to students, job seekers and anyone in tech"
+  zh: "面向学生、求职者和所有科技从业者"
+  ne: "विद्यार्थी, जागिर खोज्नेहरू र प्रविधिमा रहेका सबैका लागि खुला"
+summary:
+  en: "GDG Hobart's first DevFest night of 2026: Geshan Manandhar showed how to use Gemini Deep Research, NotebookLM and AI mock interviews to find the right tech roles and prepare for them."
+  zh: "GDG Hobart 2026 年第一场 DevFest：Geshan Manandhar 演示了如何用 Gemini Deep Research、NotebookLM 和 AI 模拟面试，找到合适的科技岗位并做好准备。"
+  ne: "GDG Hobart को 2026 को पहिलो DevFest साँझ: Geshan Manandhar ले उपयुक्त प्रविधि जागिर खोज्न र तयारी गर्न Gemini Deep Research, NotebookLM र AI मक अन्तर्वार्ता कसरी प्रयोग गर्ने देखाउनुभयो।"
+image: "/images/events/2026/gdg-hobart-devfest-tech-job/linkedin-gdg-hobart-4.jpg"
+gallery:
+  - "/images/events/2026/gdg-hobart-devfest-tech-job/linkedin-gdg-hobart-1.jpg"
+  - "/images/events/2026/gdg-hobart-devfest-tech-job/linkedin-gdg-hobart-3.jpg"
+about:
+  en:
+    - "GDG Hobart opened its DevFest 2026 season with Bag Your First or Next Tech Job on Friday 16 October 2026, from 5:15 PM to 6:30 PM, in Room 132 of the Centenary Building on the University of Tasmania's Sandy Bay campus."
+    - "Geshan Manandhar, Technical Lead at Safewill and a Google Developer Expert for Google Cloud, gave a demo-filled talk on using AI in a job search without letting it do the thinking, showing Gemini Deep Research for finding roles that fit your skills, NotebookLM for organising interview prep and company research, Live Share for practising mock interviews, and Guided Learning for picking up new topics step by step."
+    - "The talk also walked through how hiring and interview stages work, with tips for getting an application into the top group of candidates. One line from the slides stayed with the room: build your network before you need it, because your network is your net worth."
+    - "GDG Hobart thanked UTAS for the venue, its organising team and volunteers, and everyone who came along on a Friday evening."
+  zh:
+    - "GDG Hobart 于 2026 年 10 月 16 日（星期五）下午 5:15 至 6:30，在 University of Tasmania Sandy Bay 校区 Centenary Building 132 室举办了 Bag Your First or Next Tech Job，拉开了 DevFest 2026 的序幕。"
+    - "Safewill 技术负责人、Google Cloud 方向的 Google Developer Expert Geshan Manandhar 带来一场满是演示的分享，讲解如何在求职中用好 AI，同时不把思考交给 AI，演示了用 Gemini Deep Research 寻找适合自己技能的岗位，用 NotebookLM 整理面试准备和公司调研，用 Live Share 练习模拟面试，以及用 Guided Learning 一步步学习新知识。"
+    - "演讲还介绍了招聘流程和各轮面试，并分享了让申请脱颖而出的技巧。幻灯片上的一句话让在场的人印象深刻：在需要人脉之前就要建立人脉，因为你的人脉就是你的财富。"
+    - "GDG Hobart 感谢 UTAS 提供场地，感谢组织团队和志愿者，也感谢在周五晚上前来参加的每一位。"
+  ne:
+    - "GDG Hobart ले शुक्रबार 16 अक्टोबर 2026, साँझ 5:15 देखि 6:30 सम्म University of Tasmania को स्यान्डी बे क्याम्पसको Centenary Building को कोठा 132 मा Bag Your First or Next Tech Job बाट आफ्नो DevFest 2026 सिजन सुरु गर्‍यो।"
+    - "Safewill का प्राविधिक प्रमुख र Google Cloud का Google Developer Expert Geshan Manandhar ले सोच्ने काम AI लाई नसुम्पी जागिर खोजमा AI कसरी प्रयोग गर्ने भन्नेमा धेरै डेमोसहितको प्रस्तुति दिनुभयो। उहाँले आफ्नो सीपसँग मिल्ने जागिर खोज्न Gemini Deep Research, अन्तर्वार्ता तयारी र कम्पनी अनुसन्धान मिलाउन NotebookLM, मक अन्तर्वार्ता अभ्यास गर्न Live Share, र नयाँ विषय चरणबद्ध सिक्न Guided Learning देखाउनुभयो।"
+    - "उहाँले भर्ना प्रक्रिया र अन्तर्वार्ताका चरणहरू पनि बुझाउनुभयो र आवेदनलाई अगाडि पुर्‍याउने सुझाव दिनुभयो। उहाँको स्लाइडको एउटा वाक्य सबैको मनमा बस्यो: सम्पर्क चाहिनुअघि नै सम्पर्क बनाउनुहोस्, किनकि तपाईंको सम्पर्क नै तपाईंको सम्पत्ति हो।"
+    - "GDG Hobart ले स्थलका लागि UTAS, आयोजक टोली र स्वयंसेवकहरू, र शुक्रबार साँझ आइपुगेका सबैलाई धन्यवाद दियो।"
+references:
+  - title: "GDG Hobart – Official Event Listing"
+    url: "https://gdg.community.dev/events/details/google-gdg-hobart-presents-devfest-2026-bag-your-first-or-next-tech-job/"
+  - title: "LinkedIn – GDG Hobart, DevFest 2026 Tech Job Night Recap"
+    url: "https://www.linkedin.com/feed/update/urn:li:activity:7517102207075352577/"
+linkedin_posts:
+  - name: "GDG Hobart"
+    role: "Google Developer Group, Hobart"
+    avatar: "/images/events/2026/gdg-hobart-ai-agents/linkedin-gdg-hobart-avatar.jpg"
+    images:
+      - "/images/events/2026/gdg-hobart-devfest-tech-job/linkedin-gdg-hobart-1.jpg"
+      - "/images/events/2026/gdg-hobart-devfest-tech-job/linkedin-gdg-hobart-2.jpg"
+      - "/images/events/2026/gdg-hobart-devfest-tech-job/linkedin-gdg-hobart-3.jpg"
+      - "/images/events/2026/gdg-hobart-devfest-tech-job/linkedin-gdg-hobart-4.jpg"
+    content:
+      en: "Community building isn't about chasing packed rooms every single time, it's about consistency, showing up, and delivering genuine value."
+      zh: "社区建设不是每一次都追求座无虚席，而是坚持、到场，并带来真正的价值。"
+      ne: "समुदाय निर्माण भनेको हरेक पटक भरिएको कोठा खोज्नु होइन, निरन्तरता, उपस्थित हुनु र साँचो मूल्य दिनु हो।"
+    summary:
+      en: "GDG Hobart's recap of the night: not the biggest crowd of the year, but deep questions and good conversations. Geshan Manandhar's demos covered Gemini Deep Research, NotebookLM and mock interviews, and the post thanks UTAS, the organising team, volunteers and attendees."
+      zh: "GDG Hobart 对当晚的回顾：人数不是今年最多，但提问深入、交流很有质量。Geshan Manandhar 演示了 Gemini Deep Research、NotebookLM 和模拟面试。帖子感谢了 UTAS、组织团队、志愿者和参与者。"
+      ne: "रातबारे GDG Hobart को समीक्षा: वर्षकै ठूलो भीड थिएन, तर गहिरा प्रश्न र राम्रा कुराकानी भए। Geshan Manandhar का डेमोले Gemini Deep Research, NotebookLM र मक अन्तर्वार्ता समेटे, र पोस्टले UTAS, आयोजक टोली, स्वयंसेवक र सहभागीहरूलाई धन्यवाद दिन्छ।"
+    url: "https://www.linkedin.com/feed/update/urn:li:activity:7517102207075352577/"

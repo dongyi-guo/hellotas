@@ -1,4 +1,4 @@
-// Site scripts: mobile menu, image carousels, the TUSA event tabs, LinkedIn reader view, events filter and search, event sub-bar, copy-link buttons,
+// Site scripts: mobile menu, image carousels, the TUSA event tabs, LinkedIn reader view and post series, cards / list switches, events filter and search, event sub-bar, copy-link buttons,
 // the photo viewer, sliding toggle pills and animated in-page changes.
 // Sliding is plain CSS scroll-snap, so swiping and scrolling still work if this file fails to load.
 (function () {
@@ -52,6 +52,30 @@
     requestAnimationFrame(function () { group.classList.add('seg-animate'); }); // no slide-in on first paint
     new MutationObserver(place).observe(group, { subtree: true, attributes: true, attributeFilter: ['aria-pressed'] });
     if (window.ResizeObserver) new ResizeObserver(place).observe(group);
+  }
+
+  // Cards / List switch on a section ([data-switch="storage key"]): buttons [data-switch-to="cards"|"list"] show the
+  // matching [data-switch-view] blocks and hide the others; the choice is remembered on this device. Without this
+  // script the views the HTML leaves visible stay as they are (cards on the GDG Hobart page).
+  function initSwitch(section) {
+    var key = section.getAttribute('data-switch');
+    var buttons = section.querySelectorAll('[data-switch-to]');
+    var views = section.querySelectorAll('[data-switch-view]');
+    function set(value) {
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-switch-to') === value ? 'true' : 'false'); });
+      views.forEach(function (v) { v.hidden = v.getAttribute('data-switch-view') !== value; });
+    }
+    var start = null;
+    try { start = localStorage.getItem(key); } catch (err) { /* private mode */ }
+    if (start === 'list' || start === 'cards') set(start);
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var value = b.getAttribute('data-switch-to');
+        if (b.getAttribute('aria-pressed') === 'true') return;
+        transition(function () { set(value); });
+        try { localStorage.setItem(key, value); } catch (err) { /* private mode */ }
+      });
+    });
   }
 
   // Auto-advance ring, shared by the photo carousels and the Happening page (window.siteAutoAdvance).
@@ -261,27 +285,68 @@
     }
   }
 
-  // LinkedIn reader view (4+ posts): author tabs show one full post at a time.
+  // Swap which of `els` is shown, fading the new one in on top of the old one. The old one stays fully shown
+  // underneath until the new one has faded in, so the card's white and its shadow never flicker (the new card has no
+  // shadow while it fades). hide/show say how one is put away and brought back. Reduced motion: just swap.
+  function fadeSwap(state, els, index, hide, show, animate) {
+    var incoming = els[index];
+    clearTimeout(state.timer);
+    els.forEach(function (el) { el.classList.remove('is-entering'); });
+    incoming.classList.remove('is-leaving');
+    show(incoming);
+    var outgoing = state.current;
+    state.current = incoming;
+    function settle() {
+      els.forEach(function (el) {
+        el.classList.remove('is-entering', 'is-leaving');
+        if (el !== incoming) hide(el);
+      });
+    }
+    if (!animate || reduceMotion || !outgoing || outgoing === incoming) { settle(); return; }
+    els.forEach(function (el) { if (el.classList.contains('is-leaving') || el === outgoing) { el.classList.add('is-leaving'); el.inert = true; } });
+    incoming.classList.add('is-entering');
+    state.timer = setTimeout(settle, 380);
+  }
+
+  // LinkedIn reader view (4+ people): one face per person, showing their post (or their posts, initSeries).
+  // Every person's post sits in the same spot (.lp-stage), which is as tall as the tallest one, so the card keeps
+  // one height and nothing below jumps; fit() measures that in one go and hides the others again straight away,
+  // so their photos still only load when someone picks that person. Picking a person fades their post in.
   // Without this script every post stays visible, stacked.
   function initReader(reader) {
     var tabs = reader.querySelectorAll('.lp-tab');
-    var panels = reader.querySelectorAll('.lp-panel');
+    var panels = Array.prototype.slice.call(reader.querySelectorAll('.lp-panel'));
+    var stage = reader.querySelector('.lp-stage');
     var counter = reader.querySelector('.lp-current');
     var index = 0;
+    var fade = {};
 
-    function show(i, focusTab) {
+    function hidePanel(p) { p.hidden = true; p.inert = false; }
+    function showPanel(p) { p.hidden = false; p.inert = false; }
+
+    function show(i, focusTab, animate) {
       index = (i + tabs.length) % tabs.length;
       tabs.forEach(function (tab, j) {
         var on = j === index;
         tab.setAttribute('aria-selected', on ? 'true' : 'false');
         tab.tabIndex = on ? 0 : -1;
-        panels[j].hidden = !on;
       });
+      fadeSwap(fade, panels, index, hidePanel, showPanel, animate !== false);
       counter.textContent = index + 1;
       if (focusTab) tabs[index].focus({ preventScroll: true });
       // Keep the selected face in the middle of the strip when it scrolls (many posts)
       var tab = tabs[index];
       if (list.scrollWidth > list.clientWidth) list.scrollTo({ left: tab.offsetLeft - (list.clientWidth - tab.offsetWidth) / 2, behavior: 'smooth' });
+    }
+
+    // Lay every post out at once, read the tallest, hide them again before the browser paints or loads anything
+    function fit() {
+      var was = panels.map(function (p) { return p.hidden; });
+      stage.style.minHeight = '';
+      panels.forEach(function (p) { p.hidden = false; });
+      var tallest = stage.offsetHeight;
+      panels.forEach(function (p, j) { p.hidden = was[j]; });
+      stage.style.minHeight = tallest + 'px';
     }
 
     var list = reader.querySelector('.lp-tablist');
@@ -290,7 +355,14 @@
       list.classList.toggle('at-end', list.scrollLeft >= list.scrollWidth - list.clientWidth - 2);
     }
     list.addEventListener('scroll', edges, { passive: true });
-    window.addEventListener('resize', edges);
+    var width = window.innerWidth;
+    var pending = false;
+    window.addEventListener('resize', function () {
+      edges();
+      if (pending || window.innerWidth === width) return; // phones fire resize when the address bar slides
+      pending = true;
+      requestAnimationFrame(function () { pending = false; width = window.innerWidth; fit(); });
+    });
     edges();
 
     tabs.forEach(function (tab, j) {
@@ -304,7 +376,80 @@
     reader.querySelector('.lp-next').addEventListener('click', function () { show(index + 1); });
 
     reader.classList.add('is-ready');
-    show(0);
+    show(0, false, false);
+    fit();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+    window.addEventListener('load', fit);
+  }
+
+  // Someone's posts about an event, when they posted more than once ([data-series], partials/linkedin-person.html).
+  // The posts sit on top of each other (CSS grid), so the card keeps the height of the longest one and nothing
+  // below jumps; the next one fades in over the last (fadeSwap). Under the card go ‹ ›, one dot per post, "1 / 3"
+  // and the auto-advance ring, which moves on every data-autoplay ms and loops round. The ring holds while the
+  // pointer is over the posts (someone reading), while the posts are hidden (another person is selected in the
+  // reader) or scrolled off screen, and starts paused for people who prefer reduced motion.
+  // Without this script every post stays visible, one after another.
+  function initSeries(series) {
+    var items = Array.prototype.slice.call(series.children).filter(function (el) { return el.classList.contains('lp-series-item'); });
+    if (items.length < 2) return;
+    var nav = document.createElement('div');
+    nav.className = 'lp-series-nav';
+    nav.innerHTML = '<button type="button" class="lp-series-btn" data-series-prev>‹</button>' +
+      '<span class="lp-series-dots"></span>' +
+      '<button type="button" class="lp-series-btn" data-series-next>›</button>' +
+      '<span class="lp-series-count" aria-hidden="true"></span>';
+    nav.querySelector('[data-series-prev]').setAttribute('aria-label', series.dataset.labelPrev);
+    nav.querySelector('[data-series-next]').setAttribute('aria-label', series.dataset.labelNext);
+    var dots = nav.querySelector('.lp-series-dots');
+    var counter = nav.querySelector('.lp-series-count');
+    items.forEach(function (_, j) {
+      var dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = 'lp-series-dot';
+      dot.setAttribute('aria-label', (j + 1) + ' / ' + items.length);
+      dot.addEventListener('click', function () { show(j); });
+      dots.appendChild(dot);
+    });
+    series.appendChild(nav);
+    var index = 0;
+    var auto = null;
+    var fade = {};
+
+    function hideItem(item) { item.classList.remove('is-current'); item.inert = true; item.setAttribute('aria-hidden', 'true'); }
+    function showItem(item) { item.classList.add('is-current'); item.inert = false; item.removeAttribute('aria-hidden'); }
+
+    function show(i, animate) {
+      index = (i + items.length) % items.length;
+      fadeSwap(fade, items, index, hideItem, showItem, animate !== false);
+      Array.prototype.forEach.call(dots.children, function (dot, j) {
+        if (j === index) dot.setAttribute('aria-current', 'true'); else dot.removeAttribute('aria-current');
+      });
+      counter.textContent = (index + 1) + ' / ' + items.length;
+      if (auto) auto.reset(); // a new post gets a full turn of the ring
+    }
+
+    nav.querySelector('[data-series-prev]').addEventListener('click', function () { show(index - 1); });
+    nav.querySelector('[data-series-next]').addEventListener('click', function () { show(index + 1); });
+
+    var holding = false;
+    var onScreen = true;
+    series.addEventListener('pointerenter', function () { holding = true; });
+    series.addEventListener('pointerleave', function () { holding = false; });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) { onScreen = entries[0].isIntersecting; }).observe(series);
+    }
+    if (series.dataset.autoplay) {
+      var ring = ringButton(series.dataset.labelPause, series.dataset.labelPlay, 'lp-series-ring');
+      nav.appendChild(ring);
+      auto = autoAdvance(ring, {
+        delay: Number(series.dataset.autoplay),
+        next: function () { show(index + 1); },
+        held: function () { return holding || !onScreen || series.offsetParent === null; }
+      });
+    }
+
+    series.classList.add('is-ready');
+    show(0, false);
   }
 
   // Photo viewer: clicking a photo inside any [data-lightbox] group shows it large.
@@ -944,7 +1089,9 @@
   document.querySelectorAll('[data-copy]').forEach(initCopy);
   document.querySelectorAll('[data-event-filter]').forEach(initEventFilter);
   document.querySelectorAll('[data-subbar]').forEach(initSubbar);
+  document.querySelectorAll('[data-series]').forEach(initSeries);
   document.querySelectorAll('[data-reader]').forEach(initReader);
+  document.querySelectorAll('[data-switch]').forEach(initSwitch);
   initLightbox();
   // After the deferred page scripts (happening.js builds its calendar toggle) have run
   document.addEventListener('DOMContentLoaded', function () {

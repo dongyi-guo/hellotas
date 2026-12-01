@@ -39,6 +39,7 @@
       <li><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false">{{ if eq .format "online" }}<rect x="1.75" y="2.75" width="12.5" height="8.5" rx="1.5"/><path d="M5.5 14h5M8 11.25V14"/>{{ else }}<path d="M8 14.5s-4.75-4-4.75-7.75a4.75 4.75 0 0 1 9.5 0C12.75 10.5 8 14.5 8 14.5z"/><circle cx="8" cy="6.75" r="1.6"/>{{ end }}</svg><span>{{ if eq .format "online" }}{{ .formatLabel }}{{ else }}{{ .location }}{{ end }}{{ with .host }} · {{ . }}{{ end }}</span></li>
       {{ with .cost }}<li><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false"><path d="M8.6 1.75H13a1.25 1.25 0 0 1 1.25 1.25v4.4a1.25 1.25 0 0 1-.37.88l-6.1 6.1a1.25 1.25 0 0 1-1.77 0L1.62 10a1.25 1.25 0 0 1 0-1.77l6.1-6.1a1.25 1.25 0 0 1 .88-.37z"/><circle cx="10.75" cy="5.25" r="1.1"/></svg><span>{{ . }}</span></li>{{ end }}
     </ul>
+    {{ partial "event-people.html" (dict "speakers" .speakers "organisers" .organisers "host" .host) }}
     {{ with .summary }}<p class="hp-summary">{{ . }}</p>{{ end }}
     <div class="hp-actions">
       {{ with .url }}<a class="btn-primary hp-btn" href="{{ . }}" target="_blank" rel="noopener">{{ i18n "happeningOfficialPage" }} <span aria-hidden="true">↗</span><span class="sr-only"> ({{ i18n "happeningNewTab" }})</span></a>{{ end }}

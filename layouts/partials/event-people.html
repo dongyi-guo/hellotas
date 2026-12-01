@@ -1,0 +1,33 @@
+{{- /*
+  Who spoke at and who ran an event (fields speakers and organisers in data/events or data/happening).
+  Call with a dict: speakers (localised), organisers, host. Speakers show their role under their name; the host
+  (e.g. GDG Hobart) is always the first organiser. Nothing is shown when the event has neither speakers nor organisers.
+*/ -}}
+{{- $p := . -}}
+{{- $organisers := slice -}}
+{{- with $p.host }}{{ $organisers = $organisers | append . }}{{ end -}}
+{{- range $p.organisers }}{{ $organisers = $organisers | append . }}{{ end -}}
+{{- if or $p.speakers $p.organisers }}
+<dl class="gdg-people">
+  {{- with $p.speakers }}
+  <div class="gdg-row">
+    <dt>{{ i18n "gdgSpeakers" }}</dt>
+    <dd>
+      <ul class="gdg-names">
+        {{ range . }}<li><span class="gdg-name">{{ .name }}</span>{{ with .role }}<span class="gdg-role">{{ . }}</span>{{ end }}</li>{{ end }}
+      </ul>
+    </dd>
+  </div>
+  {{- end }}
+  {{- with $organisers }}
+  <div class="gdg-row">
+    <dt>{{ i18n "gdgOrganisers" }}</dt>
+    <dd>
+      <ul class="gdg-names gdg-names--inline">
+        {{ range . }}<li><span class="gdg-name">{{ . }}</span></li>{{ end }}
+      </ul>
+    </dd>
+  </div>
+  {{- end }}
+</dl>
+{{- end }}

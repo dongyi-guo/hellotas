@@ -54,7 +54,7 @@
             {{ with .Params.linkedin_posts }}
             <a class="voice-peek events-pick-peek" href="{{ $event.RelPermalink }}#linkedin">
               <span class="voice-peek-faces" aria-hidden="true">
-                {{ range first 4 . }}{{ $post := . }}{{ with .avatar }}<img src="{{ strings.TrimPrefix "/" . | relURL }}" alt="" loading="lazy" width="32" height="32">{{ else }}<span class="author-initials">{{ partial "initials.html" $post.name }}</span>{{ end }}{{ end }}
+                {{ range first 4 (partial "linkedin-authors.html" .) }}{{ $person := . }}{{ with .avatar }}<img src="{{ strings.TrimPrefix "/" . | relURL }}" alt="" loading="lazy" width="32" height="32">{{ else }}<span class="author-initials">{{ partial "initials.html" $person.name }}</span>{{ end }}{{ end }}
               </span>
               <span class="voice-peek-text">{{ i18n "linkedInPostsCount" (len .) }}</span>
             </a>
@@ -66,6 +66,20 @@
     </div>
   </div>
 </section>
+{{ end }}
+
+{{- /* GDG Hobart's own events page (issue #109, layouts/events/gdg-hobart.html) */ -}}
+{{ with site.GetPage "/events/gdg-hobart" }}
+<div class="container">
+  <a class="gdg-promo" href="{{ .RelPermalink }}">
+    <img class="gdg-promo-logo" src="{{ "images/events/2026/gdg-hobart-ai-agents/linkedin-gdg-hobart-avatar.jpg" | relURL }}" alt="" width="56" height="56" loading="lazy">
+    <span class="gdg-promo-text">
+      <span class="gdg-promo-title">{{ i18n "gdgPromoTitle" }}</span>
+      <span class="gdg-promo-sub">{{ i18n "gdgPromoText" }}</span>
+    </span>
+    <span class="gdg-promo-cta">{{ i18n "gdgPromoButton" }} <span aria-hidden="true">→</span></span>
+  </a>
+</div>
 {{ end }}
 
 <section class="container" data-event-filter>
@@ -102,7 +116,10 @@
   <div class="year-divider"></div>
 
   <div class="events-grid">
-    {{ range $.Pages.ByWeight }}
+    {{- /* Newest first by date; events with no date yet go last, in weight order. Pinned ones are also up top. */ -}}
+    {{ $dated := slice }}{{ $undated := slice }}
+    {{ range $.Pages.ByWeight }}{{ if eq .Params.year $year }}{{ if .Date.IsZero }}{{ $undated = $undated | append . }}{{ else }}{{ $dated = $dated | append . }}{{ end }}{{ end }}{{ end }}
+    {{ range (sort $dated "Date" "desc") | append $undated }}
     {{ if eq .Params.year $year }}
     {{ $event := . }}
     {{- /* Everything a visitor might search for: name, type and topics (kept as search words), place, date, cost, write-up and LinkedIn posts */ -}}
@@ -149,9 +166,10 @@
         {{ with $event.Params.linkedin_posts }}
         <a class="voice-peek" href="{{ $event.RelPermalink }}#linkedin">
           <span class="voice-peek-faces" aria-hidden="true">
-            {{ range first 4 . }}
-            {{ $post := . }}
-            {{ with .avatar }}<img src="{{ strings.TrimPrefix "/" . | relURL }}" alt="" loading="lazy" width="32" height="32">{{ else }}<span class="author-initials">{{ partial "initials.html" $post.name }}</span>{{ end }}
+            {{/* One face per person, however many times they posted */}}
+            {{ range first 4 (partial "linkedin-authors.html" .) }}
+            {{ $person := . }}
+            {{ with .avatar }}<img src="{{ strings.TrimPrefix "/" . | relURL }}" alt="" loading="lazy" width="32" height="32">{{ else }}<span class="author-initials">{{ partial "initials.html" $person.name }}</span>{{ end }}
             {{ end }}
           </span>
           <span class="voice-peek-text">{{ i18n "linkedInPostsCount" (len .) }}</span>
