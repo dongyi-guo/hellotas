@@ -1,0 +1,22 @@
+# Added by the event collector from SecTalks Hobart on 2026-12-01.
+# Edit anything. The collector only ever changes start and end, when the organiser does.
+title:
+  en: "SecTalks Hobart - December 2026 - Social Night & Community Meeting"
+start: "2026-12-08T18:00:00+11:00"
+end: "2026-12-08T20:00:00+11:00"
+type: "meetup"
+format: "in_person"
+topics: [cyber, community]
+host: "SecTalks Hobart"
+location:
+  en: "Telegraph Hotel, 19 Morrison St, Hobart TAS 7000, Australia"
+cost:
+  en: "See the official page"
+  zh: "详见官方页面"
+  ne: "आधिकारिक पृष्ठ हेर्नुहोस्"
+summary:
+  en: "Let's celebrate a fantastic year of talks, workshops and demos by having a beer and parma at the Telegraph Hotel."
+image: "/images/happening/sectalks-hobart-december-2026-social-night-community/sectalks-hobart-december-2026-social-night-community-1.jpg"
+url: "https://www.meetup.com/sectalks-hobart/events/317650370/"
+source: "sectalks-hobart"
+added: "2026-12-01"
