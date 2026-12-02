@@ -49,7 +49,8 @@ def site(tmp_path: Path) -> Path:
     shutil.copy(REPO / "collector" / "sources.yaml", tmp_path / "collector" / "sources.yaml")
     happening = tmp_path / "data" / "happening"
     happening.mkdir(parents=True)
-    shutil.copy(REPO / "data" / "happening" / "gdg-hobart-devfest-2026.yaml", happening)
+    # DevFest 2026 was still upcoming on NOW; the real file has since moved to the archive, so the tests keep a copy
+    shutil.copy(FIXTURES / "happening" / "gdg-hobart-devfest-2026.yaml", happening)
     shutil.copy(REPO / "data" / "happening" / "acs-get-a-job-in-data.yaml", happening)
     archive = tmp_path / "data" / "events" / "2026"
     archive.mkdir(parents=True)

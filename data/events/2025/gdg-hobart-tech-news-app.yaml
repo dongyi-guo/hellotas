@@ -9,7 +9,7 @@ topics: [ai, development]
 host: "GDG Hobart"
 speakers:
   - name: "Lovee Jain"
-    role: { en: "Senior Software Engineer, Prezzee", zh: "Prezzee 高级软件工程师", ne: "Prezzee का वरिष्ठ सफ्टवेयर इन्जिनियर" }
+    role: {en: "Senior Software Engineer, Prezzee", zh: "Prezzee 高级软件工程师", ne: "Prezzee का वरिष्ठ सफ्टवेयर इन्जिनियर"}
 location:
   en: "Centenary Building, UTAS Sandy Bay"
   zh: "UTAS Sandy Bay校区Centenary Building"

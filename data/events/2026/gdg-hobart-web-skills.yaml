@@ -9,7 +9,7 @@ topics: [networking, webDev]
 host: "GDG Hobart"
 speakers:
   - name: "Lake Hopkins"
-    role: { en: "Web Developer, University of Tasmania", zh: "University of Tasmania 网页开发者", ne: "University of Tasmania का वेब डेभलपर" }
+    role: {en: "Web Developer, University of Tasmania", zh: "University of Tasmania 网页开发者", ne: "University of Tasmania का वेब डेभलपर"}
 organisers: ["Yu Wang"]
 location: "Room 134, Centenary Building, UTAS Sandy Bay"
 cost:

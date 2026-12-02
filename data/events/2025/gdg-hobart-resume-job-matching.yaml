@@ -9,7 +9,7 @@ topics: [ai, careers]
 host: "GDG Hobart"
 speakers:
   - name: "Prasiddha Bista"
-    role: { en: "Senior Software Engineer (Cloud and DevOps), Versent", zh: "Versent 高级软件工程师（云与 DevOps）", ne: "Versent का वरिष्ठ सफ्टवेयर इन्जिनियर (क्लाउड र DevOps)" }
+    role: {en: "Senior Software Engineer (Cloud and DevOps), Versent", zh: "Versent 高级软件工程师（云与 DevOps）", ne: "Versent का वरिष्ठ सफ्टवेयर इन्जिनियर (क्लाउड र DevOps)"}
 organisers: ["Roshani Ghimire"]
 location:
   en: "Centenary Building, UTAS Sandy Bay"
