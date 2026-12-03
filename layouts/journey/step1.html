@@ -18,13 +18,7 @@
         <ol class="journey-first-grid">
           {{ range $i, $s := hugo.Data.journey.step1.firstSteps }}
           <li class="journey-first-card">
-            <span class="journey-first-icon" aria-hidden="true">
-              <img src="{{ printf "icons/journey/%s.svg" $s.icon | relURL }}"
-                   alt=""
-                   width="24"
-                   height="24">
-              <span class="journey-first-num">{{ add $i 1 }}</span>
-            </span>
+            <span class="journey-first-num" aria-hidden="true">{{ add $i 1 }}</span>
 
             <div>
               <h3>{{ i18n $s.titleKey }}</h3>

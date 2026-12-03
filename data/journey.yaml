@@ -1,33 +1,27 @@
 step1:
   firstSteps:
-    - icon: "smartphone"
-      titleKey: journeyStep1First1Title
+    - titleKey: journeyStep1First1Title
       textKey: journeyStep1First1Text
       links:
         - { labelKey: journeyStep1LinkMovingGuide, href: "https://www.utas.edu.au/uni-life/moving" }
-    - icon: "house"
-      titleKey: journeyStep1First2Title
+    - titleKey: journeyStep1First2Title
       textKey: journeyStep1First2Text
       links:
         - { labelKey: journeyStep1LinkFindRoom, href: "#accommodation" }
-    - icon: "landmark"
-      titleKey: journeyStep1First3Title
+    - titleKey: journeyStep1First3Title
       textKey: journeyStep1First3Text
       links:
         - { label: CommBank, href: "https://www.commbank.com.au/moving-to-australia/study-in-australia.html" }
         - { labelKey: journeyStep1LinkHobartBranch, href: "https://www.commbank.com.au/personal/locate-us/tas/hobart/067000.html" }
-    - icon: "file-text"
-      titleKey: journeyStep1First4Title
+    - titleKey: journeyStep1First4Title
       textKey: journeyStep1First4Text
       links:
         - { labelKey: journeyStep1LinkAto, href: "https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn/foreign-passport-holders-permanent-migrants-and-temporary-visitors-tfn-application" }
-    - icon: "bus"
-      titleKey: journeyStep1First5Title
+    - titleKey: journeyStep1First5Title
       textKey: journeyStep1First5Text
       links:
         - { labelKey: journeyStep1LinkMetro, href: "https://www.metrotas.com.au/communication/blog/2026/free-bus-travel-2026/" }
-    - icon: "briefcase-business"
-      titleKey: journeyStep1First6Title
+    - titleKey: journeyStep1First6Title
       textKey: journeyStep1First6Text
       links:
         - { label: Seek, href: "https://www.seek.com.au/" }
