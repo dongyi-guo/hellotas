@@ -236,6 +236,19 @@ def test_changing_the_forwarded_header_does_not_reset_the_limit(client, app):
     assert codes[:20] == [202] * 20 and codes[20] == 429  # 20 an hour per visitor, whatever the first entry says
 
 
+def test_the_limiter_forgets_visitors_it_has_not_seen_for_a_day(monkeypatch):
+    from hellotas_api import limits
+    clock = [1000.0]
+    monkeypatch.setattr(limits.time, "monotonic", lambda: clock[0])
+    limiter = limits.Limiter()
+    for i in range(50):
+        limiter.hit("subscribe", f"visitor-{i}")
+    assert len(limiter) == 50
+    clock[0] += 86400 + limits.SWEEP_SECONDS + 1  # longer than the longest limit
+    limiter.hit("subscribe", "someone-new")
+    assert len(limiter) == 1
+
+
 def test_expired_sessions_and_old_links_are_deleted(client, app):
     from datetime import datetime
 

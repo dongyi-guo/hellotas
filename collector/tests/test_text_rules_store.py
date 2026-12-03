@@ -69,10 +69,16 @@ def test_an_event_already_on_the_site_is_recognised(site):
 
 
 def test_dates_are_only_updated_on_files_the_collector_wrote(site):
-    s = Site(site, HOBART)
-    hand_made = next(e for e in s.entries if e.slug == "careers-webinar")
     moved = _ev(start=parse_when("2027-03-02T17:30:00+11:00", HOBART)[0])
+    hand_made = next(e for e in Site(site, HOBART).entries if e.slug == "careers-webinar")
     assert update_dates(hand_made, moved, HOBART) == []
-    hand_made.data["source"] = "acs"  # pretend the collector wrote it
-    assert update_dates(hand_made, moved, HOBART)
-    assert "2027-03-02T17:30:00+11:00" in hand_made.path.read_text(encoding="utf-8")
+
+    # The same file, written by the collector: only its start line changes, everything else stays as it was
+    path = hand_made.path
+    path.write_text(path.read_text(encoding="utf-8") + 'source: "acs"\n', encoding="utf-8")
+    before = path.read_text(encoding="utf-8").splitlines()
+    collector_made = next(e for e in Site(site, HOBART).entries if e.slug == "careers-webinar")
+    assert update_dates(collector_made, moved, HOBART)
+    after = path.read_text(encoding="utf-8").splitlines()
+    assert len(after) == len(before)
+    assert [b for a, b in zip(before, after, strict=True) if a != b] == ['start: "2027-03-02T17:30:00+11:00"']
