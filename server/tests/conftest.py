@@ -20,13 +20,13 @@ def iso(days: float) -> str:
 
 
 EVENTS = [
-    {"id": "gdg-hobart-devfest-2026", "title": "GDG Hobart DevFest 2026", "start": iso(3), "end": iso(3.1),
-     "format": "in_person", "location": "Centenary Building", "topics": ["ai", "development"], "host": "GDG Hobart",
-     "cost": "Free", "summary": "Gemini in Android Studio.", "url": "https://gdg.community.dev/x/",
-     "page": "https://site.example/happening/#event-gdg-hobart-devfest-2026", "all_day": False, "date_tbc": False},
-    {"id": "acs-get-a-job-in-data", "title": "How to Get a Job in Data", "start": iso(10), "end": iso(10.05),
-     "format": "online", "location": "", "topics": ["careers", "data"], "host": "ACS", "cost": "Free for members",
-     "summary": "What employers want.", "url": "https://acs.example/data", "page": "https://site.example/happening/#event-acs",
+    {"id": "meetup-soon", "title": "Test meetup soon", "start": iso(3), "end": iso(3.1),
+     "format": "in_person", "location": "Centenary Building", "topics": ["ai", "development"], "host": "Test Host",
+     "cost": "Free", "summary": "A meetup three days from now.", "url": "https://gdg.community.dev/x/",
+     "page": "https://site.example/happening/#event-meetup-soon", "all_day": False, "date_tbc": False},
+    {"id": "careers-webinar", "title": "Test careers webinar", "start": iso(10), "end": iso(10.05),
+     "format": "online", "location": "", "topics": ["careers", "data"], "host": "Test Host", "cost": "Free for members",
+     "summary": "A webinar ten days from now.", "url": "https://acs.example/data", "page": "https://site.example/happening/#event-careers-webinar",
      "all_day": False, "date_tbc": False},
     {"id": "old-meetup", "title": "An event that is over", "start": iso(-5), "end": iso(-4.9), "format": "in_person",
      "location": "Hobart", "topics": ["community"], "host": "SecTalks", "cost": "", "summary": "",

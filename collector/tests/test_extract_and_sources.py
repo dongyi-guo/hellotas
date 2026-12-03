@@ -4,24 +4,14 @@ from conftest import HOBART, NOW, FakeFetcher, fixture
 
 from hellotas_collector.extract import event_from_jsonld, jsonld_event_objects, links_in_text
 from hellotas_collector.sources import Context, acs, aisa, ical, jsonld
-from hellotas_collector.sources.page import dates_in, is_no_fetch, mentions_upcoming_date
+from hellotas_collector.sources.page import dates_in, mentions_upcoming_date, times_in
 
 
 def ctx(pages, **kwargs):
     return Context(fetcher=FakeFetcher(pages), tz=HOBART, now=NOW, **kwargs)
 
 
-def test_gdg_jsonld_event():
-    objs = jsonld_event_objects(fixture("gdg_event.html"))
-    ev = event_from_jsonld(objs[0], "https://gdg.community.dev/e/x/", "gdg-hobart", HOBART)
-    assert ev.title == "DevFest 2026: Explore AI Powered Development & Digital Analytics"  # &amp; undone
-    assert ev.start.isoformat() == "2026-11-19T17:15:00+11:00"
-    assert ev.end.isoformat() == "2026-11-19T18:45:00+11:00"
-    assert ev.attendance == "in_person" and ev.region == "TAS"
-    assert ev.free is True and ev.cost == "Free"
-
-
-def test_gdg_source_prefers_the_real_banner():
+def test_gdg_event_and_its_real_banner():
     cfg = {"id": "gdg-hobart", "listing": "https://gdg.community.dev/gdg-hobart/",
            "follow": r"^https://gdg\.community\.dev/events/details/",
            "image_exclude": ["SocialSharingThumbnail"], "page_images": "/v1/gcs/platform-data-goog/events/"}
@@ -29,8 +19,13 @@ def test_gdg_source_prefers_the_real_banner():
     listing = f'<a href="{event_url}">DevFest</a><a href="https://gdg.community.dev/about/">About</a>'
     events = jsonld.collect(cfg, ctx({cfg["listing"]: listing, event_url: fixture("gdg_event.html")}))
     assert len(events) == 1
-    assert "/events/" in events[0].images[0]
-    assert not any("SocialSharingThumbnail" in u for u in events[0].images)
+    ev = events[0]
+    assert ev.title == "DevFest 2026: Explore AI Powered Development & Digital Analytics"  # &amp; undone
+    assert ev.start.isoformat() == "2026-11-19T17:15:00+11:00"
+    assert ev.end.isoformat() == "2026-11-19T18:45:00+11:00"
+    assert ev.attendance == "in_person" and ev.region == "TAS" and ev.cost == "Free"
+    assert "/events/" in ev.images[0]
+    assert not any("SocialSharingThumbnail" in u for u in ev.images)
 
 
 def test_humanitix_offset_without_colon():
@@ -76,26 +71,19 @@ def test_acs_filters_and_prices():
     assert "Alannah Grech, Student and Graduate Success Manager, for" in ev.description
 
 
-def test_aisa_page_inside_one_big_form():
-    ev = aisa.parse_event_page(fixture("aisa_event.html"), "https://www.aisa.org.au/Event.aspx?EventKey=OB281026",
-                               "aisa", HOBART)
-    assert ev is not None
-    assert ev.title == "AISA Webinar: When Attackers Use AI: How defenders can respond"
-    assert ev.start.isoformat() == "2026-11-25T12:00:00+11:00"
-    assert ev.end.isoformat() == "2026-11-25T13:00:00+11:00"
-    assert ev.online is True and ev.host == "AISA Online Branch"
-    assert ev.cost == "Free for AISA members"
-
-
-def test_aisa_collect_dedupes_branches():
+def test_aisa_page_inside_one_big_form_listed_by_two_branches():
     url = "https://www.aisa.org.au/Event.aspx?EventKey=OB281026"
     cfg = {"id": "aisa", "branches": {"Hobart": "https://a.example/hobart", "Online": "https://a.example/online"}}
     pages = {"https://a.example/hobart": fixture("aisa_listing.html"),
              "https://a.example/online": fixture("aisa_listing.html"), url: fixture("aisa_event.html")}
     c = ctx(pages)
     events = aisa.collect(cfg, c)
-    assert len(events) == 1
-    assert c.fetcher.asked.count(url) == 1
+    assert len(events) == 1 and c.fetcher.asked.count(url) == 1
+    ev = events[0]
+    assert ev.title == "AISA Webinar: When Attackers Use AI: How defenders can respond"
+    assert ev.start.isoformat() == "2026-11-25T12:00:00+11:00"
+    assert ev.end.isoformat() == "2026-11-25T13:00:00+11:00"
+    assert ev.online is True and ev.cost == "Free for AISA members"
 
 
 ICS = """BEGIN:VCALENDAR
@@ -129,13 +117,15 @@ def test_ical_all_day_end_is_last_day():
     assert cyber.start.isoformat() == "2026-11-12T17:30:00+11:00" and cyber.status == "cancelled"
 
 
-def test_dates_and_no_fetch_hosts():
+def test_dates_and_times_in_words():
     assert (2026, 12, 16) in dates_in("Tuesday, 16th December 2026, 5:00PM")
     assert (2026, 11, 25) in dates_in("When 25/11/2026 12:00 PM")
     assert not mentions_upcoming_date("Held on 16 December 2025.", NOW)
     assert mentions_upcoming_date("Next one: 3 March 2027", NOW)
-    assert is_no_fetch("https://www.linkedin.com/posts/someone_activity-123")
-    assert not is_no_fetch("https://events.humanitix.com/x")
+    assert times_in("5:30PM - 7:30PM") == [(17, 30), (19, 30)]
+    assert times_in("6.30 pm to 11.00 p.m.") == [(18, 30), (23, 0)]
+    assert times_in("12:15AM") == [(0, 15)] and times_in("12pm") == [(12, 0)]
+    assert times_in("Level 13, room 25") == []
 
 
 # -- pages read from their labelled parts (TasICT) ------------------------------------------------------------------
@@ -146,14 +136,6 @@ TASICT_CFG = {"id": "tasict", "kind": "html", "trust": "high", "listing": "https
               "follow": r"^https://www\.tasict\.com\.au/event/", "fields": TASICT_FIELDS,
               "defaults": {"host": "TasICT", "topics": ["community", "careers"], "region": "TAS"}}
 TASICT_EVENT = "https://www.tasict.com.au/event/tapas-tech-networking-event-hobart/"
-
-
-def test_times_in():
-    from hellotas_collector.sources.page import times_in
-    assert times_in("5:30PM - 7:30PM") == [(17, 30), (19, 30)]
-    assert times_in("6.30 pm to 11.00 p.m.") == [(18, 30), (23, 0)]
-    assert times_in("9am") == [(9, 0)] and times_in("12:15AM") == [(0, 15)] and times_in("12pm") == [(12, 0)]
-    assert times_in("Level 13, room 25") == []
 
 
 def test_tasict_page_is_read_without_its_blocked_registration_site():

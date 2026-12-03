@@ -1,0 +1,13 @@
+title:
+  en: "Test data: a careers webinar"
+start: "2027-02-23T17:30:00+11:00"
+end: "2027-02-23T18:30:00+11:00"
+type: "webinar"
+format: "online"
+topics: [careers]
+host: "ACS"
+summary:
+  en: "An upcoming event written by hand, for the tests."
+image: "/images/happening/careers-webinar/careers-webinar-1.jpg"
+url: "https://www.acs.org.au/cpd-education/event-detail.html?eventId=TEST0001"
+added: "2026-10-26"

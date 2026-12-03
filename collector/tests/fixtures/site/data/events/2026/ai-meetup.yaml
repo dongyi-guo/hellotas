@@ -1,0 +1,12 @@
+title:
+  en: "Test data: an AI meetup that is over"
+start: "2026-06-18T17:15:00+10:00"
+end: "2026-06-18T18:45:00+10:00"
+type: "meetup"
+topics: [ai]
+host: "Test Host"
+summary:
+  en: "A past event in the archive, for the tests."
+references:
+  - title: "A post about it"
+    url: "https://www.linkedin.com/posts/someone_ai-meetup-activity-1/"

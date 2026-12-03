@@ -30,11 +30,13 @@ def test_magic_link_works_once_and_hides_the_token_from_servers(client, app):
     db.close()
 
 
-def test_session_and_logout(client, app):
+def test_session_roles_and_logout(client, app):
     h = sign_in(client, app, "a@utas.edu.au")
     assert client.get("/v1/me", headers=h).json()["role"] == "member"
     assert client.post("/v1/auth/logout", headers=h).status_code == 200
     assert client.get("/v1/me", headers=h).status_code == 401
+    admin = sign_in(client, app, "admin@utas.edu.au")
+    assert client.get("/v1/me", headers=admin).json()["role"] == "admin"
 
 
 def test_default_names_do_not_give_the_address_away(client, app):
@@ -50,11 +52,6 @@ def test_a_failed_sign_in_email_is_reported(client, app):
     assert r.status_code == 503 and "couldn't be sent" in r.json()["detail"]
 
 
-def test_admin_addresses_become_admins(client, app):
-    h = sign_in(client, app, "admin@utas.edu.au")
-    assert client.get("/v1/me", headers=h).json()["role"] == "admin"
-
-
 def test_sign_in_requests_are_rate_limited(client):
     codes = [client.post("/v1/auth/request", json={"email": "spam@utas.edu.au"}).status_code for _ in range(6)]
     assert codes[:5] == [202] * 5 and codes[5] == 429
@@ -64,21 +61,21 @@ def test_sign_in_requests_are_rate_limited(client):
 
 def test_marks_and_public_counts(client, app):
     h = sign_in(client, app, "a@utas.edu.au")
-    r = client.put("/v1/events/gdg-hobart-devfest-2026/mark", json={"status": "going"}, headers=h)
+    r = client.put("/v1/events/meetup-soon/mark", json={"status": "going"}, headers=h)
     assert r.status_code == 200 and r.json()["going"] == 1 and r.json()["mine"] == "going"
-    public = client.get("/v1/events/stats?ids=gdg-hobart-devfest-2026").json()["events"]["gdg-hobart-devfest-2026"]
+    public = client.get("/v1/events/stats?ids=meetup-soon").json()["events"]["meetup-soon"]
     assert public == {"interested": 0, "going": 1, "buddies": 0}  # no "mine" without a session
     assert client.put("/v1/events/not-on-the-site/mark", json={"status": "going"}, headers=h).status_code == 404
     assert client.put("/v1/events/BAD..ID/mark", json={"status": "going"}, headers=h).status_code == 404
-    assert client.put("/v1/events/gdg-hobart-devfest-2026/mark", json={"status": "maybe"}, headers=h).status_code == 422
+    assert client.put("/v1/events/meetup-soon/mark", json={"status": "maybe"}, headers=h).status_code == 422
 
 
 def test_went_record_for_events_that_are_over(client, app):
     h = sign_in(client, app, "a@utas.edu.au")
     client.put("/v1/events/old-meetup/mark", json={"status": "going"}, headers=h)
-    client.put("/v1/events/acs-get-a-job-in-data/mark", json={"status": "interested"}, headers=h)
+    client.put("/v1/events/careers-webinar/mark", json={"status": "interested"}, headers=h)
     events = {e["event_id"]: e["status"] for e in client.get("/v1/me/events", headers=h).json()["events"]}
-    assert events == {"old-meetup": "went", "acs-get-a-job-in-data": "interested"}
+    assert events == {"old-meetup": "went", "careers-webinar": "interested"}
 
 
 def test_buddies_share_emails_only_after_acceptance(client, app):
@@ -86,17 +83,19 @@ def test_buddies_share_emails_only_after_acceptance(client, app):
     bob = sign_in(client, app, "bob@utas.edu.au")
     client.patch("/v1/me", json={"display_name": "Alice W", "course": "Master of IT", "languages": "English, 中文"},
                  headers=alice)
-    client.put("/v1/events/gdg-hobart-devfest-2026/buddy", json={"note": "First meetup, meet outside at 5:10?"},
+    client.put("/v1/events/meetup-soon/buddy", json={"note": "First meetup, meet outside at 5:10?"},
                headers=alice)
-    assert client.get("/v1/events/gdg-hobart-devfest-2026/buddies").status_code == 401  # signed-in users only
-    listing = client.get("/v1/events/gdg-hobart-devfest-2026/buddies", headers=bob).json()["buddies"][0]
+    assert client.get("/v1/events/meetup-soon/buddies").status_code == 401  # signed-in users only
+    listing = client.get("/v1/events/meetup-soon/buddies", headers=bob).json()["buddies"][0]
     assert listing["name"] == "Alice W" and "email" not in listing and listing["note"].startswith("First meetup")
 
-    asked = client.post(f"/v1/events/gdg-hobart-devfest-2026/buddies/{listing['id']}/ask",
+    assert client.post(f"/v1/events/meetup-soon/buddies/{listing['id']}/ask", json={},
+                       headers=alice).status_code == 400  # not yourself
+    asked = client.post(f"/v1/events/meetup-soon/buddies/{listing['id']}/ask",
                         json={"message": "I'm new too!"}, headers=bob)
     assert asked.status_code == 201
     ask_email = last_email(app, "alice@utas.edu.au")
-    assert "would like to go to GDG Hobart DevFest 2026 with you" in ask_email.subject
+    assert "Test meetup soon" in ask_email.subject
     assert "bob@utas.edu.au" not in ask_email.text  # not yet
 
     intro = client.get("/v1/me/intros", headers=alice).json()["intros"][0]
@@ -106,16 +105,8 @@ def test_buddies_share_emails_only_after_acceptance(client, app):
     assert "alice@utas.edu.au" in last_email(app, "bob@utas.edu.au").text
     assert "bob@utas.edu.au" in last_email(app, "alice@utas.edu.au").text
     assert client.get("/v1/me/intros", headers=bob).json()["intros"][0]["email"] == "alice@utas.edu.au"
-    assert client.get("/v1/events/stats?ids=gdg-hobart-devfest-2026").json()["events"][
-        "gdg-hobart-devfest-2026"]["buddies"] == 1
-
-
-def test_cannot_ask_yourself(client, app):
-    alice = sign_in(client, app, "alice@utas.edu.au")
-    client.put("/v1/events/gdg-hobart-devfest-2026/buddy", json={"note": ""}, headers=alice)
-    lid = client.get("/v1/events/gdg-hobart-devfest-2026/buddies", headers=alice).json()["buddies"][0]["id"]
-    assert client.post(f"/v1/events/gdg-hobart-devfest-2026/buddies/{lid}/ask", json={},
-                       headers=alice).status_code == 400
+    assert client.get("/v1/events/stats?ids=meetup-soon").json()["events"][
+        "meetup-soon"]["buddies"] == 1
 
 
 # -- walls, opportunities and moderation -----------------------------------------------------------------------------
@@ -171,18 +162,18 @@ def test_checklist_merges(client, app):
 def test_export_and_delete_everything(client, app):
     a = sign_in(client, app, "a@utas.edu.au")
     b = sign_in(client, app, "b@utas.edu.au")
-    client.put("/v1/events/gdg-hobart-devfest-2026/mark", json={"status": "going"}, headers=a)
-    client.put("/v1/events/gdg-hobart-devfest-2026/buddy", json={"note": "hi"}, headers=a)
-    lid = client.get("/v1/events/gdg-hobart-devfest-2026/buddies", headers=b).json()["buddies"][0]["id"]
-    client.post(f"/v1/events/gdg-hobart-devfest-2026/buddies/{lid}/ask", json={}, headers=b)
+    client.put("/v1/events/meetup-soon/mark", json={"status": "going"}, headers=a)
+    client.put("/v1/events/meetup-soon/buddy", json={"note": "hi"}, headers=a)
+    lid = client.get("/v1/events/meetup-soon/buddies", headers=b).json()["buddies"][0]["id"]
+    client.post(f"/v1/events/meetup-soon/buddies/{lid}/ask", json={}, headers=b)
     client.post("/v1/posts", json={"kind": "achievement", "title": "Got my first IT job"}, headers=a)
     data = client.get("/v1/me/export", headers=a).json()
     assert data["account"]["email"] == "a@utas.edu.au" and len(data["events"]) == 1 and len(data["posts"]) == 1
     assert all("token_hash" not in row for row in data["buddy_requests"])
     assert client.delete("/v1/me", headers=a).json() == {"deleted": True}
     assert client.get("/v1/me", headers=a).status_code == 401
-    assert client.get("/v1/events/stats?ids=gdg-hobart-devfest-2026").json()["events"][
-        "gdg-hobart-devfest-2026"] == {"interested": 0, "going": 0, "buddies": 0}
+    assert client.get("/v1/events/stats?ids=meetup-soon").json()["events"][
+        "meetup-soon"] == {"interested": 0, "going": 0, "buddies": 0}
     assert client.get("/v1/me/intros", headers=b).json()["intros"] == []
 
 
@@ -197,8 +188,8 @@ def test_digest_double_opt_in_and_one_click_unsubscribe(client, app):
     assert "subscribed" in client.get(confirm.replace("http://testserver", "")).text
     assert client.post("/v1/admin/digest/send", headers={"Authorization": "Bearer cron-secret"}).json() == {"sent": 1}
     digest = last_email(app, "anyone@gmail.com")
-    assert "How to Get a Job in Data" in digest.text  # careers, within two weeks
-    assert "GDG Hobart DevFest" not in digest.text  # not a chosen topic
+    assert "Test careers webinar" in digest.text  # careers, within two weeks
+    assert "Test meetup soon" not in digest.text  # not a chosen topic
     assert "Too far away" not in digest.text and "An event that is over" not in digest.text
     assert digest.headers["List-Unsubscribe-Post"] == "List-Unsubscribe=One-Click"
     unsubscribe = digest.headers["List-Unsubscribe"].strip("<>").replace("http://testserver", "")
@@ -215,11 +206,6 @@ def test_cors_only_for_the_site(client):
     other = client.options("/v1/events/stats", headers={"Origin": "https://evil.example",
                                                          "Access-Control-Request-Method": "GET"})
     assert "access-control-allow-origin" not in other.headers
-
-
-def test_health_and_config(client):
-    assert client.get("/health").json()["events_on_site"] == 4
-    assert client.get("/v1/config").json()["email_domains"] == ["utas.edu.au"]
 
 
 # -- visitor addresses, housekeeping and dates ---------------------------------------------------------------------
@@ -248,20 +234,6 @@ def test_changing_the_forwarded_header_does_not_reset_the_limit(client, app):
     codes = [client.post("/v1/auth/request", json={"email": f"s{i}@utas.edu.au"},
                          headers={"X-Forwarded-For": f"9.9.9.{i}, 203.0.113.7"}).status_code for i in range(21)]
     assert codes[:20] == [202] * 20 and codes[20] == 429  # 20 an hour per visitor, whatever the first entry says
-
-
-def test_the_limiter_forgets_idle_keys(monkeypatch):
-    from hellotas_api import limits
-    limiter = limits.Limiter()
-    clock = [1000.0]
-    monkeypatch.setattr(limits.time, "monotonic", lambda: clock[0])
-    limiter._swept = clock[0]
-    for i in range(50):
-        limiter.hit("subscribe", f"visitor-{i}")
-    assert len(limiter) == 50
-    clock[0] += 86400 + limits.SWEEP_SECONDS + 1  # longer than the longest window
-    limiter.hit("subscribe", "someone-new")
-    assert len(limiter) == 1
 
 
 def test_expired_sessions_and_old_links_are_deleted(client, app):

@@ -1,0 +1,13 @@
+title:
+  en: "Hobart Dev Night: Building Apps with AI and Analytics"
+start: "2026-11-19T17:15:00+11:00"
+end: "2026-11-19T18:45:00+11:00"
+type: "workshop"
+format: "in_person"
+topics: [ai, development]
+host: "Test Host"
+summary:
+  en: "An upcoming event listed on one site, for the tests that match the same event found on another."
+image: "/images/happening/dev-night/dev-night-1.jpg"
+url: "https://events.example/dev-night/"
+added: "2026-10-26"

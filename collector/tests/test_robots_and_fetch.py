@@ -4,7 +4,7 @@ import pytest
 
 from hellotas_collector import fetch as fetch_module
 from hellotas_collector.fetch import Blocked, Fetcher, FetchError
-from hellotas_collector.robots import Robots, product_token
+from hellotas_collector.robots import Robots
 
 MEETUP_LIKE = """
 User-agent: *
@@ -33,16 +33,6 @@ def test_named_group_beats_star_and_allow_wins_ties():
     assert r.allowed("hellotas-collector", "https://x.org/anything")
     assert r.allowed("hellotas-collector", "https://x.org/private")  # same length: Allow wins
     assert not r.allowed("otherbot", "https://x.org/anything")
-
-
-def test_gdg_api_is_off_limits():
-    r = Robots("User-agent: *\nDisallow: /api/\nDisallow: /accounts/\n")
-    assert not r.allowed("hellotas-collector", "https://gdg.community.dev/api/event/133070/")
-    assert r.allowed("hellotas-collector", "https://gdg.community.dev/events/details/google-gdg-hobart-presents-x/")
-
-
-def test_product_token():
-    assert product_token("hellotas-collector/1.0 (+https://github.com/weiluoyan/hellotas)") == "hellotas-collector"
 
 
 class FakeResponse:

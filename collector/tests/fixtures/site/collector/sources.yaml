@@ -1,0 +1,39 @@
+# The collector settings the tests run with. Kept here, not read from collector/sources.yaml, so editing the real
+# settings never breaks a test.
+user_agent: "hellotas-collector/1.0 (+test)"
+timezone: "Australia/Hobart"
+horizon_days: 240
+min_relevance: 60
+delay_seconds: 0
+default_image: "/images/default.jpg"
+
+ai:
+  enabled: false
+  provider: "anthropic"
+  models:
+    anthropic: "test-model"
+    openai: "test-model"
+    gemini: "test-model"
+    openai-compatible: "test-model"
+  base_url: ""
+  triage_effort: "low"
+  write_effort: "medium"
+  send_effort: true
+  style_examples: 2
+
+sources:
+  - id: sectalks-hobart
+    name: "SecTalks Hobart"
+    kind: jsonld
+    trust: high
+    listing: "https://www.meetup.com/sectalks-hobart/events/"
+    follow: '^https://www\.meetup\.com/sectalks-hobart/events/\d+/?$'
+    max_events: 6
+    defaults: { host: "SecTalks Hobart", topics: [cyber, community], region: "TAS", type: "meetup" }
+
+  - id: careerify
+    name: "A calendar feed that blocks robots"
+    kind: ical
+    trust: high
+    url: "https://careerify.tas.gov.au/events/tag/ict-events/list/?ical=1"
+    defaults: { topics: [careers], region: "TAS" }
