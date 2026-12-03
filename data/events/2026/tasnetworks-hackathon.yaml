@@ -74,7 +74,10 @@ linkedin_posts:
     url: "https://www.linkedin.com/posts/chavin-wickramatunge_tasmania-tasnetworks-utas-ugcPost-7499292794872791040-CxMw/"
 
   - name: "Andrew Davis"
-    role: "Executive Digital, Strategy & Customer TasNetworks, BA, MA, MAICD, CPMgr, FIML"
+    role:
+      en: "Executive Digital, Strategy & Customer, TasNetworks"
+      zh: "TasNetworks 数字化、战略与客户执行总监"
+      ne: "TasNetworks का Executive Digital, Strategy & Customer"
     avatar: "/images/events/2026/tasnetworks-hackathon/linkedin-andrew-davis-avatar.jpg"
     images:
       - "/images/events/2026/tasnetworks-hackathon/linkedin-andrew-davis-1.jpg"
@@ -88,7 +91,10 @@ linkedin_posts:
       ne: "Andrew Davis ले TasNetworks, University of Tasmania र AWS को Open Innovation Hackathon घोषणा गर्नुभयो, जहाँ 50 भन्दा बढी UTAS ICT विद्यार्थीहरूले ऊर्जा सञ्जालका वास्तविक समस्याका लागि प्रोटोटाइप बनाउनेछन्।"
     url: "https://www.linkedin.com/posts/andrew-davis-73377b19_utas-aws-openinnovation-activity-7462632649279594496-5teq/"
   - name: "Kristy de Salas"
-    role: "Professor of ICT @ University of Tasmania; Producer @ Giant Margarita; Screen Tasmania Expert Advisory Group"
+    role:
+      en: "Professor of ICT, University of Tasmania"
+      zh: "塔斯马尼亚大学 ICT 教授"
+      ne: "University of Tasmania का ICT प्राध्यापक"
     avatar: "/images/events/2026/tasnetworks-hackathon/linkedin-kristy-de-salas-avatar.jpg"
     images:
       - "/images/events/2026/tasnetworks-hackathon/linkedin-kristy-de-salas-1.jpg"
@@ -97,12 +103,15 @@ linkedin_posts:
       zh: "我非常期待共同主办我们的首届 UTAS × TasNetworks × AWS 创新黑客松。我们正在一起为学生、企业和社区培养能力！"
       ne: "हाम्रो पहिलो UTAS x TasNetworks x AWS नवप्रवर्तन ह्याकाथन सह-आयोजना गर्न पाउँदा म धेरै उत्साहित छु। हामी विद्यार्थी, व्यवसाय र समुदायका लागि क्षमता बनाउँदै छौं!"
     summary:
-      en: "Professor Kristy de Salas said she was excited to co-host the first UTAS, TasNetworks and AWS innovation hackathon, and framed it as a way to build capability for students, businesses and the community."
-      zh: "Kristy de Salas 教授表示，她很期待共同主办首届 UTAS、TasNetworks 与 AWS 创新黑客松，并认为这能提升学生、企业和社区的能力。"
+      en: "Professor Kristy de Salas said it was exciting to co-host the first UTAS, TasNetworks and AWS innovation hackathon, and framed it as a way to build capability for students, businesses and the community."
+      zh: "Kristy de Salas 教授表示很期待共同主办首届 UTAS、TasNetworks 与 AWS 创新黑客松，并认为这能提升学生、企业和社区的能力。"
       ne: "प्राध्यापक Kristy de Salas ले पहिलो UTAS, TasNetworks र AWS नवप्रवर्तन ह्याकाथन सह-आयोजना गर्न उत्साहित भएको बताउनुभयो, र यसलाई विद्यार्थी, व्यवसाय र समुदायका लागि क्षमता विकासको अवसर भन्नुभयो।"
     url: "https://www.linkedin.com/posts/giantkristy_im-very-excited-to-be-co-hosting-our-first-activity-7462693722019971072-5kH8/"
   - name: "Renée Anderson"
-    role: "Chief Executive Officer at TasNetworks"
+    role:
+      en: "Chief Executive Officer, TasNetworks"
+      zh: "TasNetworks 首席执行官"
+      ne: "TasNetworks का प्रमुख कार्यकारी अधिकृत"
     avatar: "/images/events/2026/tasnetworks-hackathon/linkedin-renee-anderson-avatar.jpg"
     images:
       - "/images/events/2026/tasnetworks-hackathon/linkedin-renee-anderson-1.jpg"
@@ -116,7 +125,10 @@ linkedin_posts:
       ne: "TasNetworks का CEO Renée Anderson ले तीन दिने Open Innovation Hackathon सुरु भएको घोषणा गर्नुभयो। 50 भन्दा बढी UTAS ICT विद्यार्थीहरूले TasNetworks का कर्मचारीले तयार पारेका चुनौतीमा काम गर्नेछन्, र मन्त्री Madeleine Ogilvie उद्घाटनमा सहभागी हुनुभयो।"
     url: "https://www.linkedin.com/posts/renee-anderson-167267b_today-we-launched-the-tasnetworks-x-university-activity-7464561839046041601-8MSR/"
   - name: "TasNetworks"
-    role: "Powering a bright future for Tasmania and Tasmanians"
+    role:
+      en: "Tasmania's electricity network"
+      zh: "塔斯马尼亚电网运营商"
+      ne: "तस्मानियाको बिजुली सञ्जाल"
     avatar: "/images/events/2026/tasnetworks-hackathon/linkedin-tasnetworks-avatar.jpg"
     images:
       - "/images/events/2026/tasnetworks-hackathon/linkedin-tasnetworks-may-1.jpg"
@@ -130,7 +142,10 @@ linkedin_posts:
       ne: "TasNetworks ले University of Tasmania र AWS सँगको पहिलो ह्याकाथन समेट्दै साझेदार, मेन्टर, आयोजक र विद्यार्थीहरूलाई धन्यवाद दियो, र विजेता टोलीलाई बधाई दियो।"
     url: "https://www.linkedin.com/posts/tas-networks_tasnetworks-innovation-hackathon-activity-7465644923313221633-4bBY/"
   - name: "Samin Rahman Srabon"
-    role: "Co-Founder @ AHP | Aspiring Cloud & Network Engineer | BICT (Cybersecurity & Networking) @ UTAS | CCNA & Microsoft Azure focused"
+    role:
+      en: "Bachelor of ICT student (Cybersecurity and Networking), UTAS"
+      zh: "UTAS ICT 学士学生（网络安全与网络）"
+      ne: "UTAS का ICT स्नातक विद्यार्थी (साइबर सुरक्षा र नेटवर्किङ)"
     avatar: "/images/events/2026/tasnetworks-hackathon/linkedin-samin-rahman-srabon-avatar.jpg"
     images:
       - "/images/events/2026/tasnetworks-hackathon/linkedin-samin-rahman-srabon-1.jpg"
@@ -140,12 +155,15 @@ linkedin_posts:
       zh: "我们在 2026 年 TasNetworks 开放创新黑客松中获得第二名——这段经历非常精彩。"
       ne: "हामी 2026 को TasNetworks Open Innovation Hackathon मा दोस्रो भयौं — र यो यात्रा अद्भुत रह्यो।"
     summary:
-      en: "Samin Rahman Srabon wrote about finishing second at his first hackathon with teammates Neil Edriane Lerin, Mahad Ahmed and Minerva V., after building TasSocial to help relocating TasNetworks employees settle in and belong."
-      zh: "Samin Rahman Srabon 回顾了自己参加的首场黑客松：他与队友 Neil Edriane Lerin、Mahad Ahmed 和 Minerva V. 获得第二名，并开发了 TasSocial，帮助迁居塔斯马尼亚的 TasNetworks 员工安顿并建立归属感。"
+      en: "Samin Rahman Srabon wrote about finishing second at a first hackathon with teammates Neil Edriane Lerin, Mahad Ahmed and Minerva V., after building TasSocial to help relocating TasNetworks employees settle in and belong."
+      zh: "Samin Rahman Srabon 回顾了自己参加的首场黑客松：与队友 Neil Edriane Lerin、Mahad Ahmed 和 Minerva V. 获得第二名，并开发了 TasSocial，帮助迁居塔斯马尼亚的 TasNetworks 员工安顿并建立归属感。"
       ne: "Samin Rahman Srabon ले आफ्नो पहिलो ह्याकाथनमा Neil Edriane Lerin, Mahad Ahmed र Minerva V. सँग दोस्रो स्थान हासिल गरेको बताउनुभयो। उनीहरूले स्थानान्तरण भएका TasNetworks कर्मचारीलाई बस्न र अपनत्व महसुस गर्न सहयोग गर्ने TasSocial बनाए।"
     url: "https://www.linkedin.com/posts/samin-rahman-srabon-38b254357_hackathon-tasnetworks-utas-activity-7465896328058007552-xKM0/"
   - name: "Brian Taylor"
-    role: "AI Systems Engineer | Support & Operations Specialist | User & Customer Experience"
+    role:
+      en: "AI Systems Engineer"
+      zh: "AI 系统工程师"
+      ne: "AI सिस्टम इन्जिनियर"
     content:
       en: "This was a pretty hectic-but-fun three days. I'd never entered a hackathon before."
       zh: "这三天既紧张又有趣。我以前从未参加过黑客松。"
@@ -156,7 +174,10 @@ linkedin_posts:
       ne: "विजेता टोलीका सदस्य Brian Taylor ले आफ्नो पहिलो ह्याकाथन व्यस्त रहेको बताउनुभयो, जहाँ TasNetworks ले वास्तविक समस्या र AWS ले उपकरण दिए, र मुख्य पुरस्कार TasNetworks मा पारिश्रमिकसहितको ग्रीष्मकालीन इन्टर्नसिप थियो।"
     url: "https://www.linkedin.com/posts/brianmitchtay_this-was-a-pretty-hectic-but-fun-three-days-activity-7466320637272223744-MCY_/"
   - name: "Hosna Ara Begum"
-    role: "Power BI & Business Intelligence Consultant | Data Analyst | 5 Years’ BI Experience | SQL • DAX • Power Query | Dashboard & Reporting Automation | UTAS Team Leadership Award Winner 2026 | AI Hackathon Winner"
+    role:
+      en: "Power BI and business intelligence consultant, data analyst"
+      zh: "Power BI 与商业智能顾问、数据分析师"
+      ne: "Power BI तथा बिजनेस इन्टेलिजेन्स परामर्शदाता, डेटा विश्लेषक"
     avatar: "/images/events/2026/tasnetworks-hackathon/linkedin-hosna-ara-begum-avatar.jpg"
     images:
       - "/images/events/2026/tasnetworks-hackathon/linkedin-hosna-ara-begum-1.jpg"
@@ -167,11 +188,14 @@ linkedin_posts:
       ne: "हाम्रो टोलीले 2026 को TasNetworks Open Innovation Hackathon जितेकोमा म खुसी व्यक्त गर्न चाहन्छु।"
     summary:
       en: "Hosna Ara Begum said Team 7 won with ThreatBrief AI, a prototype for automated threat intelligence built on AWS and Amazon Bedrock during a 72-hour challenge, and thanked TasNetworks, AWS and the University of Tasmania."
-      zh: "Hosna Ara Begum 表示，第 7 队凭借 ThreatBrief AI 获胜。该原型在 72 小时课题中基于 AWS 和 Amazon Bedrock 构建，用于自动化威胁情报，她并感谢 TasNetworks、AWS 和塔斯马尼亚大学。"
+      zh: "Hosna Ara Begum 表示，第 7 队凭借 ThreatBrief AI 获胜。该原型在 72 小时课题中基于 AWS 和 Amazon Bedrock 构建，用于自动化威胁情报，并感谢 TasNetworks、AWS 和塔斯马尼亚大学。"
       ne: "Hosna Ara Begum ले टोली 7 ले ThreatBrief AI बाट जितेको बताउनुभयो — 72 घण्टाको चुनौतीमा AWS र Amazon Bedrock मा बनेको स्वचालित खतरा खुफिया प्रोटोटाइप। उहाँले TasNetworks, AWS र University of Tasmania लाई धन्यवाद दिनुभयो।"
     url: "https://www.linkedin.com/posts/habegum_tasnetworks-aws-utas-activity-7466635749598240768-sJnL/"
   - name: "TasNetworks"
-    role: "Powering a bright future for Tasmania and Tasmanians"
+    role:
+      en: "Tasmania's electricity network"
+      zh: "塔斯马尼亚电网运营商"
+      ne: "तस्मानियाको बिजुली सञ्जाल"
     avatar: "/images/events/2026/tasnetworks-hackathon/linkedin-tasnetworks-avatar.jpg"
     images:
       - "/images/events/2026/tasnetworks-hackathon/linkedin-tasnetworks-june-1.jpg"
@@ -185,7 +209,10 @@ linkedin_posts:
       ne: "पछिल्लो पोस्टमा TasNetworks ले UTAS र AWS सँगको तीन दिने पहिलो ह्याकाथनबारे लेख्दै आयोजक र विद्यार्थीहरूलाई धन्यवाद दियो, र वर्षको उत्तरार्धमा विजेता टोलीलाई इन्टर्नसिपमा स्वागत गर्ने बतायो।"
     url: "https://www.linkedin.com/posts/tas-networks_what-happens-when-industry-education-and-activity-7472796427488796672-6qm4/"
   - name: "Alexa Donovan"
-    role: "Solutions Architect at AWS"
+    role:
+      en: "Solutions Architect, AWS"
+      zh: "AWS 解决方案架构师"
+      ne: "AWS का Solutions Architect"
     avatar: "/images/events/2026/tasnetworks-hackathon/linkedin-alexa-donovan-avatar.jpg"
     content:
       en: "This was honestly an amazing event to be involved with! Working alongside TasNetworks and University of Tasmania to help bring this event to life was truly rewarding."
@@ -197,13 +224,16 @@ linkedin_posts:
       ne: "AWS का Solutions Architect Alexa Donovan ले TasNetworks र University of Tasmania सँग मिलेर ह्याकाथन आयोजना गर्नु फलदायी रहेको बताउनुभयो, र आगामी इन्टर्नसिपका लागि विजेता टोलीलाई बधाई दिनुभयो।"
     url: "https://www.linkedin.com/posts/alexa-donovan_this-was-honestly-an-amazing-event-to-be-activity-7472816570600173568-Fp_u/"
   - name: "Brian Taylor"
-    role: "AI Systems Engineer | Support & Operations Specialist | User & Customer Experience"
+    role:
+      en: "AI Systems Engineer"
+      zh: "AI 系统工程师"
+      ne: "AI सिस्टम इन्जिनियर"
     content:
       en: "Fun to see the media coming out from the hackathon! Lots of interesting work happened there."
       zh: "很高兴看到关于这场黑客松的媒体报道出来！那里完成了许多有意思的工作。"
       ne: "ह्याकाथनबाट मिडिया कभरेज आएको देख्दा रमाइलो लाग्यो! त्यहाँ धेरै रोचक काम भएको थियो।"
     summary:
-      en: "In a later post, Brian Taylor shared his reaction to media coverage of the TasNetworks hackathon, noting that a lot of interesting work had taken place there."
+      en: "In a later post, Brian Taylor reacted to media coverage of the TasNetworks hackathon, noting that a lot of interesting work had taken place there."
       zh: "在随后的帖子中，Brian Taylor 回应了有关这场 TasNetworks 黑客松的媒体报道，并提到现场完成了许多有意思的工作。"
       ne: "पछिल्लो पोस्टमा Brian Taylor ले TasNetworks ह्याकाथनको मिडिया कभरेज देखेपछि प्रतिक्रिया जनाउनुभयो, र त्यहाँ धेरै रोचक काम भएको बताउनुभयो।"
     url: "https://www.linkedin.com/posts/brianmitchtay_fun-to-see-the-media-coming-out-from-the-activity-7477257068396052480-iQb4/"
@@ -225,19 +255,25 @@ linkedin_posts:
       ne: "University of Tasmania ले तीन दिने पहिलो ह्याकाथन समेट्दै विजेता टोलीले TasNetworks मा पारिश्रमिकसहितको इन्टर्नसिप पाएको उल्लेख गर्‍यो, र विद्यार्थी, TasNetworks का कर्मचारी, विश्वविद्यालयका सहकर्मी र AWS का प्रतिनिधिलाई धन्यवाद दियो।"
     url: "https://www.linkedin.com/posts/university-of-tasmania_more-than-50-university-of-tasmania-students-activity-7479693285855502336-Hxw6/"
   - name: "BILLAL HOSSAIN SHISHIR"
-    role: "Aspiring Data Analyst | BICT (AI) | Python | SQL | Data Engineering | Machine Learning"
+    role:
+      en: "Bachelor of ICT student (AI), aspiring data analyst"
+      zh: "ICT 学士学生（人工智能），立志成为数据分析师"
+      ne: "ICT स्नातक विद्यार्थी (AI), डेटा विश्लेषक बन्ने लक्ष्य"
     avatar: "/images/events/2026/tasnetworks-hackathon/linkedin-billal-hossain-shishir-avatar.jpg"
     content:
       en: "Proud to have been part of the inaugural Hackathon delivered by TasNetworks, in partnership with the University of Tasmania and Amazon Web Services (AWS)"
       zh: "很自豪能参与由 TasNetworks 联合塔斯马尼亚大学与亚马逊云科技（AWS）举办的首届黑客松。"
       ne: "TasNetworks ले University of Tasmania र Amazon Web Services (AWS) सँगको साझेदारीमा आयोजना गरेको पहिलो ह्याकाथनमा सहभागी हुन पाउँदा गर्व लाग्छ।"
     summary:
-      en: "Billal Hossain Shishir wrote that he was proud to have taken part in the inaugural TasNetworks, University of Tasmania and AWS hackathon."
-      zh: "Billal Hossain Shishir 表示，能参加这场由 TasNetworks、塔斯马尼亚大学和 AWS 合办的首届黑客松，他感到自豪。"
+      en: "Billal Hossain Shishir wrote about being proud to have taken part in the inaugural TasNetworks, University of Tasmania and AWS hackathon."
+      zh: "Billal Hossain Shishir 表示，能参加这场由 TasNetworks、塔斯马尼亚大学和 AWS 合办的首届黑客松，感到很自豪。"
       ne: "Billal Hossain Shishir ले TasNetworks, University of Tasmania र AWS को पहिलो ह्याकाथनमा भाग लिन पाउँदा गर्व महसुस गरेको लेख्नुभयो।"
     url: "https://www.linkedin.com/posts/billal-hossain-shishir-046a02358_hackathon-tasnetworks-aws-activity-7480948704661622784-8sny/"
   - name: "Mahad Ahmed"
-    role: "Software Engineer II"
+    role:
+      en: "Software Engineer"
+      zh: "软件工程师"
+      ne: "सफ्टवेयर इन्जिनियर"
     avatar: "/images/events/2026/tasnetworks-hackathon/linkedin-mahad-ahmed-avatar.jpg"
     images:
       - "/images/events/2026/tasnetworks-hackathon/linkedin-mahad-ahmed-1.jpg"

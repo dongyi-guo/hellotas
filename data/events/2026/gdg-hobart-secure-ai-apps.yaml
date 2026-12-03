@@ -99,7 +99,7 @@ linkedin_posts:
       zh: "我将在下一场 GDG Hobart 活动中分享，我们如何用 AI 为 antarctica.gov.au 上超过 15 年的视频自动生成字幕。"
       ne: "म अर्को GDG Hobart कार्यक्रममा antarctica.gov.au का 15 वर्षभन्दा बढीका भिडियोमा AI ले कसरी स्वचालित क्याप्सन राख्यौं भन्नेबारे बोल्दै छु।"
     summary:
-      en: "Brodie Farrell-Oates announced he would speak at the GDG Hobart event about AI captioning, style-manual compliance agents, and moving from student life into web development."
+      en: "Brodie Farrell-Oates announced a talk at the GDG Hobart event on AI captioning, style-manual compliance agents, and moving from student life into web development."
       zh: "Brodie Farrell-Oates 宣布将在这场 GDG Hobart 活动中分享 AI 字幕、写作规范合规智能体，以及从学生生活转入网页开发的经验。"
       ne: "Brodie Farrell-Oates ले GDG Hobart कार्यक्रममा AI क्याप्सन, लेखन-शैली पालनाका एजेन्ट, र विद्यार्थी जीवनबाट वेब डेभलपमेन्टमा जाने अनुभवबारे बोल्ने घोषणा गर्नुभयो।"
     url: "https://www.linkedin.com/posts/brodiefarrell_ill-be-speaking-at-the-next-gdg-hobart-event-activity-7483720781730852866-HZAF/"
@@ -144,7 +144,7 @@ linkedin_posts:
       en: "The day before the meetup, GDG Hobart reminded members that Build It, Guard It, Ship It would run on 30 July 2026 from 5:15 to 6:45 PM at Room 132, Centenary Building, UTAS Sandy Bay."
       zh: "活动前一天，GDG Hobart 提醒成员：Build It, Guard It, Ship It 将于 2026 年 7 月 30 日下午 5:15 至 6:45 在 UTAS Sandy Bay 校区 Centenary Building 132 室举行。"
       ne: "कार्यक्रमको अघिल्लो दिन GDG Hobart ले Build It, Guard It, Ship It 30 जुलाई 2026 मा साँझ 5:15–6:45 मा UTAS Sandy Bay को Centenary Building कोठा 132 मा हुने याद दिलायो।"
-    url: "https://www.linkedin.com/posts/gdg-hobart_gdghobart-googledevelopergroups-buildwithai-activity-7488020488133382144-IGc0/"
+    url: "https://www.linkedin.com/feed/update/urn:li:activity:7488020488133382144/"
   - name: "Brodie Farrell-Oates"
     role: "Web development for the Australian Antarctic Program | Rotarian"
     avatar: "/images/events/2026/gdg-hobart-secure-ai-apps/linkedin-brodie-farrell-oates-avatar.jpg"
@@ -156,7 +156,7 @@ linkedin_posts:
       zh: "昨晚在 GDG Hobart 分享我在澳大利亚南极局工作中如何使用 AI，非常愉快。"
       ne: "हिजो राति GDG Hobart मा Australian Antarctic Division को भूमिकामा हामी AI कसरी प्रयोग गर्छौं भन्नेबारे बोल्न पाउँदा रमाइलो लाग्यो।"
     summary:
-      en: "After the event, Brodie Farrell-Oates said he enjoyed speaking at GDG Hobart about AI at the Australian Antarctic Division, meeting attendees, and thanked Sachin and the organisers."
+      en: "After the event, Brodie Farrell-Oates wrote about enjoying the talk at GDG Hobart on AI at the Australian Antarctic Division and meeting attendees, and thanked Sachin and the organisers."
       zh: "活动结束后，Brodie Farrell-Oates 表示很高兴在 GDG Hobart 分享澳大利亚南极局的 AI 实践、与参会者交流，并感谢 Sachin 和组织者。"
       ne: "कार्यक्रमपछि Brodie Farrell-Oates ले GDG Hobart मा Australian Antarctic Division को AI अभ्यासबारे बोल्न र सहभागीहरू भेट्न रमाइलो लागेको बताउनुभयो, र Sachin तथा आयोजकहरूलाई धन्यवाद दिनुभयो।"
     url: "https://www.linkedin.com/posts/brodiefarrell_had-a-great-time-talking-at-gdg-hobart-last-activity-7488833252384931840-s8uM/"
@@ -169,7 +169,7 @@ linkedin_posts:
       ne: "सबैजना एकसाथ आएर कार्यक्रम रमाउँदै केही मूल्यवान कुरा लिएर गएको देख्दा साँच्चै राम्रो लाग्यो।"
     summary:
       en: "GDG Hobart organiser Sachin Kharel quote-reposted the official recap, saying it was rewarding to see people enjoy the event and take something valuable away, and invited Hobart tech workers to speak."
-      zh: "GDG Hobart 组织者 Sachin Kharel 转发了官方回顾并写道，看到大家享受活动并有所收获让他很受鼓舞，同时欢迎霍巴特的技术从业者来做分享。"
+      zh: "GDG Hobart 组织者 Sachin Kharel 转发了官方回顾并写道，看到大家享受活动并有所收获很受鼓舞，同时欢迎霍巴特的技术从业者来做分享。"
       ne: "GDG Hobart का आयोजक Sachin Kharel ले आधिकारिक समीक्षा उद्धृत गर्दै सबैले कार्यक्रम रमाएको र केही सिकेको देख्दा ऊर्जा मिलेको लेख्नुभयो, र होबार्टका प्रविधिकर्मीलाई बोल्न आमन्त्रण गर्नुभयो।"
     url: "https://www.linkedin.com/posts/sachinkharel_such-a-great-feeling-to-see-everyone-come-activity-7488871497353076736-vYhs/"
   - name: "Swastik Pandey"
@@ -192,7 +192,7 @@ linkedin_posts:
       zh: "主持这次活动非常愉快。敬请期待下一场！"
       ne: "कार्यक्रम होस्ट गर्न पाउँदा रमाइलो लाग्यो। अर्को कार्यक्रमका लागि तयार रहनुहोस्!"
     summary:
-      en: "Roshani Ghimire quote-reposted the official Build It, Guard It, Ship It recap and said she had a great time hosting the event."
+      en: "Roshani Ghimire quote-reposted the official Build It, Guard It, Ship It recap and wrote about having a great time hosting the event."
       zh: "Roshani Ghimire 转发了 Build It, Guard It, Ship It 的官方回顾，并表示主持这次活动很愉快。"
       ne: "Roshani Ghimire ले Build It, Guard It, Ship It को आधिकारिक समीक्षा उद्धृत गर्दै कार्यक्रम होस्ट गर्न रमाइलो लागेको लेख्नुभयो।"
     url: "https://www.linkedin.com/posts/roshanighimire_had-a-great-time-hosting-the-event-stay-activity-7489264311757025280-Zl4Q/"
