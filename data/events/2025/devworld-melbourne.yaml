@@ -19,7 +19,7 @@ eligibility:
 summary:
   en: "High-GPA students represented UTAS at /dev/world 2025 in Melbourne, presenting an AFL app built across Android, iOS and Flutter. It was their first time presenting fully in English to experienced developers."
   zh: "高 GPA 学生代表 UTAS 参加在墨尔本举办的 /dev/world 2025，展示了一款分别用 Android、iOS 和 Flutter 开发的 AFL 应用。这是他们第一次用全英文向资深开发者做演讲。"
-  ne: "उच्च GPA भएका विद्यार्थीहरूले मेलबर्नमा /dev/world 2025 मा UTAS को प्रतिनिधित्व गर्दै Android, iOS र Flutter मा बनाइएको AFL एप प्रस्तुत गरे। अनुभवी डेभलपरहरूसामु पूर्ण अंग्रेजीमा गरिएको यो उनीहरूको पहिलो प्रस्तुति थियो।"
+  ne: "उच्च GPA भएका विद्यार्थीहरूले मेलबर्नमा /dev/world 2025 मा UTAS को प्रतिनिधित्व गर्दै Android, iOS र Flutter मा बनाइएको AFL एप प्रस्तुत गर्नुभयो। अनुभवी डेभलपरहरूसामु पूर्ण अंग्रेजीमा गरिएको यो उनीहरूको पहिलो प्रस्तुति थियो।"
 image: "/images/events/2025/devworld-melbourne/devworld-2025.jpg"
 gallery:
   - "/images/events/2025/devworld-melbourne/devworld-2025-2.jpg"
@@ -40,7 +40,7 @@ about:
     - "对 UTAS ICT 学生来说，参加 /dev/world 2025 展示了把课堂知识用于实际软件开发项目、并向专业听众展示技术成果的价值。这次经历也让他们看到提升沟通能力、拓宽技术知识，以及探索软件和移动应用开发职业道路的机会。"
   ne:
     - "/dev/world 2025, 4–5 सेप्टेम्बर 2025 मा मेलबर्नको SEEK क्याम्पसमा सम्पन्न भयो। दुई दिने यो डेभलपर सम्मेलनले सफ्टवेयर डेभलपर, प्रविधि पेसाकर्मी र विद्यार्थीहरूलाई प्राविधिक ज्ञान साटासाट गर्न, नयाँ प्रविधि बुझ्न र फराकिलो डेभलपर समुदायसँग जोडिन एकै ठाउँमा ल्यायो।"
-    - "University of Tasmania (UTAS) का विद्यार्थीहरू शैक्षिक नतिजाका आधारमा छनोट भई Dr Lindsay Wells र School of ICT को सहयोगमा विश्वविद्यालयको प्रतिनिधित्व गर्न सहभागी भए। कार्यक्रममा UTAS विद्यार्थी Yu Wang ले Android, iOS र Flutter गरी तीन प्लेटफर्ममा बनाइएको Australian Football League (AFL) एप प्रस्तुत गरे। प्रस्तुतिले मोबाइल एप विकासका फरक तरिकाहरू देखायो र अनुभवी डेभलपरहरूसँग व्यावहारिक सफ्टवेयर विकासको अनुभव बाँड्ने अवसर दियो।"
+    - "University of Tasmania (UTAS) का विद्यार्थीहरू शैक्षिक नतिजाका आधारमा छनोट भई Dr Lindsay Wells र School of ICT को सहयोगमा विश्वविद्यालयको प्रतिनिधित्व गर्न सहभागी भए। कार्यक्रममा UTAS विद्यार्थी Yu Wang ले Android, iOS र Flutter गरी तीन प्लेटफर्ममा बनाइएको Australian Football League (AFL) एप प्रस्तुत गर्नुभयो। प्रस्तुतिले मोबाइल एप विकासका फरक तरिकाहरू देखायो र अनुभवी डेभलपरहरूसँग व्यावहारिक सफ्टवेयर विकासको अनुभव बाँड्ने अवसर दियो।"
     - "Yu Wang का लागि ठूलो व्यक्तिगत उपलब्धि भनेको अनुभवी सफ्टवेयर डेभलपरहरूको अगाडि पहिलो पटक अंग्रेजीमा पूरा प्राविधिक प्रस्तुति दिनु थियो। यो अनुभवले पेसागत वातावरणमा सफ्टवेयर परियोजना प्रस्तुत गर्दा प्राविधिक सञ्चार, आत्मविश्वास र प्रस्तुति सीप कति महत्त्वपूर्ण हुन्छन् भन्ने देखायो।"
     - "विद्यार्थीहरूले प्रणाली तथा डेटा मोडलिङ, क्रिप्टोग्राफी, iOS Live Activities र अन्य सफ्टवेयर विकासका विषयमा भएका प्राविधिक सत्रहरूमा पनि भाग लिए। यी सत्रहरूले उद्योगका अभ्यास बुझ्ने, विभिन्न प्रविधि सिक्ने र सफ्टवेयर इन्जिनियरिङका तरिका तथा चुनौतीबारे जानकारी पाउने अवसर दिए।"
     - "प्राविधिक प्रस्तुतिबाहेक, सम्मेलनले विद्यार्थीहरूलाई उद्योगका पेसाकर्मी र अरू डेभलपरहरूसँग कुराकानी गर्ने, विचार साटासाट गर्ने र विश्वविद्यालयबाहिर पेसागत सम्बन्ध बनाउने अवसर दियो।"
@@ -76,7 +76,7 @@ linkedin_posts:
     summary:
       en: "Yu Wang represented UTAS at /dev/world 2025 in Melbourne, presenting an AFL app built three ways: Android, iOS and Flutter. It was Yu's first full talk in English to a room of experienced developers, and the post also mentions sessions on data models, cryptography and iOS Live Activities."
       zh: "Yu Wang代表UTAS参加了在墨尔本举办的/dev/world 2025，展示了一款用Android、iOS和Flutter三种方式开发的AFL应用。这是Yu第一次用全英文向满场资深开发者演讲，帖子还提到了关于数据模型、密码学和iOS Live Activities的分享。"
-      ne: "Yu Wang ले मेलबर्नमा /dev/world 2025 मा UTAS को प्रतिनिधित्व गर्दै Android, iOS र Flutter गरी तीन तरिकाले बनाइएको AFL एप प्रस्तुत गरे। अनुभवी डेभलपरहरूले भरिएको कोठामा पूर्ण अंग्रेजीमा Yu को यो पहिलो प्रस्तुति थियो, र पोस्टमा डाटा मोडल, क्रिप्टोग्राफी र iOS Live Activities बारेका सत्रहरूको पनि उल्लेख छ।"
+      ne: "Yu Wang ले मेलबर्नमा /dev/world 2025 मा UTAS को प्रतिनिधित्व गर्दै Android, iOS र Flutter गरी तीन तरिकाले बनाइएको AFL एप प्रस्तुत गर्नुभयो। अनुभवी डेभलपरहरूले भरिएको कोठामा पूर्ण अंग्रेजीमा Yu को यो पहिलो प्रस्तुति थियो, र पोस्टमा डेटा मोडल, क्रिप्टोग्राफी र iOS Live Activities बारेका सत्रहरूको पनि उल्लेख छ।"
     url: "https://www.linkedin.com/posts/yu-wang-solana_devworld2005-devworld-ios-ugcPost-7370414703635857408-_t4g/"
 projects:
   - name:

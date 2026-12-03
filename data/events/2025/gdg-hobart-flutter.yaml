@@ -45,9 +45,9 @@ about:
     - "对 UTAS ICT 学生来说，这次工作坊帮助他们掌握跨平台应用开发的实用技能，熟悉云端开发工具，并直接向经验丰富的讲者学习。活动也说明，参与本地科技社区有助于加深技术知识、建立职业人脉，并探索软件和移动应用开发方面的职业道路。"
   ne:
     - "GDG Hobart ले बुधबार 17 सेप्टेम्बर 2025 मा साँझ 5:15 देखि 7:15 सम्म University of Tasmania को Sandy Bay क्याम्पसस्थित Centenary Building को कोठा 134 मा Flutter in 2025: Learn What Matters, Build What Works कार्यशाला आयोजना गर्‍यो। मोबाइल एप विकासमा रुचि राख्ने डेभलपर, ICT विद्यार्थी, नयाँ सिक्नेहरू र होबार्टको प्रविधि समुदायका सदस्यहरूलाई कार्यशालामा स्वागत गरियो।"
-    - "कार्यक्रममा 35 भन्दा बढी सहभागी थिए र UTAS का ICT लेक्चरर Dr Lindsay Wells तथा Luke Moody ले प्राविधिक सत्र चलाए। सत्रहरूले Flutter विकासको परिचय दिए र क्रस-प्लेटफर्म एप बनाउन सिक्दै गरेकाहरूका लागि महत्त्वपूर्ण अवधारणा र व्यावहारिक तरिकाहरू बताए।"
+    - "कार्यक्रममा 35 भन्दा बढी सहभागी थिए र UTAS का ICT लेक्चरर Dr Lindsay Wells तथा Luke Moody ले प्राविधिक सत्र चलाउनुभयो। सत्रहरूले Flutter विकासको परिचय दिए र क्रस-प्लेटफर्म एप बनाउन सिक्दै गरेकाहरूका लागि महत्त्वपूर्ण अवधारणा र व्यावहारिक तरिकाहरू बताए।"
     - "मुख्य आकर्षण Dr Lindsay Wells ले चलाएको व्यावहारिक कार्यशाला थियो, जहाँ सहभागीहरूले GitHub Codespaces प्रयोग गरेर आफ्नो पहिलो Flutter परियोजना सेटअप गरी चलाए। यो क्लाउडमा आधारित विकास वातावरणले पूरा स्थानीय सेटअप नगरीकनै Flutter को व्यावहारिक अनुभव लिन सम्भव बनायो।"
-    - "साँझको कार्यक्रम Roshani Ghimire र Yu Wang ले सह-सञ्चालन गरे, जसले विद्यार्थी, डेभलपर र प्रविधिप्रेमीहरूलाई सँगै सिक्न र समुदायमा घुलमिल हुन एकै ठाउँमा ल्यायो। कार्यशालाले नयाँ विकास उपकरण चलाउने, अनुभव साटासाट गर्ने र होबार्टको डेभलपर समुदायका अरू सदस्यहरूसँग जोडिने अवसर दियो।"
+    - "साँझको कार्यक्रम Roshani Ghimire र Yu Wang ले सह-सञ्चालन गर्नुभयो, जसले विद्यार्थी, डेभलपर र प्रविधिप्रेमीहरूलाई सँगै सिक्न र समुदायमा घुलमिल हुन एकै ठाउँमा ल्यायो। कार्यशालाले नयाँ विकास उपकरण चलाउने, अनुभव साटासाट गर्ने र होबार्टको डेभलपर समुदायका अरू सदस्यहरूसँग जोडिने अवसर दियो।"
     - "UTAS ICT विद्यार्थीहरूका लागि कार्यशालाले क्रस-प्लेटफर्म एप विकासमा व्यावहारिक सीप बढाउने, क्लाउडमा आधारित विकास उपकरण चलाउने अनुभव लिने र अनुभवी वक्ताहरूबाट सिधै सिक्ने अवसर दियो। प्राविधिक ज्ञान बलियो बनाउन, पेसागत सम्बन्ध बनाउन र सफ्टवेयर तथा मोबाइल एप विकासमा करियर मार्ग खोज्न स्थानीय प्रविधि समुदायसँग जोडिनुको महत्त्व पनि यसले देखायो।"
 references:
   - title: "LinkedIn – GDG Hobart, Flutter Workshop Event Recap"
@@ -77,7 +77,7 @@ linkedin_posts:
     summary:
       en: "GDG Hobart's recap of Flutter in 2025: Learn What Matters, Build What Works, held at UTAS with more than 35 attendees. Lindsay Wells and Luke Moody led sessions on what beginners should focus on, and attendees built their first cross-platform app in the cloud."
       zh: "GDG Hobart对在UTAS举办的“Flutter in 2025: Learn What Matters, Build What Works”的回顾，共有超过35人参加。Lindsay Wells和Luke Moody带领了关于初学者应关注什么的环节，参与者在云端搭建了第一个跨平台应用。"
-      ne: "UTAS मा 35 भन्दा बढी सहभागीसहित भएको “Flutter in 2025: Learn What Matters, Build What Works” को GDG Hobart को समीक्षा। Lindsay Wells र Luke Moody ले सुरुआत गर्नेहरूले केमा ध्यान दिनुपर्छ भन्ने सत्र सञ्चालन गरे, र सहभागीहरूले क्लाउडमा पहिलो क्रस-प्लेटफर्म एप बनाए।"
+      ne: "UTAS मा 35 भन्दा बढी सहभागीसहित भएको “Flutter in 2025: Learn What Matters, Build What Works” को GDG Hobart सारांश। Lindsay Wells र Luke Moody ले सुरुआत गर्नेहरूले केमा ध्यान दिनुपर्छ भन्ने सत्र सञ्चालन गर्नुभयो, र सहभागीहरूले क्लाउडमा पहिलो क्रस-प्लेटफर्म एप बनाए।"
     url: "https://www.linkedin.com/feed/update/urn:li:activity:7374445144713895937/"
   - name: "Roshani Ghimire"
     role:
@@ -97,7 +97,7 @@ linkedin_posts:
     summary:
       en: "Roshani Ghimire co-hosted the Flutter evening with Yu Wang and looks back on it: more than 35 attendees at UTAS, sessions led by Lindsay Wells and Luke Moody, and newcomers building their first cross-platform app in the cloud."
       zh: "Roshani Ghimire与Yu Wang共同主持了这场Flutter之夜并作回顾：超过35人来到UTAS参加，Lindsay Wells和Luke Moody带领分享，新手们在云端搭建了第一个跨平台应用。"
-      ne: "Roshani Ghimire ले Yu Wang सँग Flutter साँझ संयुक्त रूपमा सञ्चालन गरे र त्यसलाई सम्झन्छन्: UTAS मा 35 भन्दा बढी सहभागी, Lindsay Wells र Luke Moody का सत्र, र नयाँ सहभागीहरूले क्लाउडमा बनाएको पहिलो क्रस-प्लेटफर्म एप।"
+      ne: "Roshani Ghimire ले Yu Wang सँग Flutter साँझ संयुक्त रूपमा सञ्चालन गर्नुभयो र त्यसबारे लेख्नुहुन्छ: UTAS मा 35 भन्दा बढी सहभागी, Lindsay Wells र Luke Moody का सत्र, र नयाँ सहभागीहरूले क्लाउडमा बनाएको पहिलो क्रस-प्लेटफर्म एप।"
     url: "https://www.linkedin.com/feed/update/urn:li:activity:7374057334790213632/"
 weight: 6
 aliases: ["/events/gdg-hobart-flutter-2025/"]

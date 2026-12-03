@@ -1,7 +1,7 @@
 title:
   en: "GDG Hobart DevFest 2026: AI-Powered Development & Digital Analytics"
   zh: "GDG Hobart DevFest 2026：AI驱动开发与数字分析"
-  ne: "GDG Hobart DevFest 2026: AI-संचालित विकास र डिजिटल एनालिटिक्स"
+  ne: "GDG Hobart DevFest 2026: AI-सञ्चालित विकास र डिजिटल एनालिटिक्स"
 start: "2026-11-19T17:15:00+11:00"
 end: "2026-11-19T18:45:00+11:00"
 type: "workshop"
@@ -16,7 +16,7 @@ organisers: ["Roshani Ghimire"]
 location:
   en: "Room 132, Centenary Building, UTAS Sandy Bay"
   zh: "UTAS Sandy Bay校区Centenary Building 132室"
-  ne: "कोठा 132, Centenary Building, UTAS स्यान्डी बे"
+  ne: "कोठा 132, Centenary Building, UTAS Sandy Bay"
 cost:
   en: "Free"
   zh: "免费"
@@ -48,7 +48,7 @@ about:
     - "活动最后有茶点，大家可以和讲者、其他学生以及本地开发者交流。GDG Hobart 感谢 UTAS 提供场地，也感谢志愿者负责签到并在工作坊中协助。"
     - "对 UTAS ICT 学生来说，这次活动让他们实际了解 AI 工具如何用于真实的移动开发，以及产品和数据岗位需要的数据分析技能。"
   ne:
-    - "GDG Hobart ले बिहीबार 19 नोभेम्बर 2026, साँझ 5:15 देखि 6:45 सम्म University of Tasmania को स्यान्डी बे क्याम्पसको Centenary Building को कोठा 132 मा DevFest 2026: Explore AI-Powered Development & Digital Analytics आयोजना गर्‍यो। यो वर्षको GDG Hobart को दोस्रो DevFest सत्र थियो, र 62 सिटको कोठा भएकाले RSVP 60 मा सीमित गरिएको थियो।"
+    - "GDG Hobart ले बिहीबार 19 नोभेम्बर 2026, साँझ 5:15 देखि 6:45 सम्म University of Tasmania को Sandy Bay क्याम्पसको Centenary Building को कोठा 132 मा DevFest 2026: Explore AI-Powered Development & Digital Analytics आयोजना गर्‍यो। यो वर्षको GDG Hobart को दोस्रो DevFest सत्र थियो, र 62 सिटको कोठा भएकाले RSVP 60 मा सीमित गरिएको थियो।"
     - "पहिलो भागमा Bilue का Lead Engineer Kartik Arora ले Android Studio मा Gemini प्रयोग गरेर Android एप छिटो बनाउने व्यावहारिक कार्यशाला चलाउनुभयो। सहभागीहरूले वास्तविक multi-module परियोजनामा Agent Mode ले नयाँ फिचर बनाए, wireframe लाई Jetpack Compose स्क्रिनमा बदले, र Android CLI तथा स्वचालित परीक्षण प्रयोग गरे।"
     - "दोस्रो भागमा MyState Limited का Digital Analytics and Conversion Lead Cynthia Wilanda ले Google Analytics, Google Play Console र अन्य Google उपकरणको डेटा Looker Studio मा ल्याएर छरिएका मेट्रिकलाई उत्पादनसम्बन्धी निर्णयका लागि स्पष्ट ड्यासबोर्डमा कसरी बदल्ने भनेर देखाउनुभयो।"
     - "साँझ खाजा र वक्ता, अन्य विद्यार्थी तथा स्थानीय डेभलपरहरूसँग कुराकानीसँगै सकियो। GDG Hobart ले स्थलका लागि UTAS लाई र चेक-इन तथा कार्यशालामा सघाउने स्वयंसेवकहरूलाई धन्यवाद दियो।"

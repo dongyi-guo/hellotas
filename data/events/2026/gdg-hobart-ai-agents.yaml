@@ -24,7 +24,7 @@ eligibility:
 summary:
   en: "GDG Hobart's first event at UTAS's Forest Building, on AI agents, responsible data use and the future of work, with two industry talks and a hands-on Vertex AI session."
   zh: "GDG Hobart 在 UTAS Forest Building 举办的首场活动，主题是 AI 智能体、负责任的数据使用和未来工作，包括两场行业演讲和一个 Vertex AI 实操环节。"
-  ne: "UTAS को The Forest Building मा GDG Hobart को पहिलो कार्यक्रम, AI एजेन्ट, जिम्मेवार डाटा प्रयोग र कामको भविष्यबारे, जसमा दुई उद्योग प्रस्तुति र Vertex AI को व्यावहारिक सत्र थिए।"
+  ne: "UTAS को The Forest Building मा GDG Hobart को पहिलो कार्यक्रम, AI एजेन्ट, जिम्मेवार डेटा प्रयोग र कामको भविष्यबारे, जसमा दुई उद्योग प्रस्तुति र Vertex AI को व्यावहारिक सत्र थिए।"
 image: "/images/events/2026/gdg-hobart-ai-agents/gdg-hobart-ai-agents-2026-1.jpg"
 gallery:
   - "/images/events/2026/gdg-hobart-ai-agents/gdg-hobart-ai-agents-2026-2.jpg"
@@ -47,8 +47,8 @@ about:
   ne:
     - "GDG Hobart ले 18 जुन 2026 मा होबार्टमा University of Tasmania को The Forest Building को दोस्रो तलास्थित कोठा 2038 मा Build with AI x The Future of Work with AI Agents आयोजना गर्‍यो। यो नयाँ स्थानमा GDG Hobart को पहिलो कार्यक्रम थियो।"
     - "कार्यक्रममा कृत्रिम बुद्धिमत्ताको व्यावहारिक प्रयोग, जिम्मेवार ढंगले AI अपनाउने तरिका र कार्यस्थलमा AI एजेन्टहरूको बढ्दो भूमिकाबारे दुई उद्योग सत्र थिए।"
-    - "पहिलो सत्र It's Not the Model – It's Everything Around It मा Graham Walker ले वास्तविक वातावरणमा AI परियोजना सफल हुने वा नहुने कुरा निर्धारण गर्ने कारकहरूबारे कुरा गरे। अस्ट्रेलियाका नियमन गरिएका उद्योगहरूको अनुभवका आधारमा उनले डेटाको गुणस्तर, गोपनीयता, सुरक्षा, नियम पालना, जवाफदेहिता र सञ्चालन खर्चबारे चर्चा गरे।"
-    - "दोस्रो सत्र Burnout to Boardroom: Architecting Your AI C-Suite with Vertex AI, Core-X का संस्थापक निर्देशक Anupam Phoghat ले सञ्चालन गरे। यो अन्तरक्रियात्मक कार्यशालाले सहभागीहरूलाई Google Vertex AI र Agent Builder को परिचय दियो र AI एजेन्टहरूले मिलेर कसरी काम स्वचालित गर्न, व्यवसाय सञ्चालनमा सहयोग गर्न र उत्पादकत्व बढाउन सक्छन् भन्ने देखायो।"
+    - "पहिलो सत्र It's Not the Model – It's Everything Around It मा Graham Walker ले वास्तविक वातावरणमा AI परियोजना सफल हुने वा नहुने कुरा निर्धारण गर्ने कारकहरूबारे कुरा गर्नुभयो। अस्ट्रेलियाका नियमन गरिएका उद्योगहरूको अनुभवका आधारमा उहाँले डेटाको गुणस्तर, गोपनीयता, सुरक्षा, नियम पालना, जवाफदेहिता र सञ्चालन खर्चबारे चर्चा गर्नुभयो।"
+    - "दोस्रो सत्र Burnout to Boardroom: Architecting Your AI C-Suite with Vertex AI, Core-X का संस्थापक निर्देशक Anupam Phoghat ले सञ्चालन गर्नुभयो। यो अन्तरक्रियात्मक कार्यशालाले सहभागीहरूलाई Google Vertex AI र Agent Builder को परिचय दियो र AI एजेन्टहरूले मिलेर कसरी काम स्वचालित गर्न, व्यवसाय सञ्चालनमा सहयोग गर्न र उत्पादकत्व बढाउन सक्छन् भन्ने देखायो।"
     - "कार्यक्रमले होबार्टका IT, व्यवसाय, शिक्षा, लेखा र अन्य क्षेत्रका विद्यार्थी, डेभलपर र प्रविधि पेसाकर्मीहरूलाई नेटवर्किङको अवसर पनि दियो।"
     - "UTAS विद्यार्थीहरूका लागि कार्यक्रमले AI एजेन्ट, क्लाउडमा आधारित विकास उपकरण, जिम्मेवार AI कार्यान्वयन र भविष्यका ICT करियरका लागि उपयोगी नयाँ प्रविधि सीपबारे व्यावहारिक जानकारी दियो।"
 student_voice:
@@ -78,7 +78,7 @@ linkedin_posts:
     content:
       en: "A massive thank you to all the developers, students, and tech enthusiasts from the local Hobart community who joined us at The Forest Building to explore the next frontier of technology, connect, and grow together."
       zh: "非常感谢来到 The Forest Building 与我们相聚的霍巴特本地开发者、学生和科技爱好者，一起探索技术的下一个前沿、建立联系、共同成长。"
-      ne: "प्रविधिको अर्को सीमाना अन्वेषण गर्न, जडान गर्न र एकसाथ वृद्धि गर्न The Forest Building मा हामीसँग सामेल हुनुहुने होबार्ट स्थानीय समुदायका सबै विकासकर्ता, विद्यार्थी र प्रविधि उत्साहीहरूलाई ढाँटो धेरै धन्यवाद।"
+      ne: "प्रविधिको अर्को सीमाना अन्वेषण गर्न, एकअर्कासँग जोडिन र सँगै अघि बढ्न The Forest Building मा हामीसँग सामेल हुनुहुने होबार्ट स्थानीय समुदायका सबै विकासकर्ता, विद्यार्थी र प्रविधिप्रेमीहरूलाई धेरै धेरै धन्यवाद।"
     summary:
       en: "GDG Hobart's recap of Build with AI x The Future of Work with AI Agents, its first event at the new venue in UTAS's Forest Building. It thanks UTAS as venue partner, the organisers and volunteers who ran everything from secure-door check-in to networking, and the attendees for their questions in the Q&A."
       zh: "GDG Hobart对“Build with AI x The Future of Work with AI Agents”的回顾，这是他们在UTAS The Forest Building新场地举办的首场活动。帖子感谢了作为场地合作方的UTAS、从门禁签到到交流环节一手包办的组织团队与志愿者，以及在问答环节踊跃提问的参与者。"

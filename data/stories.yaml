@@ -6,7 +6,7 @@ items:
   - year: 2026
     name: Luoyan Wei
     localName: { zh: "魏罗燕" }
-    title: { en: "Master of IT and Systems graduate · Valedictorian", zh: "信息技术与系统硕士毕业生 · 毕业生代表" }
+    title: { en: "Master of IT and Systems graduate · Valedictorian", zh: "信息技术与系统硕士毕业生 · 毕业生代表", ne: "सूचना प्रविधि तथा प्रणाली स्नातकोत्तर उत्तीर्ण · Valedictorian" }
     tagKey: storyTagGraduate
     quote: "When I arrived, I could barely follow conversations. Yet Tasmania offered the environment and community that shaped me into who I am today."
     image: images/stories/luoyan-wei.jpg
@@ -16,7 +16,7 @@ items:
 
   - year: 2026
     name: Rakhitha Dassanayake
-    title: { en: "ICT graduate from Sri Lanka · Valedictorian", zh: "来自斯里兰卡的 ICT 毕业生 · 毕业生代表" }
+    title: { en: "ICT graduate from Sri Lanka · Valedictorian", zh: "来自斯里兰卡的 ICT 毕业生 · 毕业生代表", ne: "श्रीलङ्काबाट आएका ICT स्नातक · Valedictorian" }
     tagKey: storyTagAiResearch
     quote: "We didn't just learn how technologies worked, we were constantly challenged to actually use them to build solutions."
     image: images/stories/rakhitha-dassanayake.jpg
@@ -25,7 +25,7 @@ items:
 
   - year: 2026
     name: Bronson Billing
-    title: { en: "Bachelor of ICT student · PASS leader", zh: "ICT 本科生 · PASS 学习辅导组长" }
+    title: { en: "Bachelor of ICT student · PASS leader", zh: "ICT 本科生 · PASS 学习辅导组长", ne: "Bachelor of ICT विद्यार्थी · PASS लिडर" }
     tagKey: storyTagCyber
     quote: "…my experience has shown me that trying different things isn’t wasted time."
     image: images/stories/bronson-billing.jpg
@@ -34,7 +34,7 @@ items:
 
   - year: 2026
     name: Abir Hossain Khondoker
-    title: { en: "ICT student · TasICT Rising Star 2026", zh: "ICT 学生 · 2026 TasICT 新星奖得主" }
+    title: { en: "ICT student · TasICT Rising Star 2026", zh: "ICT 学生 · 2026 TasICT 新星奖得主", ne: "ICT विद्यार्थी · TasICT Rising Star 2026" }
     tagKey: storyTagAward
     quote: "I am incredibly honoured."
     image: images/stories/abir-hossain-khondoker.jpg
@@ -45,7 +45,7 @@ items:
   - id: ashik-cyberquiz-2026
     year: 2026
     name: MD Ashik Mahmud
-    title: { en: "Master of IT student at UTAS", zh: "UTAS 信息技术硕士生" }
+    title: { en: "Master of IT student at UTAS", zh: "UTAS 信息技术硕士生", ne: "UTAS मा सूचना प्रविधि स्नातकोत्तर विद्यार्थी" }
     tagKey: storyTagCyber
     quote: "Our project was CyberQuiz Pro, an adaptive practice platform for the ISC2 certification pathway (CC, SSCP and CISSP)."
     image: images/stories/md-ashik-mahmud.jpg
@@ -56,7 +56,7 @@ items:
   - id: hosna-showcase-award-2026
     year: 2026
     name: Hosna Ara Begum
-    title: { en: "Power BI & Data Analytics Consultant · Master of IT, UTAS", zh: "Power BI 与数据分析顾问 · UTAS 信息技术硕士" }
+    title: { en: "Power BI & Data Analytics Consultant · Master of IT, UTAS", zh: "Power BI 与数据分析顾问 · UTAS 信息技术硕士", ne: "Power BI तथा डेटा एनालिटिक्स कन्सल्टेन्ट · सूचना प्रविधि स्नातकोत्तर, UTAS" }
     tagKey: storyTagData
     quote: "Long tiring hardworking of 6 persons for 12 weeks finally paid off with winning."
     image: images/stories/hosna-ara-begum.jpg
@@ -66,7 +66,7 @@ items:
   - id: rifat-tasmanian-leaders-2026
     year: 2026
     name: MD Rifat Bin Yusuf
-    title: { en: "Master of IT student at UTAS", zh: "UTAS 信息技术硕士生" }
+    title: { en: "Master of IT student at UTAS", zh: "UTAS 信息技术硕士生", ne: "UTAS मा सूचना प्रविधि स्नातकोत्तर विद्यार्थी" }
     tagKey: storyTagSoftware
     quote: "Over the past few months, our team developed a custom WordPress plugin for Tasmanian Leaders…"
     image: images/stories/md-rifat-bin-yusuf.jpg
@@ -77,7 +77,7 @@ items:
   - id: pial-olinda-ai-2026
     year: 2026
     name: Pial Hossain
-    title: { en: "Student at University of Tasmania", zh: "塔斯马尼亚大学学生" }
+    title: { en: "Student at University of Tasmania", zh: "塔斯马尼亚大学学生", ne: "University of Tasmania का विद्यार्थी" }
     tagKey: storyTagAiDev
     quote: "Olinda is an AI-powered course advisory chatbot we developed for Hobart College."
     image: images/stories/pial-hossain.jpg
@@ -87,7 +87,7 @@ items:
   - id: john-island-intelligence-2026
     year: 2026
     name: John Streat
-    title: { en: "Final-year Bachelor of ICT (Data Science and AI) student", zh: "ICT 本科（数据科学与人工智能）毕业年级学生" }
+    title: { en: "Final-year Bachelor of ICT (Data Science and AI) student", zh: "ICT 本科（数据科学与人工智能）毕业年级学生", ne: "Bachelor of ICT (Data Science and AI) अन्तिम वर्षका विद्यार्थी" }
     tagKey: storyTagDataAi
     quote: "Proud to share that our Island Intelligence Platform team won the Commercial Acumen Award at the University of Tasmania ICT Showcase Expo."
     image: images/stories/john-streat.jpg
@@ -97,7 +97,7 @@ items:
   - id: chris-ict-showcase-2026
     year: 2026
     name: Chris Jackson
-    title: { en: "State Sales Manager at Data#3", zh: "Data#3 州销售经理" }
+    title: { en: "State Sales Manager at Data#3", zh: "Data#3 州销售经理", ne: "Data#3 का State Sales Manager" }
     tagKey: storyTagIndustry
     quote: "What an inspiring day at the University of Tasmania ICT Showcase Expo!"
     image: images/stories/chris-jackson.jpg
@@ -106,7 +106,7 @@ items:
 
   - year: 2025
     name: Zoe Zhao
-    title: { en: "Bachelor of IT graduate (Business Analysis)", zh: "信息技术本科毕业生（商业分析方向）" }
+    title: { en: "Bachelor of IT graduate (Business Analysis)", zh: "信息技术本科毕业生（商业分析方向）", ne: "Bachelor of IT स्नातक (Business Analysis)" }
     tagKey: storyTagBusiness
     quote: "It was the first time I really saw how our classroom knowledge could turn into a working solution."
     image: images/stories/zoe-zhao.jpg
@@ -115,7 +115,7 @@ items:
 
   - year: 2025
     name: Josh Cooper
-    title: { en: "AI Engineer at ReadyTech, Launceston", zh: "ReadyTech AI 工程师（朗塞斯顿）" }
+    title: { en: "AI Engineer at ReadyTech, Launceston", zh: "ReadyTech AI 工程师（朗塞斯顿）", ne: "ReadyTech, लन्सेस्टनमा AI इन्जिनियर" }
     tagKey: storyTagAiDev
     quote: "I’m proof that you don’t have to leave Tasmania to work on frontier technology or have a national impact…"
     image: images/stories/josh-cooper.jpg
@@ -125,7 +125,7 @@ items:
   - id: yu-ict-expo-2025
     year: 2025
     name: Yu Wang
-    title: { en: "Master of IT and Systems student · now ICT Graduate at TasWater", zh: "信息技术与系统硕士生 · 现为 TasWater ICT 毕业生（Graduate）" }
+    title: { en: "Master of IT and Systems student · now ICT Graduate at TasWater", zh: "信息技术与系统硕士生 · 现为 TasWater ICT 毕业生（Graduate）", ne: "सूचना प्रविधि तथा प्रणाली स्नातकोत्तर विद्यार्थी · अहिले TasWater मा ICT ग्राजुएट" }
     tagKey: storyTagMobile
     quote: "When I started, I knew very little about programming."
     image: images/stories/yu-wang.jpg
@@ -135,7 +135,7 @@ items:
 
   - year: 2025
     name: Tristan Richards
-    title: { en: "Digital Workforce Capability Development Manager, Department of Premier and Cabinet", zh: "州长与内阁部数字人才能力发展经理" }
+    title: { en: "Digital Workforce Capability Development Manager, Department of Premier and Cabinet", zh: "州长与内阁部数字人才能力发展经理", ne: "प्रिमियर तथा मन्त्रिपरिषद् विभागका डिजिटल कार्यबल क्षमता विकास प्रबन्धक" }
     tagKey: storyTagGovTech
     quote: "I commenced my information and communication technology (ICT) journey in 1997 as a mature-aged student."
     image: images/stories/tristan-richards.jpg

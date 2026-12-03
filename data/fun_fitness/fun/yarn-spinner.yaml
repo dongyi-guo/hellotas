@@ -15,7 +15,7 @@ photos:
 intro:
   - en: "Yarn Spinner is a tool for writing the dialogue and branching stories in video games, and it's made right here in Hobart. It's behind award-winning games like DREDGE, Night in the Woods, A Short Hike and Venba."
     zh: "Yarn Spinner 是一款用来编写电子游戏对白和分支剧情的工具，就诞生在 Hobart。DREDGE、Night in the Woods、A Short Hike 和 Venba 等获奖游戏都用了它。"
-    ne: "Yarn Spinner भिडियो गेमका संवाद र शाखा भएका कथा लेख्ने उपकरण हो, र यो यहीँ Hobart मा बनेको हो। DREDGE, Night in the Woods, A Short Hike र Venba जस्ता पुरस्कार जितेका गेमहरू यसैबाट बनेका छन्।"
+    ne: "Yarn Spinner भिडियो गेमका संवाद र धेरै मोड वा रोजाइ भएका कथा लेख्ने उपकरण हो, र यो यहीँ होबार्ट मा बनेको हो। DREDGE, Night in the Woods, A Short Hike र Venba जस्ता पुरस्कार जितेका गेमहरू यसैबाट बनेका छन्।"
   - en: "It's a fun way to spend an evening after class: write a short interactive story, play it straight away in your browser, then build it into a real game in Unity, Godot or Unreal Engine. Yarn Spinner is open source, so it's free for coursework, game jams and even games you sell later."
     zh: "课后用它打发一个晚上很有意思：写一个简短的互动故事，马上在浏览器里试玩，再放进 Unity、Godot 或 Unreal Engine 做成真正的游戏。Yarn Spinner 是开源软件，课程作业、Game Jam，甚至以后出售的游戏都可以免费使用。"
     ne: "कक्षापछि साँझ बिताउने रमाइलो तरिका हो: छोटो अन्तरक्रियात्मक कथा लेख्नुहोस्, तुरुन्तै ब्राउजरमा खेल्नुहोस्, अनि Unity, Godot वा Unreal Engine मा साँच्चिकै गेम बनाउनुहोस्। Yarn Spinner खुला स्रोत (open source) हो, त्यसैले कोर्सवर्क, game jam र पछि बेच्ने गेमका लागि पनि निःशुल्क छ।"
@@ -31,7 +31,7 @@ points:
     ne: "<strong>स्थानीय जरा:</strong> सह-संस्थापक Paris Buttfield-Addison ले UTAS बाट कम्प्युटर विज्ञानमा PhD गर्नुभएको हो र 2008 देखि त्यहाँ कम्प्युटिङ पढाउँदै आउनुभएको छ। Yarn Spinner ले 2025 मा Minister's STEM Innovation Award जित्यो।"
   - en: "<strong>Meet game makers:</strong> Tasmanian Game Makers hosts a free social meetup in Hobart most months (usually 5:30–9:30 pm, the venue changes, everyone is welcome) and runs online game jams. Each April, the Level Up Tasmania showcase at PW1 lets you play 40+ games made in Tasmania."
     zh: "<strong>结识游戏开发者：</strong>Tasmanian Game Makers 几乎每月在霍巴特举办免费交流聚会（通常 17:30–21:30，场地每次不同，欢迎所有人），也会组织线上 Game Jam。每年 4 月，PW1 的 Level Up Tasmania 展会可以试玩 40 多款塔斯马尼亚本地游戏。"
-    ne: "<strong>गेम बनाउनेहरूलाई भेट्नुहोस्:</strong> Tasmanian Game Makers ले प्रायः हरेक महिना Hobart मा निःशुल्क सामाजिक भेटघाट गर्छ (सामान्यतया 5:30–9:30 pm, ठाउँ फेरिन्छ, सबैलाई स्वागत छ) र अनलाइन game jam पनि चलाउँछ। हरेक अप्रिलमा PW1 मा हुने Level Up Tasmania प्रदर्शनीमा तस्मानियामा बनेका 40 भन्दा बढी गेम खेल्न पाइन्छ।"
+    ne: "<strong>गेम बनाउनेहरूलाई भेट्नुहोस्:</strong> Tasmanian Game Makers ले प्रायः हरेक महिना होबार्ट मा निःशुल्क सामाजिक भेटघाट गर्छ (सामान्यतया साँझ 5:30 – राति 9:30, ठाउँ फेरिन्छ, सबैलाई स्वागत छ) र अनलाइन game jam पनि चलाउँछ। हरेक अप्रिलमा PW1 मा हुने Level Up Tasmania प्रदर्शनीमा तस्मानियामा बनेका 40 भन्दा बढी गेम खेल्न पाइन्छ।"
   - en: "<strong>Get help:</strong> ask the Yarn Spinner team and other writers on their Discord."
     zh: "<strong>寻求帮助：</strong>在 Yarn Spinner 的 Discord 上向团队和其他作者提问。"
     ne: "<strong>सहयोग लिनुहोस्:</strong> Yarn Spinner को Discord मा टिम र अरू लेखकहरूलाई सोध्नुहोस्।"
@@ -98,13 +98,13 @@ showcase:
     by:
       en: "Infinite Fall, with Hobart's Secret Lab"
       zh: "Infinite Fall，与 Hobart 的 Secret Lab 合作"
-      ne: "Infinite Fall, Hobart को Secret Lab सँग"
+      ne: "Infinite Fall, होबार्ट को Secret Lab सँग"
     image: "/images/fun-fitness/yarn-spinner/showcase/night-in-the-woods.jpg"
     href: "https://yarnspinner.dev/showcase/night-in-the-woods/"
     text:
       en: "A narrative adventure about a college dropout returning to her rust-belt hometown."
       zh: "讲述一名大学辍学生回到衰落工业小镇故乡的叙事冒险游戏。"
-      ne: "कलेज छोडेकी एक युवती आफ्नो पुरानो औद्योगिक गृहनगर फर्केको कथा भएको साहसिक गेम।"
+      ne: "कलेज छोडेकी एक युवती आफ्नो पुरानो औद्योगिक गृहनगर फर्केकी कथा भएको साहसिक गेम।"
   - title: "A Short Hike"
     by: "Adam Robinson-Yu"
     image: "/images/fun-fitness/yarn-spinner/showcase/a-short-hike.jpg"

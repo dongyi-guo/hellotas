@@ -32,7 +32,7 @@ points:
     ne: "<strong>जिम फ्लोर:</strong> कार्डियो मेसिन र फ्री-वेट, साथै squat rack, lifting platform र पूरा लम्बाइको sled track भएको High Performance Centre।"
   - en: "<strong>Classes:</strong> group fitness and spin classes (the spin room has 28 bikes). Book online and download the Hobart timetable from the UniGym page."
     zh: "<strong>团体课：</strong>团体健身课和动感单车课（单车房有 28 辆单车）。在线预约，并可在 UniGym 页面下载 Hobart 课程表。"
-    ne: "<strong>कक्षाहरू:</strong> समूह फिटनेस र स्पिन कक्षा (स्पिन कोठामा 28 वटा साइकल)। अनलाइन बुक गर्नुहोस् र UniGym पेजबाट Hobart को समयतालिका डाउनलोड गर्नुहोस्।"
+    ne: "<strong>कक्षाहरू:</strong> समूह फिटनेस र स्पिन कक्षा (स्पिन कोठामा 28 वटा साइकल)। अनलाइन बुक गर्नुहोस् र UniGym पेजबाट होबार्ट को समयतालिका डाउनलोड गर्नुहोस्।"
   - en: "<strong>Courts and fields:</strong> a sports hall for basketball, volleyball, netball, futsal, badminton and pickleball, two squash courts ($20 per court per hour, racquets for hire), tennis courts, ovals and a dojo."
     zh: "<strong>球场和场地：</strong>综合体育馆可打篮球、排球、无板篮球、五人制足球、羽毛球和匹克球；两块壁球场（每场每小时 $20，可租球拍）；还有网球场、椭圆运动场和道场。"
     ne: "<strong>कोर्ट र मैदान:</strong> बास्केटबल, भलिबल, नेटबल, फुटसल, ब्याडमिन्टन र पिकलबलका लागि स्पोर्ट्स हल, दुई स्क्वास कोर्ट (प्रति कोर्ट प्रति घण्टा $20, र्‍याकेट भाडामा), टेनिस कोर्ट, ओभल र डोजो।"
@@ -41,7 +41,7 @@ points:
     ne: "<strong>सदस्यता:</strong> सदस्यता शुल्क छैन, तर पहिले नै नभए $20 को access fob किन्नुपर्छ। पहिलो पटक व्यायाम गर्नुअघि छोटो induction भिडियो हेर्नुहोस्।"
   - en: "<strong>Other campuses:</strong> there are UniGyms in Launceston and Burnie too, and Hobart and Launceston members can use both."
     zh: "<strong>其他校区：</strong>Launceston 和 Burnie 也有 UniGym，Hobart 和 Launceston 的会员可以互通使用。"
-    ne: "<strong>अन्य क्याम्पस:</strong> Launceston र Burnie मा पनि UniGym छन्, र Hobart तथा Launceston का सदस्यले दुवै प्रयोग गर्न सक्छन्।"
+    ne: "<strong>अन्य क्याम्पस:</strong> लन्सेस्टन र Burnie मा पनि UniGym छन्, र होबार्ट तथा लन्सेस्टन का सदस्यले दुवै प्रयोग गर्न सक्छन्।"
 facts:
   - type: hours
     lines:
@@ -50,7 +50,7 @@ facts:
         ne: "सदस्य: हरेक दिन, बिहान 5 – मध्यरात"
       - en: "Staffed: Mon–Fri 8 am – 9 pm, Sat 7:45 – 10:45 am"
         zh: "有工作人员：周一至周五 8:00–21:00，周六 7:45–10:45"
-        ne: "कर्मचारी उपस्थित: सोम–शुक्र बिहान 8 – राति 9, शनि 7:45 – 10:45 am"
+        ne: "कर्मचारी उपस्थित: सोम–शुक्र बिहान 8 – राति 9, शनि बिहान 7:45 – 10:45"
   - type: address
     lines:
       - "Grace Street, Sandy Bay TAS 7005"

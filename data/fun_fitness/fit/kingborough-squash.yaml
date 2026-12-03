@@ -49,10 +49,10 @@ intro:
 points:
   - en: "<strong>Try it:</strong> drop in on a Tuesday at 7 pm or a Thursday at 5 pm, or email the club to set up a trial game. Matches are arranged between players of a similar level."
     zh: "<strong>来试试：</strong>周二 19:00 或周四 17:00 直接过来，或发邮件给俱乐部约一次试打。俱乐部会安排水平相近的球员对打。"
-    ne: "<strong>प्रयास गर्नुहोस्:</strong> मंगलबार 7 pm वा बिहिबार 5 pm मा सिधै आउनुहोस्, वा ट्रायल खेल मिलाउन क्लबलाई इमेल गर्नुहोस्। उस्तै स्तरका खेलाडीबीच खेल मिलाइन्छ।"
+    ne: "<strong>प्रयास गर्नुहोस्:</strong> मंगलबार साँझ 7 बजे वा बिहीबार साँझ 5 बजे सिधै आउनुहोस्, वा ट्रायल खेल मिलाउन क्लबलाई इमेल गर्नुहोस्। उस्तै स्तरका खेलाडीबीच खेल मिलाइन्छ।"
   - en: "<strong>Mixed pennant:</strong> men and women play together on Tuesday evenings. There are two pennants a year (summer and winter, about 16 weeks each), and each ends with a social dinner. It costs $13 a week, or $160 for the whole pennant."
     zh: "<strong>男女混合联赛：</strong>每周二晚上男女同场比赛。每年两季（夏季和冬季，各约 16 周），每季结束都有社交晚宴。每周 $13，或整季 $160。"
-    ne: "<strong>मिश्रित pennant:</strong> मंगलबार साँझ पुरुष र महिला सँगै खेल्छन्। वर्षमा दुई pennant हुन्छन् (गर्मी र जाडो, प्रत्येक करिब 16 हप्ता), र प्रत्येक सामाजिक डिनरसँग सकिन्छ। हप्ताको $13, वा पूरै pennant को $160।"
+    ne: "<strong>मिश्रित pennant (लिग प्रतियोगिता):</strong> मंगलबार साँझ पुरुष र महिला सँगै खेल्छन्। वर्षमा दुई pennant हुन्छन् (गर्मी र जाडो, प्रत्येक करिब 16 हप्ता), र प्रत्येक सामाजिक डिनरसँग सकिन्छ। हप्ताको $13, वा पूरै pennant को $160।"
   - en: "<strong>Bring:</strong> non-marking shoes and sportswear. You can borrow a racquet for a trial, and the club supplies balls."
     zh: "<strong>需要带：</strong>不留痕的运动鞋和运动服。试打时可以借球拍，球由俱乐部提供。"
     ne: "<strong>के ल्याउने:</strong> दाग नछोड्ने जुत्ता र खेलकुद पोसाक। ट्रायलका लागि र्‍याकेट सापट लिन सकिन्छ, र बल क्लबले दिन्छ।"
@@ -67,7 +67,7 @@ facts:
         ne: "कोर्ट: बिहान 9 – राति 10 (Sports Centre मा बुक गर्नुहोस्)"
       - en: "Club play: Tuesday 7 pm, Thursday 5 pm"
         zh: "俱乐部活动：周二 19:00，周四 17:00"
-        ne: "क्लब खेल: मंगलबार 7 pm, बिहिबार 5 pm"
+        ne: "क्लब खेल: मंगलबार साँझ 7, बिहीबार साँझ 5"
   - type: address
     lines:
       - "Kingborough Sports Centre"

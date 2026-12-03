@@ -14,7 +14,7 @@ organisers: ["Roshani Ghimire"]
 location:
   en: "Room 132, Centenary Building, UTAS Sandy Bay"
   zh: "UTAS Sandy Bay校区Centenary Building 132室"
-  ne: "कोठा 132, Centenary Building, UTAS स्यान्डी बे"
+  ne: "कोठा 132, Centenary Building, UTAS Sandy Bay"
 cost:
   en: "Free"
   zh: "免费"
@@ -43,9 +43,9 @@ about:
     - "演讲还介绍了招聘流程和各轮面试，并分享了让申请脱颖而出的技巧。幻灯片上的一句话让在场的人印象深刻：在需要人脉之前就要建立人脉，因为你的人脉就是你的财富。"
     - "GDG Hobart 感谢 UTAS 提供场地，感谢组织团队和志愿者，也感谢在周五晚上前来参加的每一位。"
   ne:
-    - "GDG Hobart ले शुक्रबार 16 अक्टोबर 2026, साँझ 5:15 देखि 6:30 सम्म University of Tasmania को स्यान्डी बे क्याम्पसको Centenary Building को कोठा 132 मा Bag Your First or Next Tech Job बाट आफ्नो DevFest 2026 सिजन सुरु गर्‍यो।"
+    - "GDG Hobart ले शुक्रबार 16 अक्टोबर 2026, साँझ 5:15 देखि 6:30 सम्म University of Tasmania को Sandy Bay क्याम्पसको Centenary Building को कोठा 132 मा Bag Your First or Next Tech Job बाट आफ्नो DevFest 2026 सिजन सुरु गर्‍यो।"
     - "Safewill का प्राविधिक प्रमुख र Google Cloud का Google Developer Expert Geshan Manandhar ले सोच्ने काम AI लाई नसुम्पी जागिर खोजमा AI कसरी प्रयोग गर्ने भन्नेमा धेरै डेमोसहितको प्रस्तुति दिनुभयो। उहाँले आफ्नो सीपसँग मिल्ने जागिर खोज्न Gemini Deep Research, अन्तर्वार्ता तयारी र कम्पनी अनुसन्धान मिलाउन NotebookLM, मक अन्तर्वार्ता अभ्यास गर्न Live Share, र नयाँ विषय चरणबद्ध सिक्न Guided Learning देखाउनुभयो।"
-    - "उहाँले भर्ना प्रक्रिया र अन्तर्वार्ताका चरणहरू पनि बुझाउनुभयो र आवेदनलाई अगाडि पुर्‍याउने सुझाव दिनुभयो। उहाँको स्लाइडको एउटा वाक्य सबैको मनमा बस्यो: सम्पर्क चाहिनुअघि नै सम्पर्क बनाउनुहोस्, किनकि तपाईंको सम्पर्क नै तपाईंको सम्पत्ति हो।"
+    - "उहाँले भर्ती प्रक्रिया र अन्तर्वार्ताका चरणहरू पनि बुझाउनुभयो र आवेदनलाई अगाडि पुर्‍याउने सुझाव दिनुभयो। उहाँको स्लाइडको एउटा वाक्य सबैको मनमा बस्यो: सम्पर्क चाहिनुअघि नै सम्पर्क बनाउनुहोस्, किनकि तपाईंको सम्पर्क नै तपाईंको सम्पत्ति हो।"
     - "GDG Hobart ले स्थलका लागि UTAS, आयोजक टोली र स्वयंसेवकहरू, र शुक्रबार साँझ आइपुगेका सबैलाई धन्यवाद दियो।"
 references:
   - title: "GDG Hobart – Official Event Listing"
