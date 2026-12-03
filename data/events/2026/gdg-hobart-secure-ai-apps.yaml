@@ -9,9 +9,9 @@ topics: [networking, ai]
 host: "GDG Hobart"
 speakers:
   - name: "Brodie Farrell-Oates"
-    role: {en: "Web Developer, Australian Antarctic Division", zh: "Australian Antarctic Division 网页开发者", ne: "Australian Antarctic Division का वेब डेभलपर"}
+    role: { en: "Web Developer, Australian Antarctic Division", zh: "Australian Antarctic Division 网页开发者", ne: "Australian Antarctic Division का वेब डेभलपर" }
   - name: "Yuba Raj Panta"
-    role: {en: "Senior SRE/DevOps Engineer, PageUp", zh: "PageUp 高级 SRE/DevOps 工程师", ne: "PageUp का वरिष्ठ SRE/DevOps इन्जिनियर"}
+    role: { en: "Senior SRE/DevOps Engineer, PageUp", zh: "PageUp 高级 SRE/DevOps 工程师", ne: "PageUp का वरिष्ठ SRE/DevOps इन्जिनियर" }
 organisers: ["Roshani Ghimire"]
 location: "Room 132, Centenary Building, UTAS Sandy Bay"
 cost:
@@ -74,5 +74,142 @@ linkedin_posts:
       zh: "GDG Hobart对在UTAS Centenary Building举办的“Build It, Guard It, Ship It: Building Secure AI Apps”的回顾。Brodie Farrell-Oates展示了澳大利亚南极计划如何在生产中使用AI，从为15年以上的视频生成字幕到用AI代理检查写作规范；Yuba Raj Panta现场演示了提示词注入攻击以及如何在Google Cloud上防御。"
       ne: "UTAS Centenary Building मा भएको “Build It, Guard It, Ship It: Building Secure AI Apps” को GDG Hobart को समीक्षा। Brodie Farrell-Oates ले Australian Antarctic Program ले उत्पादनमा AI कसरी प्रयोग गर्छ भनी देखाए, 15 वर्षभन्दा बढीका भिडियोमा क्याप्सन राख्नेदेखि AI एजेन्टले लेखन-शैली जाँच्नेसम्म, र Yuba Raj Panta ले प्रत्यक्ष प्रम्प्ट इन्जेक्सन आक्रमण र Google Cloud मा तिनबाट बच्ने तरिका देखाए।"
     url: "https://www.linkedin.com/posts/gdghobart-googledevelopergroups-buildwithai-ugcPost-7488757896177164289-WWDy/"
+
+  - name: "GDG Hobart"
+    role: "Google Developer Group, Hobart"
+    avatar: "/images/events/2026/gdg-hobart-secure-ai-apps/linkedin-gdg-hobart-avatar.jpg"
+    images:
+      - "/images/events/2026/gdg-hobart-secure-ai-apps/linkedin-gdg-hobart-event-live-1.jpg"
+    content:
+      en: "Building an AI application is easier than ever but building, securing, and deploying it in the real world? That is where the real challenge begins."
+      zh: "构建一个 AI 应用从未如此容易，但在真实世界中把它构建、保护和部署起来，才是真正的挑战所在。"
+      ne: "AI एप बनाउन पहिलेभन्दा सजिलो छ, तर वास्तविक संसारमा त्यसलाई बनाउने, सुरक्षित राख्ने र डिप्लोय गर्ने काम नै साँचो चुनौती हो।"
+    summary:
+      en: "GDG Hobart opened RSVPs for Build It, Guard It, Ship It on 30 July 2026 at the UTAS Centenary Building, with talks by Brodie Farrell-Oates and Yuba Raj Panta."
+      zh: "GDG Hobart 开放了 2026 年 7 月 30 日在 UTAS Centenary Building 举办的 Build It, Guard It, Ship It 报名，嘉宾为 Brodie Farrell-Oates 和 Yuba Raj Panta。"
+      ne: "GDG Hobart ले 30 जुलाई 2026 मा UTAS Centenary Building मा हुने Build It, Guard It, Ship It का लागि RSVP खोलेको थियो, जसमा Brodie Farrell-Oates र Yuba Raj Panta का सत्र थिए।"
+    url: "https://www.linkedin.com/posts/gdg-hobart_gdghobart-googledevelopergroups-buildwithai-activity-7483694118468997120-tRHr/"
+  - name: "Brodie Farrell-Oates"
+    role: "Web development for the Australian Antarctic Program | Rotarian"
+    avatar: "/images/events/2026/gdg-hobart-secure-ai-apps/linkedin-brodie-farrell-oates-avatar.jpg"
+    images:
+      - "/images/events/2026/gdg-hobart-secure-ai-apps/linkedin-gdg-hobart-event-live-1.jpg"
+    content:
+      en: "I'll be speaking at the next GDG Hobart event about how we used AI to automate captioning for over 15 years of video on antarctica.gov.au."
+      zh: "我将在下一场 GDG Hobart 活动中分享，我们如何用 AI 为 antarctica.gov.au 上超过 15 年的视频自动生成字幕。"
+      ne: "म अर्को GDG Hobart कार्यक्रममा antarctica.gov.au का १५ वर्षभन्दा बढीका भिडियोमा AI ले कसरी स्वचालित क्याप्सन राख्यौं भन्नेबारे बोल्दै छु।"
+    summary:
+      en: "Brodie Farrell-Oates announced he would speak at the GDG Hobart event about AI captioning, style-manual compliance agents, and moving from student life into web development."
+      zh: "Brodie Farrell-Oates 宣布将在这场 GDG Hobart 活动中分享 AI 字幕、写作规范合规代理，以及从学生生活转入网页开发的经验。"
+      ne: "Brodie Farrell-Oates ले GDG Hobart कार्यक्रममा AI क्याप्सन, लेखन-शैली पालनाका एजेन्ट, र विद्यार्थी जीवनबाट वेब डेभलपमेन्टमा जाने अनुभवबारे बोल्ने घोषणा गरे।"
+    url: "https://www.linkedin.com/posts/brodiefarrell_ill-be-speaking-at-the-next-gdg-hobart-event-activity-7483720781730852866-HZAF/"
+  - name: "GDG Hobart"
+    role: "Google Developer Group, Hobart"
+    avatar: "/images/events/2026/gdg-hobart-secure-ai-apps/linkedin-gdg-hobart-avatar.jpg"
+    images:
+      - "/images/events/2026/gdg-hobart-secure-ai-apps/linkedin-gdg-hobart-spotlight-brodie-1.jpg"
+    content:
+      en: "We are excited to spotlight Brodie Farrell-Oates, Web Developer at the Australian Antarctic Division!"
+      zh: "我们很高兴介绍澳大利亚南极局网页开发者 Brodie Farrell-Oates！"
+      ne: "हामी Australian Antarctic Division का Web Developer Brodie Farrell-Oates लाई स्पोटलाइट गर्न पाउँदा उत्साहित छौं!"
+    summary:
+      en: "GDG Hobart previewed Brodie Farrell-Oates’s 30 July session on using AI to caption more than 15 years of Antarctic video and check style-manual compliance, plus career advice for UTAS students."
+      zh: "GDG Hobart 预告了 Brodie Farrell-Oates 在 7 月 30 日的分享：用 AI 为 15 年以上的南极视频生成字幕、检查写作规范合规，并为 UTAS 学生提供职业建议。"
+      ne: "GDG Hobart ले ३० जुलाईको सत्रमा Brodie Farrell-Oates ले १५ वर्षभन्दा बढीका अंटार्कटिक भिडियोमा AI क्याप्सन र लेखन-शैली पालना, साथै UTAS विद्यार्थीका लागि करियर सुझाव दिने पूर्वावलोकन गर्‍यो।"
+    url: "https://www.linkedin.com/posts/gdg-hobart_gdghobart-googledevelopergroups-buildwithai-activity-7484396598828093440-73K_/"
+  - name: "GDG Hobart"
+    role: "Google Developer Group, Hobart"
+    avatar: "/images/events/2026/gdg-hobart-secure-ai-apps/linkedin-gdg-hobart-avatar.jpg"
+    images:
+      - "/images/events/2026/gdg-hobart-secure-ai-apps/linkedin-gdg-hobart-spotlight-yuba-1.jpg"
+    content:
+      en: "Building a basic AI chat application is easy. Building one that is secure against hostile actors? That’s a completely different challenge."
+      zh: "做一个基础的 AI 聊天应用很容易。但要做出能抵御恶意攻击的安全应用，则完全是另一回事。"
+      ne: "साधारण AI च्याट एप बनाउन सजिलो छ। तर शत्रुतापूर्ण आक्रमणबाट सुरक्षित एप बनाउनु भने निकै फरक चुनौती हो।"
+    summary:
+      en: "GDG Hobart spotlighted Yuba Raj Panta’s workshop on building a Gemini chat app, defending against prompt injection with Google Cloud Model Armor, and deploying to Cloud Run on 30 July 2026."
+      zh: "GDG Hobart 介绍了 Yuba Raj Panta 将于 2026 年 7 月 30 日主持的工作坊：用 Gemini 构建聊天应用，借助 Google Cloud Model Armor 防御提示词注入，并部署到 Cloud Run。"
+      ne: "GDG Hobart ले ३० जुलाई २०२६ मा Yuba Raj Panta को कार्यशालाबारे बतायो, जसमा Gemini च्याट एप बनाउने, Google Cloud Model Armor ले प्रम्प्ट इन्जेक्सनबाट जोगाउने र Cloud Run मा डिप्लोय गर्ने विषय थियो।"
+    url: "https://www.linkedin.com/posts/gdg-hobart_gdghobart-googledevelopergroups-buildwithai-activity-7484411700834631680-wLeM/"
+  - name: "GDG Hobart"
+    role: "Google Developer Group, Hobart"
+    avatar: "/images/events/2026/gdg-hobart-secure-ai-apps/linkedin-gdg-hobart-avatar.jpg"
+    images:
+      - "/images/events/2026/gdg-hobart-secure-ai-apps/linkedin-gdg-hobart-event-live-1.jpg"
+    content:
+      en: "The wait is almost over! We are just one day away from our massive dual-session event on building and securing AI applications."
+      zh: "等待即将结束！再过一天，就是我们关于构建和保护 AI 应用的双场活动。"
+      ne: "पर्खाइ लगभग सकियो! AI एप बनाउने र सुरक्षित राख्ने हाम्रो दोहोरो सत्र कार्यक्रम अब एक दिन मात्र बाँकी छ।"
+    summary:
+      en: "The day before the meetup, GDG Hobart reminded members that Build It, Guard It, Ship It would run on 30 July 2026 from 5:15 to 6:45 PM at Room 132, Centenary Building, UTAS Sandy Bay."
+      zh: "活动前一天，GDG Hobart 提醒成员：Build It, Guard It, Ship It 将于 2026 年 7 月 30 日下午 5:15 至 6:45 在 UTAS Sandy Bay 校区 Centenary Building 132 室举行。"
+      ne: "कार्यक्रमको अघिल्लो दिन GDG Hobart ले Build It, Guard It, Ship It ३० जुलाई २०२६ मा साँझ ५:१५–६:४५ मा UTAS Sandy Bay को Centenary Building कोठा १३२ मा हुने याद दिलायो।"
+    url: "https://www.linkedin.com/posts/gdg-hobart_gdghobart-googledevelopergroups-buildwithai-activity-7488020488133382144-IGc0/"
+  - name: "Brodie Farrell-Oates"
+    role: "Web development for the Australian Antarctic Program | Rotarian"
+    avatar: "/images/events/2026/gdg-hobart-secure-ai-apps/linkedin-brodie-farrell-oates-avatar.jpg"
+    images:
+      - "/images/events/2026/gdg-hobart-secure-ai-apps/linkedin-brodie-farrell-oates-1.jpg"
+      - "/images/events/2026/gdg-hobart-secure-ai-apps/linkedin-brodie-farrell-oates-2.jpg"
+    content:
+      en: "Had a great time talking at GDG Hobart last night about how we're using AI in my role with the Australian Antarctic Division."
+      zh: "昨晚在 GDG Hobart 分享我在澳大利亚南极局工作中如何使用 AI，非常愉快。"
+      ne: "हिजो राति GDG Hobart मा Australian Antarctic Division को भूमिकामा हामी AI कसरी प्रयोग गर्छौं भन्नेबारे बोल्न पाउँदा रमाइलो लाग्यो।"
+    summary:
+      en: "After the event, Brodie Farrell-Oates said he enjoyed speaking at GDG Hobart about AI at the Australian Antarctic Division, meeting attendees, and thanked Sachin and the organisers."
+      zh: "活动结束后，Brodie Farrell-Oates 表示很高兴在 GDG Hobart 分享澳大利亚南极局的 AI 实践、与参会者交流，并感谢 Sachin 和组织者。"
+      ne: "कार्यक्रमपछि Brodie Farrell-Oates ले GDG Hobart मा Australian Antarctic Division को AI अभ्यासबारे बोल्न र सहभागीहरू भेट्न रमाइलो लागेको बताए, र Sachin तथा आयोजकहरूलाई धन्यवाद दिए।"
+    url: "https://www.linkedin.com/posts/brodiefarrell_had-a-great-time-talking-at-gdg-hobart-last-activity-7488833252384931840-s8uM/"
+  - name: "Sachin Kharel"
+    role: "Web Developer | GDG Hobart Organiser | MITS Graduate @UTAS | Int’l Student Ambassador 2025 @City of Hobart"
+    avatar: "/images/events/2026/gdg-hobart-secure-ai-apps/linkedin-sachin-kharel-avatar.jpg"
+    content:
+      en: "Such a great feeling to see everyone come together, enjoy the event, and take something valuable away from it."
+      zh: "看到大家聚在一起、享受这次活动并有所收获，这种感觉真的很好。"
+      ne: "सबैजना एकसाथ आएर कार्यक्रम रमाउँदै केही मूल्यवान कुरा लिएर गएको देख्दा साँच्चै राम्रो लाग्यो।"
+    summary:
+      en: "GDG Hobart organiser Sachin Kharel quote-reposted the official recap, saying it was rewarding to see people enjoy the event and take something valuable away, and invited Hobart tech workers to speak."
+      zh: "GDG Hobart 组织者 Sachin Kharel 转发了官方回顾并写道，看到大家享受活动并有所收获让他很受鼓舞，同时欢迎霍巴特的技术从业者来做分享。"
+      ne: "GDG Hobart का आयोजक Sachin Kharel ले आधिकारिक समीक्षा उद्धृत गर्दै सबैले कार्यक्रम रमाएको र केही सिकेको देख्दा ऊर्जा मिलेको लेखे, र होबार्टका प्रविधिकर्मीलाई बोल्न आमन्त्रण गरे।"
+    url: "https://www.linkedin.com/posts/sachinkharel_such-a-great-feeling-to-see-everyone-come-activity-7488871497353076736-vYhs/"
+  - name: "Swastik Pandey"
+    role: "Backend & Full-Stack Engineer | AWS · Node.js · Go | Open to Graduate & Mid-Level Roles in Australia"
+    avatar: "/images/events/2026/gdg-hobart-secure-ai-apps/linkedin-swastik-pandey-avatar.jpg"
+    content:
+      en: "Really enjoyed attending Build It, Guard It, Ship It by GDG Hobart!"
+      zh: "参加 GDG Hobart 的 Build It, Guard It, Ship It，非常愉快！"
+      ne: "GDG Hobart को Build It, Guard It, Ship It मा सहभागी हुन पाउँदा साँच्चै रमाइलो लाग्यो!"
+    summary:
+      en: "Attendee Swastik Pandey thanked Brodie Farrell-Oates, Yuba Raj Panta, organiser Sachin Kharel and the volunteers, and said the sessions offered practical insights into building and securing AI applications."
+      zh: "参会者 Swastik Pandey 感谢 Brodie Farrell-Oates、Yuba Raj Panta、组织者 Sachin Kharel 和志愿者，并表示两场分享提供了构建和保护 AI 应用的实用见解。"
+      ne: "सहभागी Swastik Pandey ले Brodie Farrell-Oates, Yuba Raj Panta, आयोजक Sachin Kharel र स्वयंसेवकहरूलाई धन्यवाद दिँदै सत्रहरूले AI एप बनाउने र सुरक्षित राख्ने व्यावहारिक ज्ञान दिएको बताए।"
+    url: "https://www.linkedin.com/posts/swastik-pandey-b6b9a41b4_gdghobart-buildwithai-aisecurity-activity-7488930820662104064-Kp6H/"
+  - name: "Roshani Ghimire"
+    role: "Event Coordinator at C3 Convention Centre"
+    avatar: "/images/events/2026/gdg-hobart-secure-ai-apps/linkedin-roshani-ghimire-avatar.jpg"
+    content:
+      en: "Had a great time hosting the event. Stay tuned for next one!"
+      zh: "主持这次活动非常愉快。敬请期待下一场！"
+      ne: "कार्यक्रम होस्ट गर्न पाउँदा रमाइलो लाग्यो। अर्को कार्यक्रमका लागि तयार रहनुहोस्!"
+    summary:
+      en: "Roshani Ghimire quote-reposted the official Build It, Guard It, Ship It recap and said she had a great time hosting the event."
+      zh: "Roshani Ghimire 转发了 Build It, Guard It, Ship It 的官方回顾，并表示主持这次活动很愉快。"
+      ne: "Roshani Ghimire ले Build It, Guard It, Ship It को आधिकारिक समीक्षा उद्धृत गर्दै कार्यक्रम होस्ट गर्न रमाइलो लागेको लेखिन्।"
+    url: "https://www.linkedin.com/posts/roshanighimire_had-a-great-time-hosting-the-event-stay-activity-7489264311757025280-Zl4Q/"
+  - name: "Yuba Raj Panta"
+    role: "DevOps et al. | Google Developer Expert | AWS Community Builder | GDG Melbourne | Community Volunteer"
+    avatar: "/images/events/2026/gdg-hobart-secure-ai-apps/linkedin-yuba-raj-panta-avatar.jpg"
+    images:
+      - "/images/events/2026/gdg-hobart-secure-ai-apps/linkedin-yuba-raj-panta-1.jpg"
+      - "/images/events/2026/gdg-hobart-secure-ai-apps/linkedin-yuba-raj-panta-2.jpg"
+    content:
+      en: "Hobart, you were brilliant! Loved connecting with so many passionate minds to talk about securing, deploying, and scaling AI-powered apps."
+      zh: "霍巴特，你们太棒了！很高兴能和这么多充满热情的人交流，讨论如何保护、部署和扩展 AI 应用。"
+      ne: "होबार्ट, तिमीहरू अद्भुत रह्यौ! AI एप सुरक्षित गर्ने, डिप्लोय गर्ने र स्केल गर्नेबारे धेरै उत्साही मानिसहरूसँग जोडिन पाउँदा मन पर्‍यो।"
+    summary:
+      en: "Speaker Yuba Raj Panta thanked Brodie and organisers Sachin Kharel, Utsab Shrestha, Roshani Ghimire and the GDG Hobart team after talking in Hobart about securing, deploying and scaling AI-powered apps."
+      zh: "演讲嘉宾 Yuba Raj Panta 在霍巴特分享了如何保护、部署和扩展 AI 应用，并感谢 Brodie 以及组织者 Sachin Kharel、Utsab Shrestha、Roshani Ghimire 和 GDG Hobart 团队。"
+      ne: "वक्ता Yuba Raj Panta ले होबार्टमा AI एप सुरक्षित गर्ने, डिप्लोय गर्ने र स्केल गर्नेबारे कुरा गरेपछि Brodie तथा आयोजक Sachin Kharel, Utsab Shrestha, Roshani Ghimire र GDG Hobart टोलीलाई धन्यवाद दिए।"
+    url: "https://www.linkedin.com/posts/yuba-raj-panta_hobart-you-were-brilliant-loved-connecting-activity-7489945725259141120-DJaJ/"
 weight: 5
 aliases: ["/events/gdg-hobart-secure-ai-apps-2026/"]

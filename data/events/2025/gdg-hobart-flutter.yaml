@@ -9,9 +9,9 @@ topics: [networking, mobileApps]
 host: "GDG Hobart"
 speakers:
   - name: "Lindsay Wells"
-    role: {en: "Lecturer in ICT, University of Tasmania", zh: "University of Tasmania ICT 讲师", ne: "University of Tasmania मा ICT लेक्चरर"}
+    role: { en: "Lecturer in ICT, University of Tasmania", zh: "University of Tasmania ICT 讲师", ne: "University of Tasmania मा ICT लेक्चरर" }
   - name: "Luke Moody"
-    role: {en: "Founder, Cleer Consulting", zh: "Cleer Consulting 创始人", ne: "Cleer Consulting का संस्थापक"}
+    role: { en: "Founder, Cleer Consulting", zh: "Cleer Consulting 创始人", ne: "Cleer Consulting का संस्थापक" }
 organisers: ["Roshani Ghimire", "Yu Wang"]
 location: "Room 134, Centenary Building, UTAS Sandy Bay"
 cost:

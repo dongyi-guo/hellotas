@@ -155,5 +155,103 @@ linkedin_posts:
       zh: "Yu Wang作为讲者回到UTAS，参加ICT职业信息会和研究生升学路径信息会，分享了从硕士学习、求职到现在工作的历程。给求职者的建议：不要过早否定自己，重视沟通和适应能力等软技能，不要害怕失败。"
       ne: "Yu Wang ICT करियर सूचना सत्र र स्नातकोत्तर मार्ग सूचना सत्रमा वक्ताका रूपमा UTAS फर्किइन्, र स्नातकोत्तर अध्ययनदेखि जागिर खोजी हुँदै हालको भूमिकासम्मको यात्रा साझा गरिन्। जागिर खोज्नेहरूका लागि सुझाव: आफूलाई छिट्टै मूल्याङ्कन नगर्नुहोस्, सञ्चार र अनुकूलन क्षमता जस्ता नरम सीपलाई महत्त्व दिनुहोस्, र असफलतासँग नडराउनुहोस्।"
     url: "https://www.linkedin.com/posts/yu-wang-solana_hobarttech-techcareers-graduatecareers-ugcPost-7509500435494461441-FPAL/"
+
+  - name: "Taniya Jayawardana"
+    role:
+      en: "IT & Systems Professional | Business Analysis | Systems & Application Support | SAP ERP/S/4HANA | SQL | Master of IT & Systems @ UTAS"
+      zh: "IT 与系统专业人士 | 业务分析 | 系统与应用支持 | SAP ERP/S/4HANA | SQL | 信息技术与系统硕士，UTAS"
+      ne: "IT & Systems Professional | Business Analysis | Systems & Application Support | SAP ERP/S/4HANA | SQL | Master of IT & Systems @ UTAS"
+    avatar: "/images/events/2026/ict-careers-info-session/linkedin-taniya-jayawardana-avatar.jpg"
+    images:
+      - "/images/events/2026/ict-careers-info-session/linkedin-taniya-jayawardana-1.jpg"
+      - "/images/events/2026/ict-careers-info-session/linkedin-taniya-jayawardana-2.jpg"
+      - "/images/events/2026/ict-careers-info-session/linkedin-taniya-jayawardana-3.jpg"
+      - "/images/events/2026/ict-careers-info-session/linkedin-taniya-jayawardana-4.jpg"
+    content:
+      en: "It was a pleasure to attend the ICT Careers Information Session at the University of Tasmania."
+      zh: "很高兴能参加 University of Tasmania 的 ICT Careers Information Session。"
+      ne: "University of Tasmania को ICT Careers Information Session मा सहभागी हुन पाउनु खुशीको कुरा थियो।"
+    summary:
+      en: "Taniya Jayawardana writes that the ICT Careers Information Session offered useful insights into career pathways, recruitment, employer expectations and the move from university into professional work, and thanks Dr Ming Wong, Professor Nicole Herbert and the speakers."
+      zh: "Taniya Jayawardana 写道，ICT 职业信息会在职业路径、招聘、雇主期望以及从大学走向职场等方面提供了实用见解，并感谢 Ming Wong 博士、Nicole Herbert 教授和各位讲者。"
+      ne: "Taniya Jayawardana लेख्नुहुन्छ ICT Careers Information Session ले करियर मार्ग, भर्ती, रोजगारदाताका अपेक्षा र विश्वविद्यालयबाट व्यावसायिक काममा जाने बाटोबारे उपयोगी जानकारी दियो, र Dr Ming Wong, Professor Nicole Herbert र वक्ताहरूलाई धन्यवाद दिनुहुन्छ।"
+    url: "https://www.linkedin.com/posts/taniya-jayawardana_ict-informationtechnology-softwaredevelopment-ugcPost-7507044290112475136-4qg8/"
+  - name: "Echoview"
+    role:
+      en: "Software company"
+      zh: "软件公司"
+      ne: "सफ्टवेयर कम्पनी"
+    avatar: "/images/events/2026/ict-careers-info-session/linkedin-echoview-avatar.jpg"
+    images:
+      - "/images/events/2026/ict-careers-info-session/linkedin-echoview-1.jpg"
+    content:
+      en: "As part of this week's #ITProDayStraya celebrations, Echoview Engineering Manager Geoff Matt spoke at the University of Tasmania's ICT Careers Information Session, sharing insights into software engineering and technology careers with students exploring their future pathways."
+      zh: "作为本周 #ITProDayStraya 活动的一部分，Echoview 工程经理 Geoff Matt 在 University of Tasmania 的 ICT Careers Information Session 上发言，与探索未来方向的学生分享了软件工程和技术职业方面的见解。"
+      ne: "यस हप्ताको #ITProDayStraya कार्यक्रमको भागका रूपमा, Echoview का Engineering Manager Geoff Matt ले University of Tasmania को ICT Careers Information Session मा बोल्नुभयो, र आफ्नो भविष्यका मार्ग खोजिरहेका विद्यार्थीसँग सफ्टवेयर इन्जिनियरिङ तथा प्रविधि करियरबारे अनुभव साझा गर्नुभयो।"
+    summary:
+      en: "Echoview recaps Engineering Manager Geoff Matt speaking at the University of Tasmania's ICT Careers Information Session as part of National IT Professionals Day, and thanks the School of ICT for the opportunity."
+      zh: "Echoview 回顾了工程经理 Geoff Matt 在全国 IT 专业人士日期间，于 University of Tasmania 的 ICT 职业信息会上发言，并感谢 ICT 学院提供这次机会。"
+      ne: "Echoview ले National IT Professionals Day को क्रममा Engineering Manager Geoff Matt ले University of Tasmania को ICT Careers Information Session मा बोलेको सम्झन्छ, र यो अवसरका लागि School of ICT लाई धन्यवाद दिन्छ।"
+    url: "https://www.linkedin.com/posts/echoview-software_itprodaystraya-itprodaystraya-softwareengineering-share-7506557566320066560-lCm7/"
+  - name: "Sachin Kharel"
+    role:
+      en: "Web Developer | GDG Hobart Organiser | MITS Graduate @UTAS | Int’l Student Ambassador 2025 @City of Hobart"
+      zh: "Web 开发者 | GDG Hobart 组织者 | UTAS 信息技术与系统硕士毕业生 | 2025 City of Hobart 国际学生大使"
+      ne: "Web Developer | GDG Hobart Organiser | MITS Graduate @UTAS | Int’l Student Ambassador 2025 @City of Hobart"
+    avatar: "/images/events/2026/ict-careers-info-session/linkedin-sachin-kharel-avatar.jpg"
+    images:
+      - "/images/events/2026/ict-careers-info-session/linkedin-sachin-kharel-1.jpg"
+      - "/images/events/2026/ict-careers-info-session/linkedin-sachin-kharel-2.jpg"
+      - "/images/events/2026/ict-careers-info-session/linkedin-sachin-kharel-3.jpg"
+      - "/images/events/2026/ict-careers-info-session/linkedin-sachin-kharel-4.jpg"
+    content:
+      en: "Thank you for the invitation Ming Wong. Great to be back at university to share my career journey."
+      zh: "感谢 Ming Wong 的邀请。很高兴回到学校分享我的职业经历。"
+      ne: "निमन्त्रणाका लागि धन्यवाद Ming Wong। आफ्नो करियर यात्रा साझा गर्न विश्वविद्यालय फर्कन पाउनु राम्रो लाग्यो।"
+    summary:
+      en: "Sachin Kharel thanks Ming Wong for the invitation and writes that it was great to be back at university to share his career journey, in a commentary on Luoyan Wei's recap of the ICT Careers Information Session."
+      zh: "Sachin Kharel 感谢 Ming Wong 的邀请，并写道很高兴回到学校分享自己的职业经历。该帖是对 Luoyan Wei 关于 ICT 职业信息会回顾的转评。"
+      ne: "Sachin Kharel Ming Wong लाई निमन्त्रणाका लागि धन्यवाद दिनुहुन्छ, र आफ्नो करियर यात्रा साझा गर्न विश्वविद्यालय फर्कन पाएको खुशी व्यक्त गर्नुहुन्छ। यो पोस्ट Luoyan Wei को ICT Careers Information Session समीक्षामाथिको टिप्पणी-पुनःपोस्ट हो।"
+    url: "https://www.linkedin.com/posts/sachinkharel_thank-you-for-the-invitation-ming-wong-great-ugcPost-7506604421552685056-Mqns/"
+  - name: "Samin Rahman Srabon"
+    role:
+      en: "Co-Founder @ AHP | Aspiring Cloud & Network Engineer | BICT (Cybersecurity & Networking) @ UTAS | CCNA & Microsoft Azure focused"
+      zh: "AHP 联合创始人 | 志向云与网络工程师 | UTAS ICT 学士（网络安全与网络方向） | 专注 CCNA 与 Microsoft Azure"
+      ne: "Co-Founder @ AHP | Aspiring Cloud & Network Engineer | BICT (Cybersecurity & Networking) @ UTAS | CCNA & Microsoft Azure focused"
+    avatar: "/images/events/2026/ict-careers-info-session/linkedin-samin-rahman-srabon-avatar.jpg"
+    images:
+      - "/images/events/2026/ict-careers-info-session/linkedin-samin-rahman-srabon-1.jpg"
+      - "/images/events/2026/ict-careers-info-session/linkedin-samin-rahman-srabon-2.jpg"
+      - "/images/events/2026/ict-careers-info-session/linkedin-samin-rahman-srabon-3.jpg"
+      - "/images/events/2026/ict-careers-info-session/linkedin-samin-rahman-srabon-4.jpg"
+    content:
+      en: "Attended the UTAS ICT Careers Information Session the other day and left with a few things I really needed to hear."
+      zh: "前几天参加了 UTAS 的 ICT Careers Information Session，听到了几件我真正需要听到的事。"
+      ne: "अर्को दिन UTAS ICT Careers Information Session मा सहभागी भएँ, र मैले साँच्चै सुन्नुपर्ने केही कुरा लिएर फर्किएँ।"
+    summary:
+      en: "Samin Rahman Srabon recaps advice from the session, including Rachel Chong on adding value in applications, Georgi Brown on asking recruiters about the role's top problems, Victor Le on standing out in Tasmania's smaller market, and Geoff Matt on AI expanding rather than shrinking engineering work. He thanks Professor Nicole Herbert and Ming Wong."
+      zh: "Samin Rahman Srabon 回顾了会上的建议：Rachel Chong 谈在申请中创造价值，Georgi Brown 谈向招聘方询问岗位要解决的核心问题，Victor Le 谈在塔斯马尼亚较小市场中脱颖而出，Geoff Matt 谈人工智能是在扩展而非缩减工程工作。他感谢 Nicole Herbert 教授和 Ming Wong。"
+      ne: "Samin Rahman Srabon ले सत्रका सल्लाह सम्झनुहुन्छ, जसमा Rachel Chong आवेदनमा मूल्य थप्नेबारे, Georgi Brown भर्तीकर्तालाई भूमिकाका मुख्य समस्या सोध्नेबारे, Victor Le तस्मानियाको सानो बजारमा फरक देखिनेबारे, र Geoff Matt AI ले इन्जिनियरिङ काम घटाउने होइन विस्तार गर्नेबारे छन्। उहाँ Professor Nicole Herbert र Ming Wong लाई धन्यवाद दिनुहुन्छ।"
+    url: "https://www.linkedin.com/posts/samin-rahman-srabon-38b254357_ictcareers-utas-networking-ugcPost-7507401833787572224-PbAK/"
+  - name: "Luoyan Wei"
+    role:
+      en: "Web Developer | UTAS Valedictorian 2026 | Senior Software Engineer & Project Manager"
+      zh: "Web 开发者 | UTAS 2026 届优秀毕业生代表（Valedictorian） | 高级软件工程师与项目经理"
+      ne: "Web Developer | UTAS Valedictorian 2026 | Senior Software Engineer & Project Manager"
+    avatar: "/images/events/2026/ict-careers-info-session/linkedin-luoyan-wei-avatar.jpg"
+    images:
+      - "/images/events/2026/ict-careers-info-session/linkedin-luoyan-wei-1.jpg"
+      - "/images/events/2026/ict-careers-info-session/linkedin-luoyan-wei-2.jpg"
+      - "/images/events/2026/ict-careers-info-session/linkedin-luoyan-wei-3.jpg"
+      - "/images/events/2026/ict-careers-info-session/linkedin-luoyan-wei-4.jpg"
+    content:
+      en: "University of Tasmania of ICT Careers Information Session today was genuinely worth the time."
+      zh: "今天 University of Tasmania 的 ICT Careers Information Session 真心值得花时间参加。"
+      ne: "आज University of Tasmania को ICT Careers Information Session साँच्चै समय दिने लायक थियो।"
+    summary:
+      en: "Luoyan Wei recaps the ICT Careers Information Session, joining the afternoon panel with perspectives from government, consulting, TasWater, the Australian Antarctic Division, Eighty Options and KPMG, and thanks Nicole Herbert, Ming Wong and fellow panellists including Brodie Farrell-Oates, Sachin Kharel, Yu Wang and Alan Taychouri."
+      zh: "Luoyan Wei 回顾了 ICT 职业信息会，并参加了下午的讨论，会上有来自政府部门、咨询、TasWater、澳大利亚南极司、Eighty Options 和 KPMG 的观点。她感谢 Nicole Herbert、Ming Wong，以及 Brodie Farrell-Oates、Sachin Kharel、Yu Wang 和 Alan Taychouri 等一起出席的讨论嘉宾。"
+      ne: "Luoyan Wei ले ICT Careers Information Session सम्झनुहुन्छ, दिउँसोको प्यानलमा सरकारी निकाय, परामर्श, TasWater, Australian Antarctic Division, Eighty Options र KPMG का दृष्टिकोण सुन्नुभएको थियो, र Nicole Herbert, Ming Wong तथा Brodie Farrell-Oates, Sachin Kharel, Yu Wang र Alan Taychouri लगायत सह-प्यानलिस्टलाई धन्यवाद दिनुहुन्छ।"
+    url: "https://www.linkedin.com/feed/update/urn:li:activity:7506598816876351488/"
 weight: 4
 aliases: ["/events/ict-careers-info-session-2026/"]

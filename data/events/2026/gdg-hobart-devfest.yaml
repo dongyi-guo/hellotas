@@ -9,9 +9,9 @@ topics: [ai, networking]
 host: "GDG Hobart"
 speakers:
   - name: "Kartik Arora"
-    role: {en: "Lead Engineer, Bilue", zh: "Bilue 首席工程师", ne: "Bilue का प्रमुख इन्जिनियर"}
+    role: { en: "Lead Engineer, Bilue", zh: "Bilue 首席工程师", ne: "Bilue का प्रमुख इन्जिनियर" }
   - name: "Cynthia Wilanda"
-    role: {en: "Digital Analytics Lead, MyState", zh: "MyState 数字分析负责人", ne: "MyState का डिजिटल एनालिटिक्स प्रमुख"}
+    role: { en: "Digital Analytics Lead, MyState", zh: "MyState 数字分析负责人", ne: "MyState का डिजिटल एनालिटिक्स प्रमुख" }
 organisers: ["Roshani Ghimire"]
 location:
   en: "Room 132, Centenary Building, UTAS Sandy Bay"

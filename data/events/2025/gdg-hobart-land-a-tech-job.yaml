@@ -9,9 +9,9 @@ topics: [careers, networking]
 host: "GDG Hobart"
 speakers:
   - name: "Chunnian Jiang"
-    role: {en: "Business Analyst, Aurora Energy", zh: "Aurora Energy 业务分析师", ne: "Aurora Energy का बिजनेस एनालिस्ट"}
+    role: { en: "Business Analyst, Aurora Energy", zh: "Aurora Energy 业务分析师", ne: "Aurora Energy का बिजनेस एनालिस्ट" }
   - name: "Sandip Adhikari"
-    role: {en: "ICT Officer, Department of Treasury and Finance Tasmania", zh: "Department of Treasury and Finance Tasmania ICT 专员", ne: "Department of Treasury and Finance Tasmania का ICT अधिकृत"}
+    role: { en: "ICT Officer, Department of Treasury and Finance Tasmania", zh: "Department of Treasury and Finance Tasmania ICT 专员", ne: "Department of Treasury and Finance Tasmania का ICT अधिकृत" }
 organisers: ["Roshani Ghimire", "Ruby Shilpakar", "Sachin Kharel"]
 location:
   en: "Centenary Building, UTAS Sandy Bay"

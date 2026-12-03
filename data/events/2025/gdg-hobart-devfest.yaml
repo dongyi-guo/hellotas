@@ -9,11 +9,11 @@ topics: [careers, networking]
 host: "GDG Hobart"
 speakers:
   - name: "Oscar Wahltinez"
-    role: {en: "Engineer, Responsible AI, Google", zh: "Google 负责任 AI 工程师", ne: "Google मा Responsible AI इन्जिनियर"}
+    role: { en: "Engineer, Responsible AI, Google", zh: "Google 负责任 AI 工程师", ne: "Google मा Responsible AI इन्जिनियर" }
   - name: "Amber Nguyen"
-    role: {en: "Data Analyst, Hydro Tasmania", zh: "Hydro Tasmania 数据分析师", ne: "Hydro Tasmania का डेटा एनालिस्ट"}
+    role: { en: "Data Analyst, Hydro Tasmania", zh: "Hydro Tasmania 数据分析师", ne: "Hydro Tasmania का डेटा एनालिस्ट" }
   - name: "Pul Khut"
-    role: {en: "Graduate IT Officer, Department of Police, Fire and Emergency Management", zh: "Department of Police, Fire and Emergency Management 毕业生 IT 专员", ne: "Department of Police, Fire and Emergency Management का ग्र्याजुएट IT अधिकृत"}
+    role: { en: "Graduate IT Officer, Department of Police, Fire and Emergency Management", zh: "Department of Police, Fire and Emergency Management 毕业生 IT 专员", ne: "Department of Police, Fire and Emergency Management का ग्र्याजुएट IT अधिकृत" }
 organisers: ["Yu Wang"]
 location: "Centenary Building, UTAS Sandy Bay"
 cost:
