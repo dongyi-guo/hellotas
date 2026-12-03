@@ -13,20 +13,20 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ai-in-your-job-search-webinar@hellotas
-DTSTAMP:20261203T163803Z
+DTSTAMP:20261203T195244Z
 DTSTART:20261029T010000Z
 DTEND:20261029T020000Z
 SUMMARY:जागिर खोजीमा AI को नैतिक र 
  प्रभावकारी प्रयोग
-DESCRIPTION:आफ्नै शैली नगुमाई बायोड
- ाटा\, कभर लेटर र अन्तर्वार्त
- ा तयारीमा जेनेरेटिभ AI कसरी प
- ्रयोग गर्ने\, र कहाँ सावधान र
- हने भन्ने व्यावहारिक सत्र। 
- प्रत्यक्ष प्रश्नोत्तर पनि 
- हुन्छ।\n\nनिःशुल्क\n\nhttps://www.jobsandskill
- smonth.gov.au/events/ethical-and-effective-ai-use-your-job-search-practica
- l-session-job-search-career-change
+DESCRIPTION:आफ्नै शैली नगुमाई रेजुम
+ े\, कभर लेटर र अन्तर्वार्ता त
+ यारीमा जेनेरेटिभ AI कसरी प्र
+ योग गर्ने\, र कहाँ सावधान रहन
+ े भन्ने व्यावहारिक सत्र। प्
+ रत्यक्ष प्रश्नोत्तर पनि हु
+ न्छ।\n\nनिःशुल्क\n\nhttps://www.jobsandskillsmonth
+ .gov.au/events/ethical-and-effective-ai-use-your-job-search-practical-sess
+ ion-job-search-career-change
 LOCATION:अनलाइन
 URL:https://www.jobsandskillsmonth.gov.au/events/ethical-and-effective-ai-u
  se-your-job-search-practical-session-job-search-career-change
@@ -36,7 +36,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:telstra-iot-fest-2026@hellotas
-DTSTAMP:20261203T163803Z
+DTSTAMP:20261203T195244Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261204
 SUMMARY:Telstra IoT Fest 2026 ह्याकाथन
@@ -46,9 +46,9 @@ DESCRIPTION:Telstra र Cisco को IoT ह्याकाथन: बढ
  नमा बदल्छन्\, र छनोट भएका टोल
  ीले $6\,000 पुरस्कार कोषका लागि 
  मेलबर्नमा प्रस्तुति दिन्छन
- ्। UTAS ले पनि टोली पठाउँदैछ।\n\n
- सहभागिता निःशुल्क\n\nhttps://telstra.brigh
- tidea.com/TIF2026
+ ्। UTAS पनि यसमा संलग्न छ।\n\nसहभ
+ ागिता निःशुल्क\n\nhttps://telstra.brightidea.com
+ /TIF2026
 LOCATION:अनलाइन निर्माण · फाइनल मे
  लबर्नमा Telstra\, 242 Exhibition Street
 URL:https://telstra.brightidea.com/TIF2026
@@ -58,7 +58,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:aisa-webinar-attackers-use-ai@hellotas
-DTSTAMP:20261203T163803Z
+DTSTAMP:20261203T195244Z
 DTSTART:20261125T010000Z
 DTEND:20261125T020000Z
 SUMMARY:AISA वेबिनार: आक्रमणकारीले AI
@@ -80,7 +80,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-industry-insights-beyond-ai-hype-building@hellotas
-DTSTAMP:20261203T163803Z
+DTSTAMP:20261203T195244Z
 DTSTART:20270225T063000Z
 DTEND:20270225T073000Z
 SUMMARY:Industry Insights: AI को हल्लाभन्दा पर\
