@@ -46,10 +46,10 @@ facts:
   - type: hours
     lines:
       - en: "Members: every day, 5 am – midnight"
-        zh: "会员：每天 5 am – 午夜"
+        zh: "会员：每天 5:00 至午夜"
         ne: "सदस्य: हरेक दिन, बिहान 5 – मध्यरात"
       - en: "Staffed: Mon–Fri 8 am – 9 pm, Sat 7:45 – 10:45 am"
-        zh: "有工作人员：周一至周五 8 am – 9 pm，周六 7:45 – 10:45 am"
+        zh: "有工作人员：周一至周五 8:00–21:00，周六 7:45–10:45"
         ne: "कर्मचारी उपस्थित: सोम–शुक्र बिहान 8 – राति 9, शनि 7:45 – 10:45 am"
   - type: address
     lines:
@@ -61,7 +61,7 @@ facts:
   - type: price
     lines:
       - en: "University student: $9.50 a week"
-        zh: "大学学生：每周 $9.50"
+        zh: "在校学生：每周 $9.50"
         ne: "विश्वविद्यालयका विद्यार्थी: हप्ताको $9.50"
       - en: "University staff: $16.35 a week"
         zh: "大学教职员：每周 $16.35"

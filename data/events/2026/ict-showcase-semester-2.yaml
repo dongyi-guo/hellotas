@@ -1,6 +1,6 @@
 title:
   en: "School of ICT Showcase Expo 2026 (Semester 2)"
-  zh: "信息与通信技术学院展览会2026（第二学期）"
+  zh: "信息与通信技术学院展示会2026（第二学期）"
   ne: "ICT विद्यालय शोकेस एक्स्पो 2026 (सेमेस्टर 2)"
 start: "2026-10-06T11:00:00+11:00"
 end: "2026-10-06T14:00:00+11:00"
@@ -32,7 +32,7 @@ about:
     - "The showcase also celebrated student achievements through industry-supported awards. Rose Flynn from UTAS InVent presented the Prizes for Business Acumen to the Island Intelligence Platform team in the Bachelor's category and the CyberQuiz Pro team in the Master's category. Data#3 supported the event as an industry sponsor, with its Best Capstone Project Award scheduled to be presented at the ICT Awards Night on 9 November 2026."
     - "For UTAS students, the showcase provided opportunities to demonstrate their technical achievements, present solutions to real-world problems, and receive feedback from industry professionals. Through project demonstrations, presentations, and networking, students could strengthen their teamwork, communication, and pitching skills while building connections with potential employers and collaborators. The event highlighted the value of industry-aligned capstone projects in developing professional portfolios and preparing students for future careers in Tasmania's ICT industry."
   zh:
-    - "University of Tasmania（UTAS）School of ICT 于 2026 年 10 月 6 日上午 11:00 至下午 2:00 在霍巴特 Sandy Bay 校区大学中心举办了第二学期 Showcase Expo，又称 ICT Showcase v4.0。作为学院第四届、也是规模最大的一届展会，活动吸引了 300 多人报名，汇聚学生、教职员、行业代表和塔斯马尼亚科技社区成员。"
+    - "塔斯马尼亚大学（UTAS）ICT 学院于 2026 年 10 月 6 日上午 11:00 至下午 2:00 在霍巴特 Sandy Bay 校区大学中心举办了第二学期 Showcase Expo，又称 ICT Showcase v4.0。作为学院第四届、也是规模最大的一届展会，活动吸引了 300 多人报名，汇聚学生、教职员、行业代表和塔斯马尼亚科技社区成员。"
     - "展会有 17 支即将毕业的 ICT 项目团队参展，其中本科团队 12 支、硕士团队 5 支。他们展示了与行业及外部客户合作、历时 12 周完成的项目，涉及人工智能、数据分析、网络安全、应用开发和其他新兴技术，说明学生如何把课堂知识和技术能力用于解决实际问题。"
     - "重点项目包括：Island Intelligence Platform，为 SportsTech Tasmania 开发、整合体育、健康和环境数据的数据与 AI 方案；Olinda AI，一款帮助 Hobart College 学生和家长查询课程和入学信息的 AI 课程咨询聊天机器人；以及 CyberQuiz Pro，一个帮助备考 ISC2 网络安全认证的自适应学习平台。其他学生演示还包括互动仪表板、移动应用、智能聊天机器人和一个 ICT 密室逃脱。"
     - "除了学生项目展台，ICT 教职员、博士生和新近毕业的博士在 Stanley Burbury Theatre 进行了研究闪电演讲，大厅里也有研究成果展示。这些活动让访客了解当前的 ICT 研究、发现新兴技术，并与学校的研究团队交流。"
@@ -47,7 +47,7 @@ about:
     - "UTAS विद्यार्थीहरूका लागि शोकेसले आफ्ना प्राविधिक उपलब्धि देखाउने, वास्तविक समस्याका समाधान प्रस्तुत गर्ने र उद्योगका पेसाकर्मीहरूबाट प्रतिक्रिया पाउने अवसर दियो। परियोजना प्रदर्शन, प्रस्तुति र नेटवर्किङमार्फत विद्यार्थीहरूले टिमवर्क, सञ्चार र पिचिङ सीप बलियो बनाउँदै सम्भावित रोजगारदाता र सहकर्मीहरूसँग सम्बन्ध बनाए। पेसागत पोर्टफोलियो बनाउन र तस्मानियाको ICT उद्योगमा भविष्यको करियरका लागि तयारी गर्न उद्योगसँग मेल खाने capstone परियोजनाको महत्त्व पनि कार्यक्रमले देखायो।"
 student_voice:
   en: "This was my third time at the UTAS ICT Showcase. Every year I meet someone new who changes how I think about my career."
-  zh: "这是我第三次参加UTAS ICT展览会。每年我都会遇到改变我职业思考方式的新朋友。"
+  zh: "这是我第三次参加UTAS ICT展示会。每年都会认识一位让我重新思考职业方向的人。"
   ne: "यो मेरो तेस्रो पटक UTAS ICT शोकेसमा सहभागी हुनु थियो। हरेक वर्ष म मेरो करियरबारे सोचाइ बदलिदिने नयाँ व्यक्ति भेट्छु।"
 student_role:
   en: "Luoyan Wei · ICT Graduate"
@@ -62,7 +62,7 @@ linkedin_posts:
   - name: "Lindsay Wells"
     role:
       en: "Lecturer, Games and Mobile Apps, University of Tasmania"
-      zh: "游戏与移动应用讲师，University of Tasmania"
+      zh: "游戏与移动应用讲师，塔斯马尼亚大学"
       ne: "गेम्स तथा मोबाइल एपका लेक्चरर, University of Tasmania"
     avatar: "/images/events/2026/ict-showcase-semester-2/linkedin-lindsay-wells-avatar.jpg"
     images:
@@ -75,36 +75,36 @@ linkedin_posts:
       ne: "दिनभरि सहभागीहरूसँगको कुराकानीबाट मलाई स्पष्ट सन्देश मिल्यो: तपाईंहरूका प्रोजेक्टहरू र विशेष गरी तपाईंहरूका डेमो/पिचिङ सीपहरूले हामी सबैलाई प्रभावित बनायो, र हरेक वर्ष यो अझ राम्रो हुँदै जाँदैछ।"
     summary:
       en: "Lindsay Wells wraps up ICT Showcase v4.0, the biggest yet with more than 300 registrations, and says attendees were impressed by the projects and especially the teams' pitching. UTAS InVent Business Acumen awards went to CyberQuiz Pro and the Island Intelligence Platform, with the Data#3 best capstone award still to come at the ICT Awards Night."
-      zh: "Lindsay Wells总结了第四届ICT展示会：登记人数超过300人，是迄今规模最大的一届；来宾对项目、尤其是团队的路演表现印象深刻。UTAS InVent商业眼光奖由CyberQuiz Pro和Island Intelligence Platform获得，Data#3最佳毕业设计奖将在ICT颁奖之夜揭晓。"
+      zh: "Lindsay Wells总结了第四届ICT展示会：登记人数超过300人，是迄今规模最大的一届；来宾对项目、尤其是团队的路演表现印象深刻。UTAS InVent商业洞察奖由CyberQuiz Pro和Island Intelligence Platform获得，Data#3最佳毕业设计奖将在ICT颁奖之夜揭晓。"
       ne: "Lindsay Wells ले ICT Showcase v4.0 को समापन गर्छन्, जुन 300 भन्दा बढी दर्तासहित अहिलेसम्मकै ठूलो थियो, र आगन्तुकहरू प्रोजेक्ट तथा विशेषगरी टोलीहरूको पिचबाट प्रभावित भएको बताउँछन्। UTAS InVent Business Acumen पुरस्कार CyberQuiz Pro र Island Intelligence Platform ले जिते, र Data#3 को उत्कृष्ट क्याप्स्टोन पुरस्कार ICT Awards Night मा घोषणा हुनेछ।"
     url: "https://www.linkedin.com/posts/lindsay-wells-24658b76_ict-showcase-v40-completed-i-wish-i-could-ugcPost-7513441565584035840-yJbM/"
   - name: "Lindsay Wells"
     role:
       en: "Lecturer, Games and Mobile Apps, University of Tasmania"
-      zh: "游戏与移动应用讲师，University of Tasmania"
+      zh: "游戏与移动应用讲师，塔斯马尼亚大学"
       ne: "गेम्स तथा मोबाइल एपका लेक्चरर, University of Tasmania"
     images:
       - "/images/events/2026/ict-showcase-semester-2/linkedin-lindsay-wells-showcase-time.jpg"
     content:
       en: "The School of ICT is proud to present our bi-annual Showcase, celebrating the achievements of 17 graduating Bachelor and Master’s student project teams."
-      zh: "School of ICT 很荣幸推出一年两次的学生展，庆祝 17 支即将毕业的学士和硕士学生项目团队的成果。"
+      zh: "ICT 学院很荣幸推出一年两次的学生展，庆祝 17 支即将毕业的学士和硕士学生项目团队的成果。"
       ne: "School of ICT ले हाम्रो वर्षमा दुई पटक हुने Showcase प्रस्तुत गर्न पाउँदा गर्व गर्छ, जसले स्नातक हुँदै गरेका 17 वटा Bachelor र Master विद्यार्थी परियोजना टोलीका उपलब्धि मनाउँछ।"
     summary:
       en: "Lindsay announces the Showcase for 6 October, 11am to 2pm: 17 graduating project teams, a fully catered expo open to the public, an ICT escape room, and lightning talks from staff and PhD researchers. Data#3 sponsored the People's Choice Award and UTAS InVent the prize for the best business acumen."
-      zh: "Lindsay 宣布学生展将于 10 月 6 日上午 11 点至下午 2 点举行：17 支毕业项目团队、向公众开放并提供餐饮的展会、一个 ICT 密室逃脱，以及教职员工和博士研究人员的闪电演讲。Data#3 赞助人气奖，UTAS InVent 赞助最佳商业头脑奖。"
+      zh: "Lindsay 宣布学生展将于 10 月 6 日上午 11 点至下午 2 点举行：17 支毕业项目团队、向公众开放并提供餐饮的展会、一个 ICT 密室逃脱，以及教职员工和博士研究人员的闪电演讲。Data#3 赞助人气奖，UTAS InVent 赞助商业洞察奖。"
       ne: "Lindsay ले 6 अक्टोबर, बिहान 11 देखि दिउँसो 2 बजेसम्म हुने Showcase घोषणा गर्नुहुन्छ: स्नातक हुँदै गरेका 17 परियोजना टोली, सर्वसाधारणका लागि खुला र खानासहितको एक्स्पो, एउटा ICT escape room, र कर्मचारी तथा PhD अनुसन्धानकर्ताहरूका lightning talk। People's Choice Award Data#3 ले र उत्कृष्ट व्यावसायिक सूझबूझको पुरस्कार UTAS InVent ले प्रायोजन गरे।"
     url: "https://www.linkedin.com/posts/lindsay-wells-24658b76_its-showcase-time-october-6th-share-7503665631200817152-yhy1/"
   - name: "Lindsay Wells"
     role:
       en: "Lecturer, Games and Mobile Apps, University of Tasmania"
-      zh: "游戏与移动应用讲师，University of Tasmania"
+      zh: "游戏与移动应用讲师，塔斯马尼亚大学"
       ne: "गेम्स तथा मोबाइल एपका लेक्चरर, University of Tasmania"
     images:
       - "/images/events/2026/ict-showcase-semester-2/linkedin-lindsay-wells-talks-1.jpg"
       - "/images/events/2026/ict-showcase-semester-2/linkedin-lindsay-wells-talks-2.jpg"
     content:
       en: "Research Lightning Talks for the School of ICT Showcase Expo have just dropped!"
-      zh: "School of ICT 学生展的研究闪电演讲日程刚刚公布！"
+      zh: "ICT 学院学生展的研究闪电演讲日程刚刚公布！"
       ne: "School of ICT Showcase Expo का Research Lightning Talk भर्खरै सार्वजनिक भएका छन्!"
     summary:
       en: "Lindsay shares the schedule of research lightning talks from staff and PhD students in the Stanley Burbury Lecture Theatre, alongside the 17 capstone teams on the expo floor and a Research Showcase in the lobby."
@@ -114,7 +114,7 @@ linkedin_posts:
   - name: "Lindsay Wells"
     role:
       en: "Lecturer, Games and Mobile Apps, University of Tasmania"
-      zh: "游戏与移动应用讲师，University of Tasmania"
+      zh: "游戏与移动应用讲师，塔斯马尼亚大学"
       ne: "गेम्स तथा मोबाइल एपका लेक्चरर, University of Tasmania"
     images:
       - "/images/events/2026/ict-showcase-semester-2/linkedin-lindsay-wells-one-week.jpg"
@@ -130,7 +130,7 @@ linkedin_posts:
   - name: "Lindsay Wells"
     role:
       en: "Lecturer, Games and Mobile Apps, University of Tasmania"
-      zh: "游戏与移动应用讲师，University of Tasmania"
+      zh: "游戏与移动应用讲师，塔斯马尼亚大学"
       ne: "गेम्स तथा मोबाइल एपका लेक्चरर, University of Tasmania"
     images:
       - "/images/events/2026/ict-showcase-semester-2/linkedin-lindsay-wells-set-up.jpg"
@@ -146,7 +146,7 @@ linkedin_posts:
   - name: "Lindsay Wells"
     role:
       en: "Lecturer, Games and Mobile Apps, University of Tasmania"
-      zh: "游戏与移动应用讲师，University of Tasmania"
+      zh: "游戏与移动应用讲师，塔斯马尼亚大学"
       ne: "गेम्स तथा मोबाइल एपका लेक्चरर, University of Tasmania"
     images:
       - "/images/events/2026/ict-showcase-semester-2/linkedin-lindsay-wells-full-swing.jpg"
@@ -188,11 +188,11 @@ linkedin_posts:
       - "/images/events/2026/ict-showcase-semester-2/linkedin-hosna-ara-begum-2.jpg"
     content:
       en: "Long tiring hardworking of 6 persons for 12 weeks finally paid off with winning. My Team - CyberQuiz Pro, has won the Prize for Business Acumen (KIT700) at the University of Tasmania ICT Showcase."
-      zh: "6个人12周的长期艰苦工作终于获得了回报。我的团队CyberQuiz Pro在塔斯马尼亚大学ICT展览会上赢得了商业才能奖（KIT700）。"
+      zh: "6个人12周的长期艰苦工作终于获得了回报。我的团队CyberQuiz Pro在塔斯马尼亚大学ICT展示会上赢得了商业洞察奖（KIT700）。"
       ne: "6 जना विद्यार्थीको 12 हप्ताको लामो र मेहनती काम अन्ततः जितसँगै फलियो। मेरो टोली CyberQuiz Pro ले तस्मानिया विश्वविद्यालयको ICT शोकेसमा व्यावसायिक क्षमताको पुरस्कार (KIT700) जित्यो।"
     summary:
       en: "Hosna Ara Begum's team of six won the Prize for Business Acumen (KIT700) for CyberQuiz Pro after twelve weeks on their capstone project, which paired the technical build with real user needs and a clear path for future development. The post thanks the client, judge Rose Flynn and Ming Wong, and promises a series of posts on leading the team and lessons learned."
-      zh: "Hosna Ara Begum所在的六人团队经过12周的毕业设计，凭借CyberQuiz Pro赢得了商业眼光奖（KIT700）；项目把技术实现与真实用户需求和清晰的后续发展方向结合在一起。帖子感谢了客户、评委Rose Flynn和Ming Wong，并预告将陆续分享带领团队的经历与心得。"
+      zh: "Hosna Ara Begum所在的六人团队经过12周的毕业设计，凭借CyberQuiz Pro赢得了商业洞察奖（KIT700）；项目把技术实现与真实用户需求和清晰的后续发展方向结合在一起。帖子感谢了客户、评委Rose Flynn和Ming Wong，并预告将陆续分享带领团队的经历与心得。"
       ne: "Hosna Ara Begum को छ जनाको टोलीले 12 हप्ताको क्याप्स्टोन प्रोजेक्टपछि CyberQuiz Pro का लागि Prize for Business Acumen (KIT700) जित्यो; प्रोजेक्टले प्राविधिक निर्माणलाई वास्तविक प्रयोगकर्ताका आवश्यकता र भविष्यको स्पष्ट बाटोसँग जोडेको थियो। पोस्टले क्लाइन्ट, निर्णायक Rose Flynn र Ming Wong लाई धन्यवाद दिन्छ, र टोली नेतृत्व र सिकाइबारे थप पोस्टहरू आउने बताउँछ।"
     url: "https://www.linkedin.com/posts/habegum_long-tiring-hardworking-of-6-persons-for-ugcPost-7513684086582878209-dObr/"
   - name: "Chris Jackson (MBA)"
@@ -210,7 +210,7 @@ linkedin_posts:
       - "/images/events/2026/ict-showcase-semester-2/linkedin-chris-jackson-6.jpg"
     content:
       en: "What an inspiring day at the University of Tasmania ICT Showcase Expo! 15 projects, a room full of rising talent, and a real glimpse of where Tasmania's tech future is heading."
-      zh: "在塔斯马尼亚大学ICT展览会上度过了鼓舞人心的一天!15个项目，一屋子正在崛起的人才，以及对塔斯马尼亚科技未来方向的真实glimpse。"
+      zh: "在塔斯马尼亚大学ICT展示会上度过了鼓舞人心的一天！15 个项目，满屋新锐人才，让人真切看到塔斯马尼亚科技的未来方向。"
       ne: "तस्मानिया विश्वविद्यालयको ICT शोकेस एक्स्पोमा यति प्रेरणादायी दिन! 15 प्रोजेक्टहरू, उदयमान प्रतिभाहरूले भरिएको कोठा, र तस्मानियाको प्रविधिको भविष्य कहाँ जाँदैछ भन्ने स्पष्ट झलक।"
     summary:
       en: "Chris Jackson from Data#3, an event sponsor, calls the Showcase a glimpse of Tasmania's tech future, with 15 projects on show. The post congratulates the six students behind the Island Intelligence Platform pilot for SportsTech Tasmania, recognised with the Commercial Ready Award for a shared data and AI layer that joins up sport, health, environment and public data that usually sits in silos."
@@ -231,11 +231,11 @@ linkedin_posts:
       - "/images/events/2026/ict-showcase-semester-2/linkedin-john-streat-5.jpg"
     content:
       en: "Proud to share that our Island Intelligence Platform team won the Commercial Acumen Award at the University of Tasmania ICT Showcase Expo."
-      zh: "很自豪地分享，我们的Island Intelligence Platform团队在塔斯马尼亚大学ICT展览会上赢得了商业才能奖。"
+      zh: "很自豪地分享，我们的Island Intelligence Platform团队在塔斯马尼亚大学ICT展示会上赢得了商业洞察奖。"
       ne: "हाम्रो Island Intelligence Platform टोलीले तस्मानिया विश्वविद्यालयको ICT शोकेस एक्स्पोमा व्यावसायिक क्षमताको पुरस्कार जितेकोमा गर्व छ।"
     summary:
       en: "John Streat's team of six won the Commercial Acumen Award for the Island Intelligence Platform, built over 12 weeks for SportsTech Tasmania. It brings sport, health, community, economic and environmental data from more than a dozen government sources into one regularly refreshed, traceable place; as Lead Architect, John designed the database and REST API and led the project's technical decisions."
-      zh: "John Streat所在的六人团队凭借为SportsTech Tasmania开发的Island Intelligence Platform获得商业眼光奖。平台用12周建成，将十多个政府来源的体育、健康、社区、经济和环境数据汇集到一处，定期更新且可追溯来源；John作为首席架构师设计了数据库和REST API，并主导项目的技术决策。"
+      zh: "John Streat所在的六人团队凭借为SportsTech Tasmania开发的Island Intelligence Platform获得商业洞察奖。平台用12周建成，将十多个政府来源的体育、健康、社区、经济和环境数据汇集到一处，定期更新且可追溯来源；John作为首席架构师设计了数据库和REST API，并主导项目的技术决策。"
       ne: "John Streat को छ जनाको टोलीले SportsTech Tasmania का लागि 12 हप्तामा बनाएको Island Intelligence Platform का लागि Commercial Acumen Award जित्यो। यसले दर्जनभन्दा बढी सरकारी स्रोतका खेलकुद, स्वास्थ्य, समुदाय, आर्थिक र वातावरणीय डाटालाई नियमित अद्यावधिक हुने र स्रोत खोज्न मिल्ने एउटै ठाउँमा ल्याउँछ; Lead Architect को रूपमा John ले डाटाबेस र REST API डिजाइन गरे र प्रोजेक्टका प्राविधिक निर्णयहरूको नेतृत्व गरे।"
     url: "https://www.linkedin.com/posts/john-streat-7b35a12b8_universityoftasmania-sportstech-dataarchitecture-ugcPost-7514242664318373888-ft_L/"
   - name: "MD Ashik Mahmud"
@@ -256,13 +256,13 @@ linkedin_posts:
       ne: "हाम्रो प्रोजेक्ट CyberQuiz Pro थियो — ISC2 प्रमाणीकरण मार्ग (CC, SSCP र CISSP) का लागि एक अनुकूली अभ्यास प्लेटफर्म।"
     summary:
       en: "MD Ashik Mahmud's team won the UTAS InVent Prize for Business Acumen for CyberQuiz Pro, an adaptive practice platform for ISC² certifications (CC, SSCP and CISSP). Instead of giving everyone the same questions, each answer shapes what comes next; the finished product includes mock exams, a pathway map across certifications, learner dashboards, admin analytics and a cloud deployment."
-      zh: "MD Ashik Mahmud的团队凭借CyberQuiz Pro获得UTAS InVent商业眼光奖。这是一个面向ISC²认证（CC、SSCP和CISSP）的自适应练习平台：不再给所有人相同的题目，而是根据每次作答决定下一题；成品包括模拟考试、跨认证的知识路径图、学习者仪表板、管理分析和云端部署。"
+      zh: "MD Ashik Mahmud的团队凭借CyberQuiz Pro获得UTAS InVent商业洞察奖。这是一个面向ISC²认证（CC、SSCP和CISSP）的自适应练习平台：不再给所有人相同的题目，而是根据每次作答决定下一题；成品包括模拟考试、跨认证的知识路径图、学习者仪表板、管理分析和云端部署。"
       ne: "MD Ashik Mahmud को टोलीले CyberQuiz Pro का लागि UTAS InVent Prize for Business Acumen जित्यो, जुन ISC² प्रमाणपत्रहरू (CC, SSCP र CISSP) का लागि अनुकूलनशील अभ्यास प्लेटफर्म हो। सबैलाई एउटै प्रश्न दिनुको सट्टा हरेक उत्तरले अर्को प्रश्न तय गर्छ; तयार उत्पादनमा मक परीक्षा, प्रमाणपत्रहरूबीचको पाथवे नक्सा, सिकारु ड्यासबोर्ड, एडमिन विश्लेषण र क्लाउड डिप्लोयमेन्ट छन्।"
     url: "https://www.linkedin.com/posts/ashnrb_utas-universityoftasmania-schoolofict-ugcPost-7514208499711614976-d0bM/"
   - name: "Pial Hossain"
     role:
       en: "Student at University of Tasmania"
-      zh: "University of Tasmania学生"
+      zh: "塔斯马尼亚大学学生"
       ne: "University of Tasmania विद्यार्थी"
     avatar: "/images/events/2026/ict-showcase-semester-2/linkedin-pial-hossain-avatar.jpg"
     images:
@@ -297,39 +297,39 @@ linkedin_posts:
       ne: "12 स्नातक टोलीहरूमध्ये मैले पुरस्कार Island Intelligence Platform टोलीलाई र 5 स्नातकोत्तर टोलीहरूमध्ये CyberQuiz Pro टोलीलाई प्रदान गरें।"
     summary:
       en: "Rose Flynn judged the InVent Prizes for Commercial Acumen at the ICT Showcase, awarding the Bachelor prize to the Island Intelligence Platform (out of 12 teams) and the Masters prize to CyberQuiz Pro (out of 5). The post praises the School of ICT staff behind the program and notes this fourth Showcase was the largest yet, with over 300 attendees and sponsorship from Data#3."
-      zh: "Rose Flynn担任ICT展示会InVent商业眼光奖的评委，把本科组奖项（共12队）颁给Island Intelligence Platform，把硕士组奖项（共5队）颁给CyberQuiz Pro。帖子称赞了ICT学院幕后的教职员工，并提到这第四届展示会是迄今规模最大的一届，来宾超过300人，由Data#3赞助。"
+      zh: "Rose Flynn担任ICT展示会InVent商业洞察奖的评委，把本科组奖项（共12队）颁给Island Intelligence Platform，把硕士组奖项（共5队）颁给CyberQuiz Pro。帖子称赞了ICT 学院幕后的教职员工，并提到这第四届展示会是迄今规模最大的一届，来宾超过300人，由Data#3赞助。"
       ne: "Rose Flynn ले ICT Showcase मा InVent Prizes for Commercial Acumen को निर्णायक भई स्नातक पुरस्कार (12 टोलीमध्ये) Island Intelligence Platform लाई र स्नातकोत्तर पुरस्कार (5 टोलीमध्ये) CyberQuiz Pro लाई दिइन्। पोस्टले कार्यक्रमको पछाडिका School of ICT कर्मचारीहरूको प्रशंसा गर्छ र यो चौथो शोकेस 300 भन्दा बढी आगन्तुक र Data#3 को प्रायोजनसहित अहिलेसम्मकै ठूलो भएको उल्लेख गर्छ।"
     url: "https://www.linkedin.com/posts/rose-flynn-a41a9657_this-week-i-had-the-good-fortune-of-adjudicating-ugcPost-7513758904921518081-t6aC/"
   - name: "Lindsay Wells"
     role:
       en: "Senior Lecturer at University of Tasmania"
-      zh: "University of Tasmania 高级讲师"
+      zh: "塔斯马尼亚大学高级讲师"
       ne: "Senior Lecturer, University of Tasmania"
     avatar: "/images/events/2026/ict-showcase-semester-2/linkedin-lindsay-wells-avatar.jpg"
     content:
       en: "Less than a WEEK to go to to the School of ICT Showcase Expo!"
-      zh: "距离 School of ICT Showcase Expo 不到一周了！"
+      zh: "距离 ICT 学院 Showcase Expo 不到一周了！"
       ne: "School of ICT Showcase Expo मा पुग्न एक हप्ता पनि बाँकी छैन!"
     summary:
       en: "Lindsay Wells says the School of ICT Showcase Expo is less than a week away on Tuesday 6 October, with team posters and live demos ready for the expo floor, and invites people to come along even without registering."
-      zh: "Lindsay Wells 写道，School of ICT Showcase Expo 将于 10 月 6 日星期二举行，距开展不到一周；各团队的海报和现场演示已准备就绪，即使未报名也可以前来参观。"
+      zh: "Lindsay Wells 写道，ICT 学院 Showcase Expo 将于 10 月 6 日星期二举行，距开展不到一周；各团队的海报和现场演示已准备就绪，即使未报名也可以前来参观。"
       ne: "Lindsay Wells लेख्नुहुन्छ School of ICT Showcase Expo मंगलबार 6 अक्टोबरमा हुनेछ र एक हप्ताभन्दा कम बाँकी छ, टोलीका पोस्टर र लाइभ डेमो तयार छन्, र दर्ता नगरे पनि आउन आमन्त्रण गर्नुहुन्छ।"
     url: "https://www.linkedin.com/posts/lindsay-wells-24658b76_less-than-a-week-to-go-to-to-the-school-of-share-7511277725886713856-D5ds/"
   - name: "David Male"
     role:
       en: "Stealth start-up RAMIFY OS, developing a global verification substrate designed for physical products"
-      zh: "隐蔽创业公司 RAMIFY OS，正在开发面向实体产品的全球验证底层"
+      zh: "尚未公开的初创公司（stealth 阶段） RAMIFY OS，正在开发面向实体产品的全球验证底层"
       ne: "Stealth start-up RAMIFY OS, भौतिक उत्पादनहरूका लागि विश्वव्यापी verification substrate विकास गर्दै"
     avatar: "/images/events/2026/ict-showcase-semester-2/linkedin-david-male-avatar.jpg"
     images:
       - "/images/events/2026/ict-showcase-semester-2/linkedin-david-male-1.jpg"
     content:
       en: "These are the questions behind RAMIFY OS’s project with the University of Tasmania, on show next Tuesday at the School of ICT Expo and KIT330 Project Showcase."
-      zh: "这些正是 RAMIFY OS 与 University of Tasmania 合作项目背后的问题，下周二将在 School of ICT Expo 和 KIT330 Project Showcase 上展出。"
+      zh: "这些正是 RAMIFY OS 与塔斯马尼亚大学合作项目背后的问题，下周二将在 ICT 学院 Expo 和 KIT330 Project Showcase 上展出。"
       ne: "यी नै RAMIFY OS को University of Tasmania सँगको प्रोजेक्टका प्रश्न हुन्, जुन अर्को मंगलबार School of ICT Expo र KIT330 Project Showcase मा देखाइनेछ।"
     summary:
       en: "David Male invites people to the School of ICT Expo on Tuesday 6 October at University Centre, Sandy Bay, where a University of Tasmania capstone team will show RAMIFY OS work on verifiable product evidence for AI agents, one of 17 Bachelor and Master's projects at the event."
-      zh: "David Male 邀请大家于 10 月 6 日星期二前往 Sandy Bay 校区 University Centre 的 School of ICT Expo。届时，University of Tasmania 的一支毕业设计团队将展示 RAMIFY OS 在人工智能代理可验证产品证据方面的工作，这也是当天 17 个本科和硕士项目之一。"
+      zh: "David Male 邀请大家于 10 月 6 日星期二前往 Sandy Bay 校区 University Centre 的 ICT 学院 Expo。届时，塔斯马尼亚大学的一支毕业设计团队将展示 RAMIFY OS 在AI 智能体可验证产品证据方面的工作，这也是当天 17 个本科和硕士项目之一。"
       ne: "David Male ले मंगलबार 6 अक्टोबरमा University Centre, Sandy Bay मा हुने School of ICT Expo मा आउन आमन्त्रण गर्नुहुन्छ, जहाँ University of Tasmania को क्यापस्टोन टोलीले AI एजेन्टका लागि प्रमाणित उत्पादन प्रमाणमा RAMIFY OS को काम देखाउनेछ, कार्यक्रमका 17 स्नातक र स्नातकोत्तर प्रोजेक्टमध्ये एक।"
     url: "https://www.linkedin.com/posts/david-male_%F0%9D%97%98%F0%9D%98%83%F0%9D%97%B2%F0%9D%97%BF%F0%9D%98%86-%F0%9D%97%BC%F0%9D%97%AF%F0%9D%97%B7%F0%9D%97%B2%F0%9D%97%B0%F0%9D%98%81-%F0%9D%97%B5%F0%9D%97%AE%F0%9D%98%80-%F0%9D%97%AE-%F0%9D%97%B5%F0%9D%97%B6%F0%9D%98%80%F0%9D%98%81%F0%9D%97%BC%F0%9D%97%BF%F0%9D%98%86-share-7510885521552850944-AN4f/"
   - name: "Promit Das Midul"
@@ -345,17 +345,17 @@ linkedin_posts:
       - "/images/events/2026/ict-showcase-semester-2/linkedin-promit-das-midul-4.jpg"
     content:
       en: "Tomorrow we finally get to showcase our Data Harmonisation Evaluation Dashboard at the UTAS School of ICT Showcase Expo."
-      zh: "明天我们终于要在 UTAS School of ICT Showcase Expo 上展示我们的 Data Harmonisation Evaluation Dashboard。"
+      zh: "明天我们终于要在 UTAS ICT 学院 Showcase Expo 上展示我们的 Data Harmonisation Evaluation Dashboard。"
       ne: "भोलि हामी अन्ततः UTAS School of ICT Showcase Expo मा आफ्नो Data Harmonisation Evaluation Dashboard देखाउन पाउनेछौं।"
     summary:
       en: "Promit Das Midul writes that his team is ready to present their Data Harmonisation Evaluation Dashboard at the UTAS School of ICT Showcase Expo on 6 October, 11am to 2pm, and looks forward to seeing what the other ICT teams have built."
-      zh: "Promit Das Midul 写道，他的团队已准备好在 10 月 6 日上午 11 点至下午 2 点的 UTAS School of ICT Showcase Expo 上展示 Data Harmonisation Evaluation Dashboard，并期待看到其他 ICT 团队的成果。"
+      zh: "Promit Das Midul 写道，他的团队已准备好在 10 月 6 日上午 11 点至下午 2 点的 UTAS ICT 学院 Showcase Expo 上展示 Data Harmonisation Evaluation Dashboard，并期待看到其他 ICT 团队的成果。"
       ne: "Promit Das Midul लेख्नुहुन्छ उहाँको टोली 6 अक्टोबर बिहान 11 बजेदेखि दिउँसो 2 बजेसम्मको UTAS School of ICT Showcase Expo मा Data Harmonisation Evaluation Dashboard प्रस्तुत गर्न तयार छ, र अन्य ICT टोलीले बनाएका काम हेर्न उत्सुक हुनुहुन्छ।"
     url: "https://www.linkedin.com/posts/promit-das-midul-659119291_utas-ictshowcase-ict-ugcPost-7512771458994106368-IfUh/"
   - name: "Md Ibrahim Hossain Pranto"
     role:
       en: "Aspiring IT & Software Professional | Computer Science @ UTAS"
-      zh: "志向 IT 与软件从业者 | UTAS 计算机科学"
+      zh: "立志成为 IT 与软件从业者 | UTAS 计算机科学"
       ne: "Aspiring IT & Software Professional | Computer Science @ UTAS"
     avatar: "/images/events/2026/ict-showcase-semester-2/linkedin-md-ibrahim-hossain-pranto-avatar.jpg"
     images:
@@ -369,7 +369,7 @@ linkedin_posts:
       ne: "ICT Expo यहीँ सकियो।"
     summary:
       en: "Md Ibrahim Hossain Pranto recaps presenting a working prototype at the ICT Expo after three sprints, thanks David Male and teammates, and thanks Kristy de Salas, Lindsay Wells and the School of ICT for putting the event on."
-      zh: "Md Ibrahim Hossain Pranto 回顾了经过三个冲刺周期后，在 ICT Expo 上展示可运行原型的经历，并感谢 David Male 和队友，以及 Kristy de Salas、Lindsay Wells 和 School of ICT 筹办了这次活动。"
+      zh: "Md Ibrahim Hossain Pranto 回顾了经过三个冲刺周期后，在 ICT Expo 上展示可运行原型的经历，并感谢 David Male 和队友，以及 Kristy de Salas、Lindsay Wells 和 ICT 学院筹办了这次活动。"
       ne: "Md Ibrahim Hossain Pranto ले तीन स्प्रिन्टपछि ICT Expo मा काम गर्ने प्रोटोटाइप प्रस्तुत गरेको सम्झनुहुन्छ, David Male र सहकर्मीलाई धन्यवाद दिनुहुन्छ, र कार्यक्रम राखिदिने Kristy de Salas, Lindsay Wells र School of ICT लाई धन्यवाद दिनुहुन्छ।"
     url: "https://www.linkedin.com/posts/ihpst_kit300-ictexpo-aiagents-ugcPost-7513117141156511744-VJ47/"
   - name: "Luoyan Wei"
@@ -395,7 +395,7 @@ linkedin_posts:
   - name: "Tanjil Madbor"
     role:
       en: "Bachelor of ICT @ University of Tasmania | Environmental Services Officer, Royal Hobart Hospital"
-      zh: "University of Tasmania ICT 学士 | Royal Hobart Hospital 环境服务专员"
+      zh: "塔斯马尼亚大学 ICT 学士 | Royal Hobart Hospital 环境服务专员"
       ne: "Bachelor of ICT @ University of Tasmania | Environmental Services Officer, Royal Hobart Hospital"
     avatar: "/images/events/2026/ict-showcase-semester-2/linkedin-tanjil-madbor-avatar.jpg"
     images:
@@ -407,7 +407,7 @@ linkedin_posts:
       ne: "हाम्रो टोलीले SportsTech Tasmania का लागि बनाएको पायलट Island Intelligence Platform (IIP) का लागि UTAS ICT Showcase मा Award for Business Acumen जित्यो।"
     summary:
       en: "Tanjil Madbor writes that the Island Intelligence Platform team won the Award for Business Acumen at the UTAS ICT Showcase, thanks coaches, School of ICT staff and teammates, and notes support from UTAS InVent and Data#3."
-      zh: "Tanjil Madbor 写道，Island Intelligence Platform 团队在 UTAS ICT Showcase 上获得了商业眼光奖，并感谢教练、School of ICT 教职员工和队友，同时提到 UTAS InVent 和 Data#3 对活动的支持。"
+      zh: "Tanjil Madbor 写道，Island Intelligence Platform 团队在 UTAS ICT Showcase 上获得了商业洞察奖，并感谢教练、ICT 学院教职员工和队友，同时提到 UTAS InVent 和 Data#3 对活动的支持。"
       ne: "Tanjil Madbor लेख्नुहुन्छ Island Intelligence Platform टोलीले UTAS ICT Showcase मा Award for Business Acumen जित्यो, प्रशिक्षक, School of ICT कर्मचारी र सहकर्मीलाई धन्यवाद दिनुहुन्छ, र UTAS InVent तथा Data#3 को सहयोग उल्लेख गर्नुहुन्छ।"
     url: "https://www.linkedin.com/posts/tanjil-madbor-62092b208_utas-ictshowcase-sportstech-ugcPost-7513201019825283072-bI_c/"
   - name: "Han Zhang"
@@ -423,17 +423,17 @@ linkedin_posts:
       - "/images/events/2026/ict-showcase-semester-2/linkedin-han-zhang-4.jpg"
     content:
       en: "I’m incredibly proud to share that our Island Intelligence Project team received the Commercial Ready Award at today’s University of Tasmania ICT Showcase Expo."
-      zh: "我非常自豪地分享，我们的 Island Intelligence Project 团队在今天的 University of Tasmania ICT Showcase Expo 上获得了 Commercial Ready Award。"
+      zh: "我非常自豪地分享，我们的 Island Intelligence Project 团队在今天的塔斯马尼亚大学 ICT Showcase Expo 上获得了 商业就绪奖。"
       ne: "आजको University of Tasmania ICT Showcase Expo मा हाम्रो Island Intelligence Project टोलीले Commercial Ready Award पाएको सुनाउन पाउँदा म अत्यन्त गर्व गर्छु।"
     summary:
       en: "Han Zhang says the Island Intelligence Project team received the Commercial Ready Award at the University of Tasmania ICT Showcase Expo, and thanks teammates, SportsTech Tasmania, coaches, School of ICT staff, and Rose Flynn and UTAS InVent."
-      zh: "Han Zhang 写道，Island Intelligence Project 团队在 University of Tasmania ICT Showcase Expo 上获得了 Commercial Ready Award，并感谢队友、SportsTech Tasmania、各位教练、School of ICT 教职员工，以及 Rose Flynn 和 UTAS InVent。"
+      zh: "Han Zhang 写道，Island Intelligence Project 团队在塔斯马尼亚大学 ICT Showcase Expo 上获得了 商业就绪奖，并感谢队友、SportsTech Tasmania、各位教练、ICT 学院教职员工，以及 Rose Flynn 和 UTAS InVent。"
       ne: "Han Zhang लेख्नुहुन्छ Island Intelligence Project टोलीले University of Tasmania ICT Showcase Expo मा Commercial Ready Award पायो, र सहकर्मी, SportsTech Tasmania, प्रशिक्षक, School of ICT कर्मचारी तथा Rose Flynn र UTAS InVent लाई धन्यवाद दिनुहुन्छ।"
     url: "https://www.linkedin.com/posts/hanzhangtas_universityoftasmania-sportstech-dataanalytics-ugcPost-7513205749506797568-ffvy/"
   - name: "Ibna zia Rafi"
     role:
       en: "AI & Full-Stack Developer | Bachelor of ICT, AI Major @ University of Tasmania | Open to Graduate & Junior Roles"
-      zh: "人工智能与全栈开发者 | University of Tasmania ICT 学士，人工智能专业 | 寻毕业与初级岗位"
+      zh: "人工智能与全栈开发者 | 塔斯马尼亚大学 ICT 学士，人工智能专业 | 正在寻找毕业生及初级岗位"
       ne: "AI & Full-Stack Developer | Bachelor of ICT, AI Major @ University of Tasmania | Open to Graduate & Junior Roles"
     avatar: "/images/events/2026/ict-showcase-semester-2/linkedin-ibna-zia-rafi-avatar.jpg"
     images:
@@ -441,11 +441,11 @@ linkedin_posts:
       - "/images/events/2026/ict-showcase-semester-2/linkedin-ibna-zia-rafi-2.jpg"
     content:
       en: "I'm especially grateful to Kristy de Salas, Nicole Herbert, Lindsay Wells, Ming Wong and the University of Tasmania's School of ICT for their guidance, continuous support, and making our final showcase possible."
-      zh: "我特别感谢 Kristy de Salas、Nicole Herbert、Lindsay Wells、Ming Wong 和 University of Tasmania 的 School of ICT 给予的指导与持续支持，并让我们的最终展示会成为可能。"
+      zh: "我特别感谢 Kristy de Salas、Nicole Herbert、Lindsay Wells、Ming Wong 和塔斯马尼亚大学的 ICT 学院给予的指导与持续支持，并让我们的最终展示会成为可能。"
       ne: "म विशेष गरी Kristy de Salas, Nicole Herbert, Lindsay Wells, Ming Wong र University of Tasmania को School of ICT लाई मार्गदर्शन, निरन्तर सहयोग र हाम्रो अन्तिम शोकेस सम्भव बनाइदिएकोमा आभारी छु।"
     summary:
       en: "Ibna zia Rafi writes that the team presented Olinda AI, an AI-powered student support system for Hobart College, at their final showcase, and thanks School of ICT staff and teammates including Pial Hossain."
-      zh: "Ibna zia Rafi 写道，团队在最终展示会上介绍了为 Hobart College 开发的人工智能学生支持系统 Olinda AI，并感谢 School of ICT 教职员工以及包括 Pial Hossain 在内的队友。"
+      zh: "Ibna zia Rafi 写道，团队在最终展示会上介绍了为 Hobart College 开发的人工智能学生支持系统 Olinda AI，并感谢 ICT 学院教职员工以及包括 Pial Hossain 在内的队友。"
       ne: "Ibna zia Rafi लेख्नुहुन्छ टोलीले Hobart College का लागि बनेको AI विद्यार्थी सहयोग प्रणाली Olinda AI अन्तिम शोकेसमा प्रस्तुत गर्‍यो, र School of ICT कर्मचारी तथा Pial Hossain लगायत सहकर्मीलाई धन्यवाद दिनुहुन्छ।"
     url: "https://www.linkedin.com/posts/ibna-zia-rafi-4861962ba_olinda-ai-more-than-just-another-ai-chatbot-ugcPost-7513705494587310080-voNL/"
   - name: "Taniya Jayawardana"
@@ -461,11 +461,11 @@ linkedin_posts:
       - "/images/events/2026/ict-showcase-semester-2/linkedin-taniya-jayawardana-4.jpg"
     content:
       en: "A special milestone in my Master’s journey — we successfully presented our Payroll Forecasting Tool at the University of Tasmania School of ICT Showcase."
-      zh: "这是我硕士旅程中一个特别的里程碑——我们在 University of Tasmania School of ICT Showcase 上成功展示了 Payroll Forecasting Tool。"
+      zh: "这是我硕士旅程中一个特别的里程碑——我们在塔斯马尼亚大学 ICT 学院 Showcase 上成功展示了 Payroll Forecasting Tool。"
       ne: "मेरो स्नातकोत्तर यात्राको विशेष माइलस्टोन — हामीले University of Tasmania School of ICT Showcase मा आफ्नो Payroll Forecasting Tool सफलतापूर्वक प्रस्तुत गर्‍यौं।"
     summary:
       en: "Taniya Jayawardana recaps presenting the KIT700 Payroll Forecasting Tool at the School of ICT Showcase, thanks the UTAS People and Wellbeing client and School of ICT staff, and credits teammates Nixon, Nusrat and Hasini."
-      zh: "Taniya Jayawardana 回顾了在 School of ICT Showcase 上展示 KIT700 Payroll Forecasting Tool 的经历，感谢 UTAS People and Wellbeing 的客户和 School of ICT 教职员工，并向队友 Nixon、Nusrat 和 Hasini 致谢。"
+      zh: "Taniya Jayawardana 回顾了在 ICT 学院 Showcase 上展示 KIT700 Payroll Forecasting Tool 的经历，感谢 UTAS People and Wellbeing 的客户和 ICT 学院教职员工，并向队友 Nixon、Nusrat 和 Hasini 致谢。"
       ne: "Taniya Jayawardana ले School of ICT Showcase मा KIT700 Payroll Forecasting Tool प्रस्तुत गरेको सम्झनुहुन्छ, UTAS People and Wellbeing का ग्राहक र School of ICT कर्मचारीलाई धन्यवाद दिनुहुन्छ, र सहकर्मी Nixon, Nusrat र Hasini लाई श्रेय दिनुहुन्छ।"
     url: "https://www.linkedin.com/posts/taniya-jayawardana_kit700-ictshowcase-softwaredevelopment-ugcPost-7513482671000289281-dxrM/"
   - name: "Hasini De Silva"
@@ -481,17 +481,17 @@ linkedin_posts:
       - "/images/events/2026/ict-showcase-semester-2/linkedin-hasini-de-silva-4.jpg"
     content:
       en: "Our team presented our capstone project at the University of Tasmania ICT Expo, and with that, my Master of IT journey is (hopefully! 🫣) coming to an end."
-      zh: "我们团队在 University of Tasmania ICT Expo 上展示了毕业设计项目，而我的信息技术硕士旅程也（希望如此！🫣）即将结束。"
+      zh: "我们团队在塔斯马尼亚大学 ICT Expo 上展示了毕业设计项目，而我的信息技术硕士旅程也（希望如此！🫣）即将结束。"
       ne: "हाम्रो टोलीले University of Tasmania ICT Expo मा क्यापस्टोन प्रोजेक्ट प्रस्तुत गर्‍यो, र त्यसैसाथ मेरो Master of IT यात्रा (आशा छ! 🫣) समाप्त हुँदैछ।"
     summary:
       en: "Hasini De Silva recaps presenting a Payroll Forecasting web application for UTAS People and Wellbeing at the University of Tasmania ICT Expo, and thanks the client, Ming Wong, Lindsay Wells, and teammates Taniya Jayawardana, Nusrat Sharmin and Nixon Guevara Cosme."
-      zh: "Hasini De Silva 回顾了在 University of Tasmania ICT Expo 上，为 UTAS People and Wellbeing 展示薪资预测网页应用的经历，并感谢客户、Ming Wong、Lindsay Wells，以及队友 Taniya Jayawardana、Nusrat Sharmin 和 Nixon Guevara Cosme。"
+      zh: "Hasini De Silva 回顾了在塔斯马尼亚大学 ICT Expo 上，为 UTAS People and Wellbeing 展示薪资预测网页应用的经历，并感谢客户、Ming Wong、Lindsay Wells，以及队友 Taniya Jayawardana、Nusrat Sharmin 和 Nixon Guevara Cosme。"
       ne: "Hasini De Silva ले University of Tasmania ICT Expo मा UTAS People and Wellbeing का लागि Payroll Forecasting वेब आवेदन प्रस्तुत गरेको सम्झनुहुन्छ, र ग्राहक, Ming Wong, Lindsay Wells तथा सहकर्मी Taniya Jayawardana, Nusrat Sharmin र Nixon Guevara Cosme लाई धन्यवाद दिनुहुन्छ।"
     url: "https://www.linkedin.com/posts/hasiniahdesilva_utas-masterofit-capstone-ugcPost-7514225171596161024-40dp/"
   - name: "Meyching Vong"
     role:
       en: "Network and Cybersecurity student, University of Tasmania"
-      zh: "University of Tasmania 网络与网络安全专业学生"
+      zh: "塔斯马尼亚大学网络与网络安全专业学生"
       ne: "नेटवर्क तथा साइबर सुरक्षा विद्यार्थी, University of Tasmania"
     avatar: "/images/events/2026/ict-showcase-semester-2/linkedin-meyching-vong-avatar.jpg"
     images:
@@ -511,7 +511,7 @@ projects:
   - name: "Island Intelligence Platform"
     award:
       en: "UTAS InVent Prize for Business Acumen (KIT300)"
-      zh: "UTAS InVent商业才能奖（KIT300）"
+      zh: "UTAS InVent商业洞察奖（KIT300）"
       ne: "UTAS InVent व्यावसायिक क्षमता पुरस्कार (KIT300)"
     description:
       en: "A shared data and AI layer for SportsTech Tasmania, bringing public sport, health and environment data together."
@@ -535,7 +535,7 @@ projects:
   - name: "CyberQuiz Pro"
     award:
       en: "UTAS InVent Prize for Business Acumen (KIT700)"
-      zh: "UTAS InVent商业才能奖（KIT700）"
+      zh: "UTAS InVent商业洞察奖（KIT700）"
       ne: "UTAS InVent व्यावसायिक क्षमता पुरस्कार (KIT700)"
     description:
       en: "An adaptive practice platform for the ISC2 certification pathway (CC, SSCP and CISSP), where every answer helps decide the next question."

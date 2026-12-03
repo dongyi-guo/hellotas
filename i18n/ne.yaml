@@ -660,8 +660,8 @@ funFitnessFactBased: "बनेको ठाउँ"
 funFitnessFactCommunity: "समुदाय"
 
 # पात्रो सदस्यता र गृहपृष्ठको नयाँ कार्यक्रम खण्ड (layouts/partials/happening-calendar.html, layouts/index.html)
-calendarFeedName: "तस्मानियामा स्वागत: ICT कार्यक्रमहरू"
-calendarFeedDescription: "तस्मानिया र अनलाइनमा विद्यार्थीका लागि आगामी ICT कार्यक्रमहरू, तस्मानियामा स्वागतबाट।"
+calendarFeedName: "ICT Futures in Tasmania: ICT कार्यक्रमहरू"
+calendarFeedDescription: "तस्मानिया र अनलाइनमा विद्यार्थीका लागि आगामी ICT कार्यक्रमहरू, ICT Futures in Tasmania बाट।"
 happeningSubscribeTitle: "यी कार्यक्रमहरू आफ्नो पात्रोमा पाउनुहोस्"
 happeningSubscribeText: "एक पटक सदस्यता लिनुहोस्, नयाँ कार्यक्रमहरू आफैँ तपाईंको पात्रोमा देखिन्छन्। समय होबार्टको हो।"
 happeningSubscribeApple: "Apple, Outlook वा अन्य पात्रो"

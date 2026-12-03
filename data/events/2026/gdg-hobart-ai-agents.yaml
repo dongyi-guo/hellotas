@@ -1,6 +1,6 @@
 title:
   en: "GDG Hobart: Build with AI x The Future of Work with AI Agents"
-  zh: "GDG Hobart：用AI构建 x AI代理与未来工作"
+  zh: "GDG Hobart：Build with AI x AI 智能体与未来工作"
   ne: "GDG Hobart: Build with AI x AI एजेन्ट र कामको भविष्य"
 start: "2026-06-18T17:15:00+10:00"
 end: "2026-06-18T18:45:00+10:00"
@@ -23,7 +23,7 @@ eligibility:
   ne: "सबैका लागि खुला"
 summary:
   en: "GDG Hobart's first event at UTAS's Forest Building, on AI agents, responsible data use and the future of work, with two industry talks and a hands-on Vertex AI session."
-  zh: "GDG Hobart 在 UTAS Forest Building 举办的首场活动，主题是 AI 代理、负责任的数据使用和未来工作，包括两场行业演讲和一个 Vertex AI 实操环节。"
+  zh: "GDG Hobart 在 UTAS Forest Building 举办的首场活动，主题是 AI 智能体、负责任的数据使用和未来工作，包括两场行业演讲和一个 Vertex AI 实操环节。"
   ne: "UTAS को The Forest Building मा GDG Hobart को पहिलो कार्यक्रम, AI एजेन्ट, जिम्मेवार डाटा प्रयोग र कामको भविष्यबारे, जसमा दुई उद्योग प्रस्तुति र Vertex AI को व्यावहारिक सत्र थिए।"
 image: "/images/events/2026/gdg-hobart-ai-agents/gdg-hobart-ai-agents-2026-1.jpg"
 gallery:
@@ -38,7 +38,7 @@ about:
     - "The event also provided networking opportunities for students, developers, and technology professionals from IT, business, education, accounting, and other fields in Hobart."
     - "For UTAS students, the event offered practical insights into AI agents, cloud-based development tools, responsible AI implementation, and emerging technology skills relevant to future ICT careers."
   zh:
-    - "GDG Hobart 于 2026 年 6 月 18 日在霍巴特 University of Tasmania The Forest Building 二楼 2038 室举办了 Build with AI x The Future of Work with AI Agents。这是 GDG Hobart 在新场地举办的第一场活动。"
+    - "GDG Hobart 于 2026 年 6 月 18 日在霍巴特塔斯马尼亚大学 The Forest Building 二楼 2038 室举办了 Build with AI x The Future of Work with AI Agents。这是 GDG Hobart 在新场地举办的第一场活动。"
     - "活动包括两场行业分享，探讨人工智能的实际应用、负责任地采用 AI，以及 AI 智能体在职场中日益重要的作用。"
     - "第一场分享题为 It's Not the Model – It's Everything Around It（关键不在模型，而在模型之外的一切），由 Graham Walker 主讲，讨论决定 AI 项目能否在真实环境中成功的因素。他结合在澳大利亚受监管行业的经验，谈到了数据质量、隐私、安全、合规、问责和运营成本。"
     - "第二场 Burnout to Boardroom: Architecting Your AI C-Suite with Vertex AI 由 Core-X 创始董事 Anupam Phoghat 主讲。这个互动工作坊向参与者介绍了 Google Vertex AI 和 Agent Builder，演示多个 AI 智能体如何协作，实现工作流程自动化、支持业务运营并提高效率。"
@@ -77,7 +77,7 @@ linkedin_posts:
       - "/images/events/2026/gdg-hobart-ai-agents/linkedin-gdg-hobart-6.jpg"
     content:
       en: "A massive thank you to all the developers, students, and tech enthusiasts from the local Hobart community who joined us at The Forest Building to explore the next frontier of technology, connect, and grow together."
-      zh: "非常感谢所有来自霍巴特本地社区的开发者、学生和科技爱好者加入我们在森林大楼，共同探索技术的下一个前沿，建立联系并共同成长。"
+      zh: "非常感谢来到 The Forest Building 与我们相聚的霍巴特本地开发者、学生和科技爱好者，一起探索技术的下一个前沿、建立联系、共同成长。"
       ne: "प्रविधिको अर्को सीमाना अन्वेषण गर्न, जडान गर्न र एकसाथ वृद्धि गर्न The Forest Building मा हामीसँग सामेल हुनुहुने होबार्ट स्थानीय समुदायका सबै विकासकर्ता, विद्यार्थी र प्रविधि उत्साहीहरूलाई ढाँटो धेरै धन्यवाद।"
     summary:
       en: "GDG Hobart's recap of Build with AI x The Future of Work with AI Agents, its first event at the new venue in UTAS's Forest Building. It thanks UTAS as venue partner, the organisers and volunteers who ran everything from secure-door check-in to networking, and the attendees for their questions in the Q&A."
@@ -102,7 +102,7 @@ linkedin_posts:
       ne: "AI प्रति उत्सुक र यसले कामको भविष्यलाई कसरी आकार दिन्छ भनी बुझ्न इच्छुक यति धेरै मानिसहरूलाई देख्दा एकदम राम्रो लाग्यो।"
     summary:
       en: "Yu Wang helped run the AI agents night: coordinating local speakers, creating promotional material, making a venue guide video and setting up the room. The highlight was seeing people from business, education, accounting and other fields join IT professionals to learn about AI, and Graham Walker's talk offered a fresh way to think about keeping up with constant change in AI."
-      zh: "Yu Wang参与组织了这场AI智能体活动：协调本地讲者、制作宣传材料、拍摄场地指引视频并布置会场。最令人欣喜的是，来自商业、教育、会计等领域的人们与IT从业者一起学习AI;Graham Walker的演讲也为如何跟上AI的快速变化提供了新的思路。"
+      zh: "Yu Wang参与组织了这场AI智能体活动：协调本地讲者、制作宣传材料、拍摄场地指引视频并布置会场。最令人欣喜的是，来自商业、教育、会计等领域的人们与IT从业者一起学习AI；Graham Walker的演讲也为如何跟上AI的快速变化提供了新的思路。"
       ne: "Yu Wang ले AI एजेन्ट कार्यक्रम सञ्चालनमा सघाए: स्थानीय वक्ताहरू समन्वय गर्ने, प्रचार सामग्री बनाउने, स्थल-निर्देशन भिडियो तयार पार्ने र कोठा मिलाउने। सबैभन्दा खुसीको कुरा व्यवसाय, शिक्षा, लेखा लगायतका क्षेत्रका मानिसहरू IT पेसाकर्मीसँगै AI सिक्न आउनु थियो, र Graham Walker को प्रस्तुतिले AI मा निरन्तर आउने परिवर्तनसँग कसरी अघि बढ्ने भन्नेमा नयाँ दृष्टिकोण दियो।"
     url: "https://www.linkedin.com/posts/yu-wang-solana_gdghobart-buildwithai-techcommunity-ugcPost-7474240094896496640-gY8y/"
 weight: 6

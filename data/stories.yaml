@@ -125,7 +125,7 @@ items:
   - id: yu-ict-expo-2025
     year: 2025
     name: Yu Wang
-    title: { en: "Master of IT and Systems student · now ICT Graduate at TasWater", zh: "信息技术与系统硕士生 · 现任 TasWater ICT 毕业生岗位" }
+    title: { en: "Master of IT and Systems student · now ICT Graduate at TasWater", zh: "信息技术与系统硕士生 · 现为 TasWater ICT 毕业生（Graduate）" }
     tagKey: storyTagMobile
     quote: "When I started, I knew very little about programming."
     image: images/stories/yu-wang.jpg
@@ -135,7 +135,7 @@ items:
 
   - year: 2025
     name: Tristan Richards
-    title: { en: "Digital Workforce Capability Development Manager, Department of Premier and Cabinet", zh: "州长与内阁部 数字人才能力发展经理" }
+    title: { en: "Digital Workforce Capability Development Manager, Department of Premier and Cabinet", zh: "州长与内阁部数字人才能力发展经理" }
     tagKey: storyTagGovTech
     quote: "I commenced my information and communication technology (ICT) journey in 1997 as a mature-aged student."
     image: images/stories/tristan-richards.jpg

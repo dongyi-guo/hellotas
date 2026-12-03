@@ -2,6 +2,8 @@
 # Edit anything. The collector only ever changes start and end, when the organiser does.
 title:
   en: "Industry Insights: Beyond the AI Hype - Building the AI-ready enterprise"
+  zh: "行业洞察：超越 AI 热潮，打造 AI 就绪型企业"
+  ne: "Industry Insights: AI को हल्लाभन्दा पर, AI का लागि तयार संस्था बनाउँदै"
 start: "2027-02-25T17:30:00+11:00"
 end: "2027-02-25T18:30:00+11:00"
 type: "webinar"
@@ -10,8 +12,12 @@ topics: [ai, careers, data]
 host: "ACS"
 cost:
   en: "Free for ACS members · $25 for non-members"
+  zh: "ACS 会员免费 · 非会员 $25"
+  ne: "ACS सदस्यलाई निःशुल्क · गैरसदस्यलाई $25"
 summary:
   en: "Join us for the first edition of the 2027 Industry Insights series featuring a captivating fireside chat with Richard Kendall, Chief Data & AI Officer of AGL."
+  zh: "2027 年 Industry Insights 系列首场：AGL 首席数据与 AI 官 Richard Kendall 的炉边对谈。"
+  ne: "2027 को Industry Insights शृङ्खलाको पहिलो कार्यक्रम: AGL का Chief Data & AI Officer Richard Kendall सँग अनौपचारिक कुराकानी।"
 image: "/images/happening/acs-industry-insights-beyond-ai-hype-building/acs-industry-insights-beyond-ai-hype-building-1.jpg"
 url: "https://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om00000sj2IEIAY"
 source: "acs"

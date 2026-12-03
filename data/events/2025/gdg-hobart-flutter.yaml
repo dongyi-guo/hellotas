@@ -9,7 +9,7 @@ topics: [networking, mobileApps]
 host: "GDG Hobart"
 speakers:
   - name: "Lindsay Wells"
-    role: { en: "Lecturer in ICT, University of Tasmania", zh: "University of Tasmania ICT 讲师", ne: "University of Tasmania मा ICT लेक्चरर" }
+    role: { en: "Lecturer in ICT, University of Tasmania", zh: "塔斯马尼亚大学 ICT 讲师", ne: "University of Tasmania मा ICT लेक्चरर" }
   - name: "Luke Moody"
     role: { en: "Founder, Cleer Consulting", zh: "Cleer Consulting 创始人", ne: "Cleer Consulting का संस्थापक" }
 organisers: ["Roshani Ghimire", "Yu Wang"]
@@ -38,7 +38,7 @@ about:
     - "The evening was co-hosted by Roshani Ghimire and Yu Wang, bringing together students, developers, and technology enthusiasts for collaborative learning and community engagement. The workshop provided opportunities for participants to explore new development tools, exchange experiences, and connect with other members of Hobart's developer community."
     - "For UTAS ICT students, the workshop offered an opportunity to develop practical skills in cross-platform application development, gain experience using cloud-based development tools, and learn directly from experienced speakers. It also highlighted the value of engaging with local technology communities to strengthen technical knowledge, build professional connections, and explore potential career pathways in software and mobile application development."
   zh:
-    - "GDG Hobart 于 2025 年 9 月 17 日（星期三）下午 5:15 至 7:15 在 University of Tasmania Sandy Bay 校区 Centenary Building 134 室举办了 Flutter in 2025：Learn What Matters, Build What Works 工作坊，欢迎对移动应用开发感兴趣的开发者、ICT 学生、初学者和霍巴特科技社区成员参加。"
+    - "GDG Hobart 于 2025 年 9 月 17 日（星期三）下午 5:15 至 7:15 在塔斯马尼亚大学 Sandy Bay 校区 Centenary Building 134 室举办了 Flutter in 2025：Learn What Matters, Build What Works 工作坊，欢迎对移动应用开发感兴趣的开发者、ICT 学生、初学者和霍巴特科技社区成员参加。"
     - "活动吸引了 35 位以上的参与者，技术分享由 UTAS ICT 讲师 Lindsay Wells 博士和 Luke Moody 主讲，介绍了 Flutter 开发，并讲解初学者构建跨平台应用时需要掌握的重要概念和实用方法。"
     - "一大亮点是 Lindsay Wells 博士带领的动手环节：与会者使用 GitHub Codespaces 创建并运行了自己的第一个 Flutter 项目。借助这个云端开发环境，大家无需配置完整的本地开发环境，就能亲手体验 Flutter。"
     - "当晚由 Roshani Ghimire 和 Yu Wang 共同主持，学生、开发者和技术爱好者一起学习、交流。工作坊让参与者尝试新的开发工具、分享经验，并结识霍巴特开发者社区的其他成员。"

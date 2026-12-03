@@ -31,12 +31,12 @@ about:
     - "The announced prizes included paid internship opportunities with TasNetworks for the winning team, Amazon vouchers provided by AWS, and an opportunity for the second-placed team to have lunch with TasNetworks executives. Several challenge statements were also expected to be developed further through School of ICT final-year projects in Semester 2 2026 and Semester 1 2027."
     - "For UTAS students, the hackathon demonstrated the value of applying academic knowledge to real industry problems within a limited timeframe. It provided practical experience in cloud-based solution development, collaborative problem-solving, technical communication, and presenting ideas to industry professionals. The event also highlighted opportunities to build professional networks, gain industry exposure, and explore potential career pathways in Tasmania's technology and energy sectors."
   zh:
-    - "TasNetworks x UTAS x AWS Hackathon 2026 是一场为期三天的产学合作活动，自 2026 年 5 月 25 日起在霍巴特 University of Tasmania 的市中心校区 The Forest 举行。活动由 TasNetworks、University of Tasmania（UTAS）School of ICT 和 Amazon Web Services（AWS）联合主办，挑战学生为塔斯马尼亚电网面临的实际问题开发创新技术方案。"
+    - "TasNetworks x UTAS x AWS Hackathon 2026 是一场为期三天的产学合作活动，自 2026 年 5 月 25 日起在霍巴特塔斯马尼亚大学的市中心校区 The Forest 举行。活动由 TasNetworks、塔斯马尼亚大学（UTAS）ICT 学院和 Amazon Web Services（AWS）联合主办，挑战学生为塔斯马尼亚电网面临的实际问题开发创新技术方案。"
     - "黑客松于 5 月 25 日正式启动，塔斯马尼亚创新、科学与数字经济部长 Madeleine Ogilvie 与三家合作机构的代表一同出席。"
     - "50 名 UTAS 学生分组应对七项行业挑战，这些挑战由 TasNetworks 员工通过公司内部的 Think Tank 计划提出，涵盖电网数据建模、客户设计流程、资产识别和保护受威胁鸟类等领域。学生们探讨了如何把云计算、人工智能和新兴技术用于这些实际问题。"
     - "三天里，各团队协作设计、开发并展示原型方案。例如，一支五人学生团队开发了 GridMind AI，用来管理 TasNetworks 一线员工使用的 800 多份技术文档。这个原型利用 AWS 无服务器技术识别文档质量问题、支持专家审核，并让经过审批的技术信息更容易搜索和查阅。"
     - "由 TasNetworks、UTAS 和 AWS 代表组成的评审团，根据对挑战的理解、批判性思维、团队合作、系统架构、技术雄心、可行性和展示能力对各团队进行评审。"
-    - "公布的奖励包括：冠军团队获得 TasNetworks 带薪实习机会，AWS 提供亚马逊购物券，亚军团队获得与 TasNetworks 高管共进午餐的机会。部分挑战题目还预计会在 2026 年第二学期和 2027 年第一学期通过 School of ICT 的毕业设计项目继续推进。"
+    - "公布的奖励包括：冠军团队获得 TasNetworks 带薪实习机会，AWS 提供亚马逊购物券，亚军团队获得与 TasNetworks 高管共进午餐的机会。部分挑战题目还预计会在 2026 年第二学期和 2027 年第一学期通过 ICT 学院的毕业设计项目继续推进。"
     - "对 UTAS 学生来说，这次黑客松说明了在有限时间内把课堂知识用于解决真实行业问题的价值。学生积累了云端方案开发、协作解决问题、技术沟通和向业界人士展示想法的实践经验。活动也让他们有机会建立职业人脉、接触行业，并探索塔斯马尼亚科技和能源领域的职业道路。"
   ne:
     - "TasNetworks x UTAS x AWS Hackathon 2026, 25 मे 2026 देखि होबार्टमा University of Tasmania को सहरभित्रको केन्द्र The Forest मा भएको तीन दिने उद्योग सहकार्य थियो। TasNetworks, University of Tasmania (UTAS) को School of ICT र Amazon Web Services (AWS) ले आयोजना गरेको कार्यक्रमले विद्यार्थीहरूलाई तस्मानियाको बिजुली सञ्जालले सामना गरिरहेका वास्तविक समस्याका लागि नवीन प्राविधिक समाधान बनाउने चुनौती दियो।"
@@ -259,7 +259,7 @@ stats:
   - number: "7"
     label:
       en: "Industry problem statements"
-      zh: "个行业问题陈述"
+      zh: "个行业课题"
       ne: "उद्योगका समस्या-कथनहरू"
   - number: "3"
     label:

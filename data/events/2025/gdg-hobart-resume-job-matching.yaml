@@ -1,6 +1,6 @@
 title:
   en: "GDG Hobart: Build with AI – Resume to Job Matching with Gemini and Vertex AI"
-  zh: "GDG Hobart：用 AI 构建——用 Gemini 和 Vertex AI 做简历与职位匹配"
+  zh: "GDG Hobart：Build with AI——用 Gemini 和 Vertex AI 做简历与职位匹配"
   ne: "GDG Hobart: AI सँग निर्माण – Gemini र Vertex AI सँग रेजुमे र जागिर मिलान"
 start: "2025-06-20T17:00:00+10:00"
 end: "2025-06-20T18:30:00+10:00"
@@ -37,7 +37,7 @@ about:
     - "The session looked at why job hunting is hard today, then showed live resume parsing, similarity scoring between candidates and jobs, and tailored job and cover letter suggestions. Attendees also saw how to deploy their own copy on Google Cloud Run in one click, using cloud credits provided on the night."
     - "For UTAS ICT students, it was a practical look at building a real generative AI app with Python, and a useful tool for their own job search."
   zh:
-    - "GDG Hobart 于 2025 年 6 月 20 日（星期五）下午 5:00 至 6:30，在 University of Tasmania Sandy Bay 校区 Centenary Building 举办了 Build with AI: Using Gemini and Vertex AI for Resume to Job Matching，这是 Google Build with AI 系列工作坊的一部分。"
+    - "GDG Hobart 于 2025 年 6 月 20 日（星期五）下午 5:00 至 6:30，在塔斯马尼亚大学 Sandy Bay 校区 Centenary Building 举办了 Build with AI: Using Gemini and Vertex AI for Resume to Job Matching，这是 Google Build with AI 系列工作坊的一部分。"
     - "Versent 云与 DevOps 方向高级软件工程师、Google Cloud 方向的 Google Developer Expert Prasiddha Bista 介绍了 CareerMatch AI。这是一个面向澳大利亚求职市场、用 Google Gemini、Streamlit 和 Vertex AI 打造的生成式 AI 工具。"
     - "活动先讨论了如今求职为何困难，然后现场演示了简历解析、候选人与职位的相似度评分，以及量身定制的职位和求职信建议。参与者还学会了如何用当晚提供的云额度，一键把自己的版本部署到 Google Cloud Run。"
     - "对 UTAS ICT 学生来说，这是一次用 Python 打造真实生成式 AI 应用的实践机会，也能直接帮到自己的求职。"

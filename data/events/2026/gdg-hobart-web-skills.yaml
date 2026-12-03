@@ -1,6 +1,6 @@
 title:
   en: "GDG Hobart: Build with AI and Level Up Your Web Skills"
-  zh: "GDG Hobart：用AI构建，提升你的网页技能"
+  zh: "GDG Hobart：Build with AI，提升你的网页技能"
   ne: "GDG Hobart: AI सँग निर्माण र आफ्नो वेब सीप बढाउनुहोस्"
 start: "2026-05-21T17:15:00+10:00"
 end: "2026-05-21T18:00:00+10:00"
@@ -9,7 +9,7 @@ topics: [networking, webDev]
 host: "GDG Hobart"
 speakers:
   - name: "Lake Hopkins"
-    role: { en: "Web Developer, University of Tasmania", zh: "University of Tasmania 网页开发者", ne: "University of Tasmania का वेब डेभलपर" }
+    role: { en: "Web Developer, University of Tasmania", zh: "塔斯马尼亚大学网页开发者", ne: "University of Tasmania का वेब डेभलपर" }
 organisers: ["Yu Wang"]
 location: "Room 134, Centenary Building, UTAS Sandy Bay"
 cost:
@@ -36,7 +36,7 @@ about:
     - "Beyond the technical presentation, the meetup provided opportunities for networking and community engagement. According to event organiser Yu Wang, many attendees remained after the session to continue discussing technology, exchanging experiences, and building connections with other members of Hobart's developer community."
     - "For UTAS ICT students, the event offered an opportunity to learn about current web development approaches, explore the practical applications of PWAs, and develop a broader understanding of software development trends. It also demonstrated the value of participating in local technology communities, where students can connect with experienced developers, exchange ideas, and build professional relationships that may support their future careers in ICT."
   zh:
-    - "GDG Hobart 于 2026 年 5 月 21 日（星期四）下午 5:15 至 6:00 在 University of Tasmania Sandy Bay 校区 Centenary Building 134 室举办了 Build with AI and Level Up Your Web Skills。这场免费聚会欢迎对现代网页开发和新兴软件技术感兴趣的开发者、ICT 学生、初学者和技术爱好者参加。"
+    - "GDG Hobart 于 2026 年 5 月 21 日（星期四）下午 5:15 至 6:00 在塔斯马尼亚大学 Sandy Bay 校区 Centenary Building 134 室举办了 Build with AI and Level Up Your Web Skills。这场免费聚会欢迎对现代网页开发和新兴软件技术感兴趣的开发者、ICT 学生、初学者和技术爱好者参加。"
     - "活动吸引了 35 位以上来自不同技术和教育背景的参与者。虽然原定议程在活动前不久有所调整，当晚的重点是 UTAS 药学院网页开发者 Lake Hopkins 的演讲：PWA: Is Software Dead?（PWA：软件已死？）。"
     - "演讲探讨了从传统桌面软件转向网页应用的趋势，并分析了渐进式网页应用（PWA）的能力和局限。PWA 把网页技术与通常属于安装式应用的功能结合起来，为开发者在不同设备和平台上交付软件提供了另一种思路。"
     - "Lake Hopkins 还做了一个即时打印的互动演示，让与会者直观看到网页技术如何与现实世界的功能互动。演讲后是互动问答环节，参与者可以讨论技术概念、提出问题，并分享自己对网页开发未来的看法。"
@@ -80,7 +80,7 @@ linkedin_posts:
       ne: "सिक्न, जोडिन र सँगै अघि बढ्न UTAS Centenary Building मा हामीसँग सामेल हुनुहुने डेभलपर, विद्यार्थी र प्रविधिप्रेमी लगायत विविध पृष्ठभूमिका 35+ सहभागीहरूलाई हार्दिक धन्यवाद।"
     summary:
       en: "GDG Hobart's wrap-up of Build with AI and Level Up Your Web Skills, attended by more than 35 developers, students and tech enthusiasts at the UTAS Centenary Building despite a last-minute schedule change. UTAS web developer Lake Hopkins asked whether software is dead and explored the strengths and limits of Progressive Web Apps, followed by a lively Q&A."
-      zh: "GDG Hobart对“Build with AI and Level Up Your Web Skills”的总结：尽管日程临时调整，仍有超过35名开发者、学生和技术爱好者来到UTAS Centenary Building。UTAS网页开发人员Lake Hopkins抛出“软件已死?”的问题，探讨了渐进式网页应用的优势与局限，随后是热烈的问答。"
+      zh: "GDG Hobart对“Build with AI and Level Up Your Web Skills”的总结：尽管日程临时调整，仍有超过35名开发者、学生和技术爱好者来到UTAS Centenary Building。UTAS网页开发人员Lake Hopkins抛出“软件已死？”的问题，探讨了渐进式网页应用的优势与局限，随后是热烈的问答。"
       ne: "अन्तिम समयमा तालिका बदलिए पनि UTAS Centenary Building मा 35 भन्दा बढी डेभलपर, विद्यार्थी र प्रविधिप्रेमी सहभागी भएको “Build with AI and Level Up Your Web Skills” को GDG Hobart को सारांश। UTAS का वेब डेभलपर Lake Hopkins ले सफ्टवेयर मरिसक्यो कि भन्ने प्रश्न उठाउँदै प्रोग्रेसिभ वेब एपका बलियो पक्ष र सीमाबारे चर्चा गरे, त्यसपछि जीवन्त प्रश्नोत्तर भयो।"
     url: "https://www.linkedin.com/posts/gdghobart-googledevelopergroups-webdevelopment-ugcPost-7463174610851680256-bEvJ/"
   - name: "Yu Wang"

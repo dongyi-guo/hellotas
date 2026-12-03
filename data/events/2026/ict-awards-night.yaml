@@ -12,7 +12,7 @@ type: "awards"
 topics: [careers, community, annual]
 location:
   en: "University of Tasmania School of ICT · Hobart and Launceston"
-  zh: "University of Tasmania School of ICT · 霍巴特和朗塞斯顿"
+  zh: "塔斯马尼亚大学 ICT 学院 · 霍巴特和朗塞斯顿"
   ne: "University of Tasmania School of ICT · होबार्ट र लन्सेस्टन"
 cost:
   en: "Free"
@@ -24,12 +24,12 @@ eligibility:
   ne: "ICT विद्यार्थी, स्नातक, कर्मचारी र उद्योग साझेदार"
 summary:
   en: "On Monday evening, the University of Tasmania’s School of ICT celebrated the achievements of its students and graduates, with over 150 people joining across Hobart and Launceston. Around 30 awards and around 100 certificates of unit excellence were presented."
-  zh: "周一晚上，University of Tasmania 的 School of ICT 表彰了学生和毕业生的成就，霍巴特和朗塞斯顿两地共有 150 多人参加。当晚颁发了约 30 个奖项和约 100 份单元卓越证书。"
+  zh: "周一晚上，塔斯马尼亚大学的 ICT 学院表彰了学生和毕业生的成就，霍巴特和朗塞斯顿两地共有 150 多人参加。当晚颁发了约 30 个奖项和约 100 份课程卓越证书。"
   ne: "सोमबार साँझ University of Tasmania को School of ICT ले आफ्ना विद्यार्थी र स्नातकहरूको उपलब्धि मनायो, जसमा होबार्ट र लन्सेस्टनबाट 150 भन्दा बढी जना सहभागी भए। करिब 30 पुरस्कार र करिब 100 युनिट उत्कृष्टता प्रमाणपत्र प्रदान गरिए।"
 # The quote on the card and its label (instead of "Student voice")
 voice_label:
   en: "From the Head of School"
-  zh: "来自院长"
+  zh: "院长寄语"
   ne: "विद्यालय प्रमुखबाट"
 student_voice:
   en: "There is a wonderful energy in our Tasmanian ICT community at the moment."
@@ -37,7 +37,7 @@ student_voice:
   ne: "अहिले हाम्रो तस्मानियाको ICT समुदायमा अद्भुत ऊर्जा छ।"
 student_role:
   en: "Professor Nicole Herbert, Head of School of ICT, University of Tasmania"
-  zh: "Nicole Herbert 教授，University of Tasmania School of ICT 院长"
+  zh: "Nicole Herbert 教授，塔斯马尼亚大学 ICT 学院院长"
   ne: "प्राध्यापक Nicole Herbert, School of ICT प्रमुख, University of Tasmania"
 # The detail page keeps About, the numbers, the awards and the LinkedIn posts (upstream issue #95)
 closing_quote: false
@@ -71,8 +71,8 @@ about:
     - "Around 30 awards and around 100 Unit Excellence certificates were presented. The certificates recognised students who achieved the highest academic result in their unit in 2026, in units ranging from first-year undergraduate subjects to final-year Master’s units. The awards also celebrated students who create amazing projects, engage with industry, demonstrate leadership, volunteer, support their classmates and make the School a better place to study and belong, including 27 nominations for the Outstanding ICT Project Awards."
     - "The four highest honours recognised research excellence, academic excellence in the Bachelor of Information and Communication Technology and the Master of Information Technology and Systems, and the 2026 ICT Graduate of the Year, awarded to Gazi MD Wasi-UL Hoque Eusha. The Students’ Choice Awards, shaped by students themselves, included the Inquisitor Award for the student who asks the questions everyone else is secretly hoping someone will ask, and the ICT Community Spirit Award went to Chhunly Chhek. Two students, Rakhitha Dassanayake in Launceston and Taylah Stewart in Hobart, also shared student addresses during the evening."
   zh:
-    - "University of Tasmania（UTAS）School of ICT 于 2026 年 11 月 9 日（星期一）举办了首届 ICT 颁奖之夜，霍巴特和朗塞斯顿两地共有 150 多名学生、毕业生、行业伙伴和教职员参加。举办这场晚会的想法来自学生，学院还邀请学生参与设计奖项，告诉学院哪些成就和贡献值得表彰。当晚颁发的每一个奖项都由行业伙伴赞助。"
-    - "当晚共颁发约 30 个奖项和约 100 份单元卓越证书（Unit Excellence）。证书授予 2026 年在各自单元中取得最高成绩的学生，单元从本科一年级课程到硕士最后一年的课程都有。奖项还表彰了做出出色项目、积极对接行业、展现领导力、参与志愿服务、帮助同学，并让学院成为更好的学习和归属之地的学生；其中“杰出 ICT 项目奖”共收到 27 项提名。"
+    - "塔斯马尼亚大学（UTAS）ICT 学院于 2026 年 11 月 9 日（星期一）举办了首届 ICT 颁奖之夜，霍巴特和朗塞斯顿两地共有 150 多名学生、毕业生、行业伙伴和教职员参加。举办这场晚会的想法来自学生，学院还邀请学生参与设计奖项，告诉学院哪些成就和贡献值得表彰。当晚颁发的每一个奖项都由行业伙伴赞助。"
+    - "当晚共颁发约 30 个奖项和约 100 份课程卓越证书（Unit Excellence）。证书授予 2026 年在各自课程中取得最高成绩的学生，课程从本科一年级课程到硕士最后一年的课程都有。奖项还表彰了做出出色项目、积极对接行业、展现领导力、参与志愿服务、帮助同学，并让学院成为更好的学习和归属之地的学生；其中“杰出 ICT 项目奖”共收到 27 项提名。"
     - "四项最高荣誉分别表彰研究卓越、ICT 学士（Bachelor of Information and Communication Technology）和信息技术与系统硕士（Master of Information Technology and Systems）的学业卓越，以及 2026 年度 ICT 毕业生，最后一项由 Gazi MD Wasi-UL Hoque Eusha 获得。由学生自己参与设计的“学生之选”奖中，有一个“提问者奖”（Inquisitor Award），颁给那位总是问出大家心里都想问的问题的同学；ICT 社区精神奖由 Chhunly Chhek 获得。当晚还有两位学生发表了学生致辞：朗塞斯顿的 Rakhitha Dassanayake 和霍巴特的 Taylah Stewart。"
   ne:
     - "University of Tasmania (UTAS) को School of ICT ले सोमबार 9 नोभेम्बर 2026 मा पहिलो ICT Awards Night आयोजना गर्‍यो, जसमा होबार्ट र लन्सेस्टनबाट 150 भन्दा बढी विद्यार्थी, स्नातक, उद्योग साझेदार र कर्मचारी सहभागी भए। यो साँझको विचार विद्यार्थीहरूबाटै आएको थियो, र कुन उपलब्धि र योगदानलाई सम्मान गर्नुपर्छ भनेर बताउँदै पुरस्कारहरू तय गर्न पनि विद्यार्थीहरूलाई आमन्त्रण गरिएको थियो। रातमा दिइएका सबै पुरस्कार उद्योग साझेदारहरूले प्रायोजन गरेका थिए।"
@@ -107,7 +107,7 @@ stats:
   - number: "~100"
     label:
       en: "Unit Excellence certificates"
-      zh: "单元卓越证书"
+      zh: "课程卓越证书"
       ne: "Unit Excellence प्रमाणपत्र"
   - number: "27"
     label:
@@ -357,13 +357,13 @@ awards:
         sponsor: "ACS Tasmania"
 awards_note:
   en: "More than 100 Unit Excellence certificates went to the top student in each unit. Tim Cox, Hang Li, Bronson Billing, Jacob de Graaf, Abir Hossain Khondoker, Youngseok Kim, Gopal Baidawar Chhetri, Yixi Chen and Nusaiba Nizam each topped more than one unit."
-  zh: "100 多份单元卓越证书颁给了每个单元成绩最高的学生。Tim Cox、Hang Li、Bronson Billing、Jacob de Graaf、Abir Hossain Khondoker、Youngseok Kim、Gopal Baidawar Chhetri、Yixi Chen 和 Nusaiba Nizam 都在不止一个单元中取得第一。"
+  zh: "100 多份课程卓越证书颁给了每个课程成绩最高的学生。Tim Cox、Hang Li、Bronson Billing、Jacob de Graaf、Abir Hossain Khondoker、Youngseok Kim、Gopal Baidawar Chhetri、Yixi Chen 和 Nusaiba Nizam 都在不止一个课程中取得第一。"
   ne: "100 भन्दा बढी Unit Excellence प्रमाणपत्र हरेक युनिटमा सबैभन्दा उच्च अंक ल्याउने विद्यार्थीलाई दिइए। Tim Cox, Hang Li, Bronson Billing, Jacob de Graaf, Abir Hossain Khondoker, Youngseok Kim, Gopal Baidawar Chhetri, Yixi Chen र Nusaiba Nizam ले एकभन्दा बढी युनिटमा शीर्ष स्थान पाए।"
 linkedin_posts:
   - name: "Nicole Herbert"
     role:
       en: "Professor, Head of School of ICT, University of Tasmania"
-      zh: "教授，University of Tasmania School of ICT 院长"
+      zh: "教授，塔斯马尼亚大学 ICT 学院院长"
       ne: "प्राध्यापक, School of ICT प्रमुख, University of Tasmania"
     avatar: "/images/events/2026/ict-awards-night/linkedin-nicole-herbert-avatar.jpg"
     images:
@@ -377,13 +377,13 @@ linkedin_posts:
       ne: "पक्कै पनि, शैक्षिक र अनुसन्धान उत्कृष्टताले सम्मान पाउनुपर्छ। तर विश्वविद्यालय अंकभन्दा धेरै बढी हो!"
     summary:
       en: "Nicole Herbert looks back on the first ICT Awards Night: over 150 people across Hobart and Launceston, around 30 awards and around 100 Unit Excellence certificates, with every award sponsored by industry. Nicole thanks the 19 sponsors and hopes to make the night an annual tradition."
-      zh: "Nicole Herbert 回顾首届 ICT 颁奖之夜：霍巴特和朗塞斯顿两地 150 多人参加，颁发约 30 个奖项和约 100 份单元卓越证书，每个奖项都有行业赞助。Nicole 感谢了 19 家赞助方，并希望把这个晚会办成每年的传统。"
+      zh: "Nicole Herbert 回顾首届 ICT 颁奖之夜：霍巴特和朗塞斯顿两地 150 多人参加，颁发约 30 个奖项和约 100 份课程卓越证书，每个奖项都有行业赞助。Nicole 感谢了 19 家赞助方，并希望把这个晚会办成每年的传统。"
       ne: "Nicole Herbert पहिलो ICT Awards Night सम्झनुहुन्छ: होबार्ट र लन्सेस्टनबाट 150 भन्दा बढी जना, करिब 30 पुरस्कार र करिब 100 Unit Excellence प्रमाणपत्र, र हरेक पुरस्कार उद्योगले प्रायोजन गरेको। Nicole 19 प्रायोजकलाई धन्यवाद दिनुहुन्छ र यो रातलाई वार्षिक परम्परा बनाउने आशा गर्नुहुन्छ।"
     url: "https://www.linkedin.com/posts/nicole-herbert0_what-a-night-our-inaugural-school-of-ugcPost-7525776538030620672-Yfln/"
   - name: "Nicole Herbert"
     role:
       en: "Professor, Head of School of ICT, University of Tasmania"
-      zh: "教授，University of Tasmania School of ICT 院长"
+      zh: "教授，塔斯马尼亚大学 ICT 学院院长"
       ne: "प्राध्यापक, School of ICT प्रमुख, University of Tasmania"
     images:
       - "/images/events/2026/ict-awards-night/linkedin-nicole-herbert-academic-1.jpg"
@@ -408,7 +408,7 @@ linkedin_posts:
   - name: "Nicole Herbert"
     role:
       en: "Professor, Head of School of ICT, University of Tasmania"
-      zh: "教授，University of Tasmania School of ICT 院长"
+      zh: "教授，塔斯马尼亚大学 ICT 学院院长"
       ne: "प्राध्यापक, School of ICT प्रमुख, University of Tasmania"
     images:
       - "/images/events/2026/ict-awards-night/linkedin-nicole-herbert-choice-1.jpg"
@@ -423,13 +423,13 @@ linkedin_posts:
       ne: "यी पुरस्कार अलि फरक छन्! यिनलाई हाम्रा विद्यार्थीहरूले नै आकार दिएका हुन्, ताकि उनीहरूको सिकाइ अनुभव र हाम्रो ICT समुदायमा साँच्चै फरक पार्ने मानिस र योगदानलाई सम्मान गर्न सकियोस्।"
     summary:
       en: "Nicole introduces the five Students' Choice Awards: the Inquisitor (Yixi Chen), Eagle Eye (Hang Li) and Team Leadership (Hosna Ara Begum) awards for students, and two staff awards, for Tony Gray and Gothami Jayasingha. Forgotten Isle Consulting sponsored the student awards, and students Rakhitha Dassanayake and Taylah Stewart gave addresses in Launceston and Hobart."
-      zh: "Nicole 介绍了五个学生之选奖：颁给学生的提问者奖（Yixi Chen）、鹰眼奖（Hang Li）和团队领导力奖（Hosna Ara Begum），以及两个教职员工奖，分别颁给 Tony Gray 和 Gothami Jayasingha。学生奖项由 Forgotten Isle Consulting 赞助，学生 Rakhitha Dassanayake 和 Taylah Stewart 分别在朗塞斯顿和霍巴特致辞。"
+      zh: "Nicole 介绍了五个学生之选奖：颁给学生的提问者奖（Yixi Chen）、火眼金睛奖（Hang Li）和团队领导奖（Hosna Ara Begum），以及两个教职员奖，分别颁给 Tony Gray 和 Gothami Jayasingha。学生奖项由 Forgotten Isle Consulting 赞助，学生 Rakhitha Dassanayake 和 Taylah Stewart 分别在朗塞斯顿和霍巴特致辞。"
       ne: "Nicole ले पाँच Students' Choice Award को परिचय दिनुहुन्छ: विद्यार्थीका लागि Inquisitor (Yixi Chen), Eagle Eye (Hang Li) र Team Leadership (Hosna Ara Begum) पुरस्कार, र कर्मचारीका लागि दुई पुरस्कार, Tony Gray र Gothami Jayasingha लाई। विद्यार्थी पुरस्कारहरू Forgotten Isle Consulting ले प्रायोजन गरेको थियो, र विद्यार्थी Rakhitha Dassanayake र Taylah Stewart ले लन्सेस्टन र होबार्टमा मन्तव्य दिनुभयो।"
     url: "https://www.linkedin.com/posts/nicole-herbert0_celebrating-our-students-choices-the-awards-ugcPost-7525793562945392640-uv1z/"
   - name: "Nicole Herbert"
     role:
       en: "Professor, Head of School of ICT, University of Tasmania"
-      zh: "教授，University of Tasmania School of ICT 院长"
+      zh: "教授，塔斯马尼亚大学 ICT 学院院长"
       ne: "प्राध्यापक, School of ICT प्रमुख, University of Tasmania"
     images:
       - "/images/events/2026/ict-awards-night/award-chris-thiraphadungphong.jpg"
@@ -451,7 +451,7 @@ linkedin_posts:
   - name: "Nicole Herbert"
     role:
       en: "Professor, Head of School of ICT, University of Tasmania"
-      zh: "教授，University of Tasmania School of ICT 院长"
+      zh: "教授，塔斯马尼亚大学 ICT 学院院长"
       ne: "प्राध्यापक, School of ICT प्रमुख, University of Tasmania"
     images:
       - "/images/events/2026/ict-awards-night/award-bronson-billing.jpg"
@@ -471,7 +471,7 @@ linkedin_posts:
   - name: "Nicole Herbert"
     role:
       en: "Professor, Head of School of ICT, University of Tasmania"
-      zh: "教授，University of Tasmania School of ICT 院长"
+      zh: "教授，塔斯马尼亚大学 ICT 学院院长"
       ne: "प्राध्यापक, School of ICT प्रमुख, University of Tasmania"
     images:
       - "/images/events/2026/ict-awards-night/linkedin-nicole-herbert-11.jpg"
@@ -489,7 +489,7 @@ linkedin_posts:
   - name: "Nicole Herbert"
     role:
       en: "Professor, Head of School of ICT, University of Tasmania"
-      zh: "教授，University of Tasmania School of ICT 院长"
+      zh: "教授，塔斯马尼亚大学 ICT 学院院长"
       ne: "प्राध्यापक, School of ICT प्रमुख, University of Tasmania"
     images:
       - "/images/events/2026/ict-awards-night/linkedin-nicole-herbert-unit-1.jpg"
@@ -503,17 +503,17 @@ linkedin_posts:
       - "/images/events/2026/ict-awards-night/linkedin-nicole-herbert-unit-9.jpg"
     content:
       en: "Throughout the evening, we presented over 100 Unit Excellence certificates, recognising students who achieved the highest academic result in their unit in 2026."
-      zh: "当晚我们颁发了 100 多份单元卓越证书，表彰在 2026 年各自单元中取得最高成绩的学生。"
+      zh: "当晚我们颁发了 100 多份课程卓越证书，表彰在 2026 年各自课程中取得最高成绩的学生。"
       ne: "साँझभरि हामीले 100 भन्दा बढी Unit Excellence प्रमाणपत्र प्रदान गर्‍यौं, जसले 2026 मा आफ्नो युनिटमा सबैभन्दा उच्च नतिजा ल्याउने विद्यार्थीहरूलाई सम्मान गर्छ।"
     summary:
       en: "Nicole's last post from the night recognises the more than 100 Unit Excellence certificates, given to the top student in each ICT unit, in classes of around 30 to more than 300. It names the students who topped several units, including Tim Cox, Hang Li, Bronson Billing, Yixi Chen and Nusaiba Nizam, and thanks the sponsors and presenters."
-      zh: "Nicole 关于当晚的最后一篇帖子，表彰了 100 多份单元卓越证书的获得者，他们是各 ICT 单元中成绩最高的学生，而这些单元的人数从约 30 人到 300 多人不等。帖子还点名了在多个单元中名列第一的学生，包括 Tim Cox、Hang Li、Bronson Billing、Yixi Chen 和 Nusaiba Nizam，并感谢了赞助方和颁奖嘉宾。"
+      zh: "Nicole 关于当晚的最后一篇帖子，表彰了 100 多份课程卓越证书的获得者，他们是各 ICT 课程中成绩最高的学生，而这些课程的人数从约 30 人到 300 多人不等。帖子还点名了在多个课程中名列第一的学生，包括 Tim Cox、Hang Li、Bronson Billing、Yixi Chen 和 Nusaiba Nizam，并感谢了赞助方和颁奖嘉宾。"
       ne: "रातबारे Nicole को अन्तिम पोस्टले 100 भन्दा बढी Unit Excellence प्रमाणपत्रलाई सम्मान गर्छ, जुन करिब 30 देखि 300 भन्दा बढी विद्यार्थी भएका कक्षामा हरेक ICT युनिटका शीर्ष विद्यार्थीलाई दिइएको थियो। पोस्टले धेरै युनिटमा शीर्ष हुने विद्यार्थीहरूको नाम लिन्छ, जस्तै Tim Cox, Hang Li, Bronson Billing, Yixi Chen र Nusaiba Nizam, र प्रायोजक तथा प्रस्तुतकर्ताहरूलाई धन्यवाद दिन्छ।"
     url: "https://www.linkedin.com/posts/nicole-herbert0_celebrating-academic-excellence-our-2026-ugcPost-7525865082279317505-gmaL/"
   - name: "Nicole Herbert"
     role:
       en: "Professor, Head of School of ICT, University of Tasmania"
-      zh: "教授，University of Tasmania School of ICT 院长"
+      zh: "教授，塔斯马尼亚大学 ICT 学院院长"
       ne: "प्राध्यापक, School of ICT प्रमुख, University of Tasmania"
     content:
       en: "Because university isn't just about what you learn, it's about what you do with that learning, the people you support, and the professional you become."
@@ -527,7 +527,7 @@ linkedin_posts:
   - name: "Gazi MD Wasi-UL Hoque Eusha"
     role:
       en: "ICT Academic Staff, University of Tasmania · 2026 ICT Graduate of the Year"
-      zh: "University of Tasmania ICT 学术人员 · 2026 年度 ICT 毕业生"
+      zh: "塔斯马尼亚大学 ICT 学术人员 · 2026 年度 ICT 毕业生"
       ne: "ICT शैक्षिक कर्मचारी, University of Tasmania · 2026 ICT Graduate of the Year"
     avatar: "/images/events/2026/ict-awards-night/linkedin-gazi-eusha-avatar.jpg"
     images:
@@ -559,13 +559,13 @@ linkedin_posts:
       ne: "म विद्यार्थीहरूलाई जिज्ञासु बन्न र सिकाइकै लागि सिक्न पनि प्रोत्साहन गर्छु; हरेक सीप वा परियोजनाको तुरुन्तै 'वास्तविक संसार' मा मूल्य हुनुपर्छ भन्ने छैन।"
     summary:
       en: "Tim Cox won the Bachelor of ICT Academic Excellence Award as the top BICT graduate, plus the AI major award and two unit awards, and was a Graduate of the Year finalist. Tim's advice to students: work hard, stay curious, challenge yourself and take pride in your work."
-      zh: "Tim Cox 作为成绩最好的 ICT 学士毕业生获得 ICT 学士学业卓越奖，还拿下人工智能专业奖和两个单元奖，并入围年度毕业生。Tim 给同学们的建议是：努力、保持好奇、挑战自己，并为自己的作品感到自豪。"
+      zh: "Tim Cox 作为成绩最好的 ICT 学士毕业生获得 ICT 学士学业卓越奖，还拿下人工智能专业奖和两个课程奖，并入围年度毕业生。Tim 给同学们的建议是：努力、保持好奇、挑战自己，并为自己的作品感到自豪。"
       ne: "Tim Cox ले सबैभन्दा उत्कृष्ट BICT स्नातकका रूपमा Bachelor of ICT Academic Excellence Award, AI मेजर पुरस्कार र दुई युनिट पुरस्कार जित्नुभयो, र Graduate of the Year को फाइनलिस्ट पनि हुनुभयो। विद्यार्थीलाई Tim को सल्लाह: मिहिनेत गर्नुहोस्, जिज्ञासु रहनुहोस्, आफूलाई चुनौती दिनुहोस् र आफ्नो कामप्रति गर्व गर्नुहोस्।"
     url: "https://www.linkedin.com/posts/tim-cox-8695122b4_im-stoked-to-have-received-the-bachelor-ugcPost-7525764709963247616-8USR/"
   - name: "Gothami Jayasingha"
     role:
       en: "Master of IT and Systems (Cybersecurity), University of Tasmania · IT Tutor"
-      zh: "University of Tasmania 信息技术与系统硕士（网络安全）· IT 助教"
+      zh: "塔斯马尼亚大学信息技术与系统硕士（网络安全）· IT 助教"
       ne: "Master of IT and Systems (साइबर सुरक्षा), University of Tasmania · IT ट्युटर"
     avatar: "/images/events/2026/ict-awards-night/linkedin-gothami-jayasingha-avatar.jpg"
     images:
@@ -574,7 +574,7 @@ linkedin_posts:
       - "/images/events/2026/ict-awards-night/linkedin-gothami-jayasingha-3.jpg"
     content:
       en: "I have successfully completed my Master of Information Technology and Systems, specialising in Cybersecurity and Software Development, with a perfect GPA of 7.00/7.00, achieving High Distinctions in every unit!"
-      zh: "我顺利完成了信息技术与系统硕士学业，主修网络安全和软件开发，GPA 满分 7.00/7.00，每个单元都拿到 High Distinction！"
+      zh: "我顺利完成了信息技术与系统硕士学业，主修网络安全和软件开发，GPA 满分 7.00/7.00，每个课程都拿到 High Distinction！"
       ne: "मैले साइबर सुरक्षा र सफ्टवेयर विकासमा विशेषज्ञतासहित Master of Information Technology and Systems पूरा गरें, 7.00/7.00 को पूर्ण GPA र हरेक युनिटमा High Distinction सहित!"
     summary:
       en: "Gothami won the Academic Excellence Award for the Master of IT and Systems, sponsored by Skills Solutions Australia, and was a finalist for Graduate of the Year and in both specialisations. Students also chose Gothami for the Excellence in Student Learning Support award."
@@ -584,7 +584,7 @@ linkedin_posts:
   - name: "Jane Chanatda Chaithanakunmongkhon"
     role:
       en: "Professional staff, Engineering, University of Tasmania · MITS Cybersecurity"
-      zh: "University of Tasmania 工程学院职员 · 信息技术与系统硕士（网络安全）"
+      zh: "塔斯马尼亚大学工程学院职员 · 信息技术与系统硕士（网络安全）"
       ne: "पेसागत कर्मचारी, Engineering, University of Tasmania · MITS साइबर सुरक्षा"
     avatar: "/images/events/2026/ict-awards-night/linkedin-jane-chanatda-avatar.jpg"
     images:
@@ -621,7 +621,7 @@ linkedin_posts:
   - name: "Hang Li"
     role:
       en: "Graduate Software Engineer · Master of IT and Systems, University of Tasmania"
-      zh: "毕业生软件工程师 · University of Tasmania 信息技术与系统硕士"
+      zh: "毕业生软件工程师 · 塔斯马尼亚大学信息技术与系统硕士"
       ne: "ग्राजुएट सफ्टवेयर इन्जिनियर · Master of IT and Systems, University of Tasmania"
     avatar: "/images/events/2026/ict-awards-night/linkedin-hang-li-avatar.jpg"
     images:
@@ -629,17 +629,17 @@ linkedin_posts:
       - "/images/events/2026/ict-awards-night/linkedin-hang-li-2.jpg"
     content:
       en: "Attending the University of Tasmania School of ICT Awards Night was an unforgettable experience and a proud milestone in my academic and professional journey."
-      zh: "参加 University of Tasmania School of ICT 颁奖之夜是一次难忘的经历，也是我学业和职业道路上值得骄傲的里程碑。"
+      zh: "参加塔斯马尼亚大学 ICT 学院颁奖之夜是一次难忘的经历，也是我学业和职业道路上值得骄傲的里程碑。"
       ne: "University of Tasmania School of ICT Awards Night मा सहभागी हुनु अविस्मरणीय अनुभव र मेरो शैक्षिक तथा पेसागत यात्राको गर्वलाग्दो कोसेढुङ्गा थियो।"
     summary:
       en: "Hang Li won the MITS Software Development award from Echoview, the Students’ Choice Eagle Eye Award and four Unit Academic Excellence awards, and was a finalist for Graduate of the Year. Next week Hang Li joins Intuit Technologies' Industry Connect day for award winners."
-      zh: "Hang Li 获得 Echoview 赞助的硕士软件开发方向奖、学生之选“火眼金睛奖”和四个单元学业卓越奖，并入围年度毕业生。下周 Hang Li 将参加 Intuit Technologies 为获奖者举办的 Industry Connect 活动。"
+      zh: "Hang Li 获得 Echoview 赞助的硕士软件开发方向奖、学生之选“火眼金睛奖”和四个课程学业卓越奖，并入围年度毕业生。下周 Hang Li 将参加 Intuit Technologies 为获奖者举办的 Industry Connect 活动。"
       ne: "Hang Li ले Echoview को MITS Software Development पुरस्कार, Students’ Choice Eagle Eye Award र चार Unit Academic Excellence पुरस्कार जित्नुभयो, र Graduate of the Year को फाइनलिस्ट हुनुभयो। अर्को हप्ता Hang Li पुरस्कार विजेताका लागि Intuit Technologies को Industry Connect दिनमा सहभागी हुँदै हुनुहुन्छ।"
     url: "https://www.linkedin.com/posts/lihang0012_utas-schoolofict-ictawards-ugcPost-7525777419086061570-Vcv_/"
   - name: "Max Crabtree"
     role:
       en: "Bachelor of ICT graduate, University of Tasmania"
-      zh: "University of Tasmania ICT 学士毕业生"
+      zh: "塔斯马尼亚大学 ICT 学士毕业生"
       ne: "Bachelor of ICT स्नातक, University of Tasmania"
     avatar: "/images/events/2026/ict-awards-night/linkedin-max-crabtree-avatar.jpg"
     images:
@@ -647,7 +647,7 @@ linkedin_posts:
       - "/images/events/2026/ict-awards-night/linkedin-max-crabtree-2.jpg"
     content:
       en: "Honored to have received the award for Academic Excellence: BICT Application and Web Development Major at the University of Tasmania ICT Awards Night."
-      zh: "很荣幸在 University of Tasmania ICT 颁奖之夜获得 ICT 学士应用与网页开发专业学业卓越奖。"
+      zh: "很荣幸在塔斯马尼亚大学 ICT 颁奖之夜获得 ICT 学士应用与网页开发专业学业卓越奖。"
       ne: "University of Tasmania ICT Awards Night मा BICT Application and Web Development Major को Academic Excellence पुरस्कार पाउँदा सम्मानित महसुस गरें।"
     summary:
       en: "Max received the Application and Web Development major award in Launceston, sponsored by ISW, and was also part of the BinSight team that won a team project award."
@@ -657,7 +657,7 @@ linkedin_posts:
   - name: "Hosna Ara Begum"
     role:
       en: "Power BI and Business Intelligence Consultant · Master of IT and Systems, University of Tasmania"
-      zh: "Power BI 与商业智能顾问 · University of Tasmania 信息技术与系统硕士"
+      zh: "Power BI 与商业智能顾问 · 塔斯马尼亚大学信息技术与系统硕士"
       ne: "Power BI तथा बिजनेस इन्टेलिजेन्स कन्सल्टेन्ट · Master of IT and Systems, University of Tasmania"
     avatar: "/images/events/2026/ict-awards-night/linkedin-hosna-ara-begum-avatar.jpg"
     images:
@@ -670,13 +670,13 @@ linkedin_posts:
       ne: "यी पुरस्कार मेरा लागि धेरै अर्थपूर्ण छन्, किनकि यसले मैले साँच्चै मूल्य दिने दुई कुरा देखाउँछ: गुणस्तरीय काम गर्नु र टिमलाई सँगै सफल हुन सहयोग गर्नु।"
     summary:
       en: "While studying with two toddlers at home, Hosna won the Students’ Choice Team Leadership Award and a Unit Academic Excellence award for KIT700, and was named a finalist in seven categories, including Graduate of the Year and three Outstanding ICT Project nominations."
-      zh: "Hosna 一边照顾两个幼儿一边读书，获得了学生之选“团队领导奖”和 KIT700 单元学业卓越奖，并在七个类别中入围，包括年度毕业生和三项杰出 ICT 项目提名。"
+      zh: "Hosna 一边照顾两个幼儿一边读书，获得了学生之选“团队领导奖”和 KIT700 课程学业卓越奖，并在七个类别中入围，包括年度毕业生和三项杰出 ICT 项目提名。"
       ne: "घरमा दुई साना बच्चा हुँदाहुँदै पढ्नुहुने Hosna ले Students’ Choice Team Leadership Award र KIT700 को Unit Academic Excellence पुरस्कार जित्नुभयो, र Graduate of the Year तथा तीन Outstanding ICT Project मनोनयनसहित सात वर्गमा फाइनलिस्ट हुनुभयो।"
     url: "https://www.linkedin.com/posts/habegum_it-might-be-late-but-better-late-than-never-ugcPost-7527388006081671169-bcGz/"
   - name: "Billal Hossain Shishir"
     role:
       en: "Bachelor of ICT (Artificial Intelligence) student, University of Tasmania"
-      zh: "University of Tasmania ICT 学士（人工智能）学生"
+      zh: "塔斯马尼亚大学 ICT 学士（人工智能）学生"
       ne: "Bachelor of ICT (कृत्रिम बुद्धिमत्ता) विद्यार्थी, University of Tasmania"
     avatar: "/images/events/2026/ict-awards-night/linkedin-billal-hossain-shishir-avatar.jpg"
     images:
@@ -689,13 +689,13 @@ linkedin_posts:
       ne: "दुई पुरस्कार अहिलेसम्मको यात्राको सुन्दर सम्झना हुन्, तर यो त सुरुवात मात्र हो।"
     summary:
       en: "Billal won the Outstanding ICT Individual Project award for a Professional Portfolio, sponsored by Firmus Technologies, and a Unit Academic Excellence award for KIT300. Billal was also a finalist for Outstanding Progress, Industry Engagement and Team Leadership."
-      zh: "Billal 凭借专业作品集获得 Firmus Technologies 赞助的杰出 ICT 个人项目奖，以及 KIT300 单元学业卓越奖。Billal 还入围了杰出进步、行业参与和团队领导三个奖项。"
+      zh: "Billal 凭借专业作品集获得 Firmus Technologies 赞助的杰出 ICT 个人项目奖，以及 KIT300 课程学业卓越奖。Billal 还入围了杰出进步、行业参与和团队领导三个奖项。"
       ne: "Billal ले Professional Portfolio का लागि Firmus Technologies प्रायोजित Outstanding ICT Individual Project पुरस्कार र KIT300 को Unit Academic Excellence पुरस्कार जित्नुभयो। Billal Outstanding Progress, Industry Engagement र Team Leadership का फाइनलिस्ट पनि हुनुभयो।"
     url: "https://www.linkedin.com/posts/billal-hossain-shishir-046a02358_universityoftasmania-ictawards2026-artificialintelligence-ugcPost-7526489165547556865-vLh_/"
   - name: "Bronson Billing"
     role:
       en: "Bachelor of ICT student and Student Ambassador, University of Tasmania"
-      zh: "University of Tasmania ICT 学士学生、学生大使"
+      zh: "塔斯马尼亚大学 ICT 学士学生、学生大使"
       ne: "Bachelor of ICT विद्यार्थी र Student Ambassador, University of Tasmania"
     avatar: "/images/events/2026/ict-awards-night/linkedin-bronson-billing-avatar.jpg"
     images:
@@ -707,13 +707,13 @@ linkedin_posts:
       ne: "आफ्नो क्षेत्रको प्रतिनिधित्व गर्न र ICT लाई विकल्पका रूपमा कहिल्यै नसोचेका मानिसका लागि ढोका खोल्न Student Ambassador को भूमिका प्रयोग गर्न पाउँदा मलाई सधैं गर्व लाग्छ।"
     summary:
       en: "Bronson won five awards: the ICT Ambassador Award from ACS Tasmania, three Unit Academic Excellence awards, and the team project award for BinSight with Maddy Wright, Thomas Bates, Max Crabtree and Liam Partridge, presented by ReadyTech."
-      zh: "Bronson 一共拿了五个奖：ACS Tasmania 赞助的 ICT 大使奖、三个单元学业卓越奖，以及和 Maddy Wright、Thomas Bates、Max Crabtree、Liam Partridge 一起凭 BinSight 获得的团队项目奖（由 ReadyTech 颁发）。"
+      zh: "Bronson 一共拿了五个奖：ACS Tasmania 赞助的 ICT 大使奖、三个课程学业卓越奖，以及和 Maddy Wright、Thomas Bates、Max Crabtree、Liam Partridge 一起凭 BinSight 获得的团队项目奖（由 ReadyTech 颁发）。"
       ne: "Bronson ले पाँच पुरस्कार जित्नुभयो: ACS Tasmania को ICT Ambassador Award, तीन Unit Academic Excellence पुरस्कार, र Maddy Wright, Thomas Bates, Max Crabtree र Liam Partridge सँग BinSight का लागि ReadyTech ले दिएको टिम परियोजना पुरस्कार।"
     url: "https://www.linkedin.com/posts/bronsonkb_im-still-ecstatic-about-this-one-ugcPost-7527564350597939200-tjkK/"
   - name: "Chhunly Chhek"
     role:
       en: "ICT student and Senior Student Success Leader, University of Tasmania"
-      zh: "University of Tasmania ICT 学生、高级学生成功导师"
+      zh: "塔斯马尼亚大学 ICT 学生、高级学生成功导师"
       ne: "ICT विद्यार्थी र Senior Student Success Leader, University of Tasmania"
     avatar: "/images/events/2026/ict-awards-night/linkedin-chhunly-chhek-avatar.jpg"
     images:
@@ -732,7 +732,7 @@ linkedin_posts:
   - name: "Chris Thiraphadungphong"
     role:
       en: "ICT student, University of Tasmania"
-      zh: "University of Tasmania ICT 学生"
+      zh: "塔斯马尼亚大学 ICT 学生"
       ne: "ICT विद्यार्थी, University of Tasmania"
     avatar: "/images/events/2026/ict-awards-night/linkedin-chris-thiraphadungphong-avatar.jpg"
     images:
@@ -751,7 +751,7 @@ linkedin_posts:
   - name: "Nusaiba Nizam"
     role:
       en: "Master of IT and Systems student, University of Tasmania"
-      zh: "University of Tasmania 信息技术与系统硕士学生"
+      zh: "塔斯马尼亚大学信息技术与系统硕士学生"
       ne: "Master of IT and Systems विद्यार्थी, University of Tasmania"
     avatar: "/images/events/2026/ict-awards-night/linkedin-nusaiba-nizam-avatar.jpg"
     images:
@@ -764,7 +764,7 @@ linkedin_posts:
       ne: "म Master of Information Technology and Systems को पहिलो वर्षको अन्तर्राष्ट्रिय विद्यार्थी हुँ, र यो वर्ष के हुन्छ थाहा नपाई सुरु गरेको थिएँ।"
     summary:
       en: "In a first year of study, Nusaiba topped two units, KIT718 Big Data Analytics and KIT500 Programming Foundation, and was named a finalist for the ICT Emerging Star Award."
-      zh: "Nusaiba 在入学第一年就拿下了 KIT718 大数据分析和 KIT500 编程基础两个单元的第一，并入围 ICT 新星奖。"
+      zh: "Nusaiba 在入学第一年就拿下了 KIT718 大数据分析和 KIT500 编程基础两个课程的第一，并入围 ICT 新星奖。"
       ne: "पढाइको पहिलो वर्षमै Nusaiba ले KIT718 Big Data Analytics र KIT500 Programming Foundation दुई युनिटमा शीर्ष स्थान पाउनुभयो, र ICT Emerging Star Award को फाइनलिस्ट हुनुभयो।"
     url: "https://www.linkedin.com/posts/nusaiba-nizam_utas-schoolofict-dataanalytics-ugcPost-7525506018127224833-bQGU/"
   - name: "Nimesha Dissanayake"
@@ -782,7 +782,7 @@ linkedin_posts:
       ne: "यो सम्मानप्रति म आभारी छु, जसले मेरो स्नातकोत्तर पढाइमा लगाएको मिहिनेत र समर्पण देखाउँछ।"
     summary:
       en: "Nimesha received a Unit Academic Excellence Award for the highest overall mark in KIT730 Business Process Innovation."
-      zh: "Nimesha 以 KIT730 业务流程创新单元的最高总成绩获得单元学业卓越奖。"
+      zh: "Nimesha 以 KIT730 业务流程创新课程的最高总成绩获得课程学业卓越奖。"
       ne: "Nimesha ले KIT730 Business Process Innovation मा सबैभन्दा उच्च समग्र अंकका लागि Unit Academic Excellence Award पाउनुभयो।"
     url: "https://www.linkedin.com/posts/nimesha-dissanayake-600871168_universityoftasmania-academicexcellence-postgraduatestudies-ugcPost-7526050242484457472-z7Pf/"
   - name: "Luoyan Wei"
@@ -801,7 +801,7 @@ linkedin_posts:
       ne: "कसैले मेरो नाम अघि सारेको थाहा पाउँदा मेरो पूरै हप्ता रमाइलो भयो।"
     summary:
       en: "Luoyan was a finalist for three awards: ICT Graduate of the Year, the ICT Community Spirit Award and the Students’ Choice Inquisitor Award. Two of the nominations came from people who nominated Luoyan without saying so."
-      zh: "Luoyan 入围了三个奖项：年度 ICT 毕业生、ICT 社区精神奖和学生之选“提问者奖”。其中两项提名来自悄悄提名的人。"
+      zh: "Luoyan 入围了三个奖项：年度 ICT 毕业生、ICT 社区精神奖和学生之选“提问者奖”。其中两项是有人悄悄替 Luoyan 提交的提名。"
       ne: "Luoyan तीन पुरस्कारको फाइनलिस्ट हुनुभयो: ICT Graduate of the Year, ICT Community Spirit Award र Students’ Choice Inquisitor Award। तीमध्ये दुई मनोनयन Luoyan लाई नभनी नाम अघि सार्ने मानिसबाट आएका थिए।"
     url: "https://www.linkedin.com/posts/luoyan-wei-9693842b2_utas-universityoftasmania-schoolofict-ugcPost-7527470710353551360-MXQ2/"
   - name: "Luoyan Wei"
@@ -823,7 +823,7 @@ linkedin_posts:
   - name: "Taniya Jayawardana"
     role:
       en: "IT and Systems Professional · Master of IT and Systems, University of Tasmania"
-      zh: "IT 与系统专业人士 · University of Tasmania 信息技术与系统硕士"
+      zh: "IT 与系统专业人士 · 塔斯马尼亚大学信息技术与系统硕士"
       ne: "IT तथा सिस्टम्स प्रोफेसनल · Master of IT and Systems, University of Tasmania"
     avatar: "/images/events/2026/ict-awards-night/linkedin-taniya-jayawardana-avatar.jpg"
     images:
@@ -841,7 +841,7 @@ linkedin_posts:
   - name: "Rashmika Siriwardhana"
     role:
       en: "Master of IT and Systems student, University of Tasmania"
-      zh: "University of Tasmania 信息技术与系统硕士学生"
+      zh: "塔斯马尼亚大学信息技术与系统硕士学生"
       ne: "Master of IT and Systems विद्यार्थी, University of Tasmania"
     avatar: "/images/events/2026/ict-awards-night/linkedin-rashmika-siriwardhana-avatar.jpg"
     images:
@@ -859,7 +859,7 @@ linkedin_posts:
   - name: "Hasini De Silva"
     role:
       en: "Senior Software Engineer · Master of IT and Systems, University of Tasmania"
-      zh: "高级软件工程师 · University of Tasmania 信息技术与系统硕士"
+      zh: "高级软件工程师 · 塔斯马尼亚大学信息技术与系统硕士"
       ne: "सिनियर सफ्टवेयर इन्जिनियर · Master of IT and Systems, University of Tasmania"
     avatar: "/images/events/2026/ict-awards-night/linkedin-hasini-de-silva-avatar.jpg"
     images:
@@ -870,13 +870,13 @@ linkedin_posts:
       ne: "यति प्रतिभाशाली सहपाठीहरूसँगै सम्मानित हुनु धेरै अर्थपूर्ण छ।"
     summary:
       en: "Hasini was a finalist for the MITS Software Development Specialisation award after finishing the Master's in just 1.5 years with credit for five units, and is now looking forward to graduation."
-      zh: "Hasini 凭借五个单元的学分减免，仅用 1.5 年就完成了硕士学业，并入围硕士软件开发方向奖，正期待毕业典礼。"
+      zh: "Hasini 凭借五个课程的学分减免，仅用 1.5 年就完成了硕士学业，并入围硕士软件开发方向奖，正期待毕业典礼。"
       ne: "पाँच युनिटको क्रेडिटसहित 1.5 वर्षमै स्नातकोत्तर सकेपछि Hasini MITS Software Development Specialisation पुरस्कारको फाइनलिस्ट हुनुभयो, र अब दीक्षान्तको पर्खाइमा हुनुहुन्छ।"
     url: "https://www.linkedin.com/posts/hasiniahdesilva_utas-schoolofict-studentawards-share-7525755574198861824-As76/"
   - name: "Vanni Pham"
     role:
       en: "Business and Data Analyst · Bachelor of ICT graduate, University of Tasmania"
-      zh: "商业与数据分析师 · University of Tasmania ICT 学士毕业生"
+      zh: "商业与数据分析师 · 塔斯马尼亚大学 ICT 学士毕业生"
       ne: "बिजनेस तथा डेटा एनालिस्ट · Bachelor of ICT स्नातक, University of Tasmania"
     avatar: "/images/events/2026/ict-awards-night/linkedin-vanni-pham-avatar.jpg"
     images:
@@ -888,13 +888,13 @@ linkedin_posts:
       ne: "धेरै हिसाबले, यो मलाई हाम्रो स्कुलको सानो दीक्षान्त समारोहजस्तै लाग्यो, जसले ICT का विद्यार्थी समूहहरूलाई एकैठाउँ ल्याएर विद्यार्थी र कर्मचारी दुवैको मिहिनेत, समर्पण र उपलब्धि मनायो।"
     summary:
       en: "Vanni received two awards: Unit Academic Excellence for KIT300 ICT Project and the Bachelor of ICT Academic Excellence Award for the Business Analysis major, sponsored by TasmaNet and presented by Claudio Lopes Jr. Vanni thanks Nicole Herbert and Ming Wong for starting the event, and enjoyed catching up with lecturers before graduation in December."
-      zh: "Vanni 获得两个奖项：KIT300 ICT 项目单元学业卓越奖，以及由 TasmaNet 赞助、Claudio Lopes Jr. 颁发的 ICT 学士商业分析专业学业卓越奖。Vanni 感谢 Nicole Herbert 和 Ming Wong 发起这个活动，也很开心在 12 月毕业典礼前和老师们叙旧。"
+      zh: "Vanni 获得两个奖项：KIT300 ICT 项目课程学业卓越奖，以及由 TasmaNet 赞助、Claudio Lopes Jr. 颁发的 ICT 学士商业分析专业学业卓越奖。Vanni 感谢 Nicole Herbert 和 Ming Wong 发起这个活动，也很开心在 12 月毕业典礼前和老师们叙旧。"
       ne: "Vanni ले दुई पुरस्कार पाउनुभयो: KIT300 ICT Project का लागि Unit Academic Excellence, र TasmaNet ले प्रायोजन गरेको तथा Claudio Lopes Jr. ले हस्तान्तरण गरेको Business Analysis मेजरको Bachelor of ICT Academic Excellence Award। Vanni ले कार्यक्रम सुरु गर्नुभएकोमा Nicole Herbert र Ming Wong लाई धन्यवाद दिनुहुन्छ, र डिसेम्बरको दीक्षान्तअघि लेक्चररहरूसँग भेटघाट गर्दा रमाइलो लाग्यो भन्नुहुन्छ।"
     url: "https://www.linkedin.com/posts/vannhipham_a-wonderful-evening-celebrating-the-school-ugcPost-7529078128665726976-BdJG/"
   - name: "Long Trinh"
     role:
       en: "Software Developer · Master of IT and Systems graduate, University of Tasmania"
-      zh: "软件开发者 · University of Tasmania 信息技术与系统硕士毕业生"
+      zh: "软件开发者 · 塔斯马尼亚大学信息技术与系统硕士毕业生"
       ne: "सफ्टवेयर डेभलपर · Master of IT and Systems स्नातक, University of Tasmania"
     avatar: "/images/events/2026/ict-awards-night/linkedin-long-trinh-avatar.jpg"
     images:
@@ -911,7 +911,7 @@ linkedin_posts:
   - name: "Umama Marzan Rubai"
     role:
       en: "Bachelor of ICT student (Networks and Cybersecurity) · Administrative Officer, University of Tasmania"
-      zh: "University of Tasmania ICT 学士学生（网络与网络安全）· 行政主任"
+      zh: "塔斯马尼亚大学 ICT 学士学生（网络与网络安全）· 行政专员"
       ne: "Bachelor of ICT विद्यार्थी (नेटवर्क तथा साइबर सुरक्षा) · प्रशासनिक अधिकृत, University of Tasmania"
     avatar: "/images/events/2026/ict-awards-night/linkedin-umama-marzan-rubai-avatar.jpg"
     images:
@@ -946,7 +946,7 @@ linkedin_posts:
   - name: "Lindsay Wells"
     role:
       en: "Senior Lecturer, University of Tasmania"
-      zh: "University of Tasmania 高级讲师"
+      zh: "塔斯马尼亚大学高级讲师"
       ne: "सिनियर लेक्चरर, University of Tasmania"
     avatar: "/images/events/2026/ict-showcase-semester-2/linkedin-lindsay-wells-avatar.jpg"
     content:
@@ -1025,7 +1025,7 @@ linkedin_posts:
       ne: "यो पुरस्कार प्रायोजन गर्न र तस्मानियाका उदीयमान ICT प्रतिभालाई सम्मान गर्न सहयोग गर्न पाउँदा Echoview खुसी छ।"
     summary:
       en: "The Hobart software company congratulates Hang Li on the Software Development Specialisation award and thanks Nicole Herbert, Ming Wong and the School of ICT for bringing the awards together."
-      zh: "这家霍巴特软件公司祝贺 Hang Li 获得软件开发方向奖，并感谢 Nicole Herbert、Ming Wong 和 School of ICT 举办这次颁奖。"
+      zh: "这家霍巴特软件公司祝贺 Hang Li 获得软件开发方向奖，并感谢 Nicole Herbert、Ming Wong 和 ICT 学院举办这次颁奖。"
       ne: "होबार्टको यो सफ्टवेयर कम्पनीले Hang Li लाई Software Development Specialisation पुरस्कारका लागि बधाई दिन्छ, र पुरस्कार आयोजना गर्ने Nicole Herbert, Ming Wong र School of ICT लाई धन्यवाद दिन्छ।"
     url: "https://www.linkedin.com/posts/echoview-share-7526428378476859393-r68i/"
   - name: "Intuit Technologies"
@@ -1038,7 +1038,7 @@ linkedin_posts:
       - "/images/events/2026/ict-awards-night/linkedin-intuit-technologies-1.jpg"
     content:
       en: "Last night, University of Tasmania ICT students had their moment."
-      zh: "昨晚，属于 University of Tasmania ICT 学生的时刻。"
+      zh: "昨晚是属于塔斯马尼亚大学 ICT 学生的时刻。"
       ne: "हिजो राति University of Tasmania का ICT विद्यार्थीहरूको आफ्नै क्षण थियो।"
     summary:
       en: "Intuit sponsored the Networks and Cybersecurity major award and the MITS Cybersecurity award. Next, 10 of the award winners join Intuit for Industry Connect: ICT Excellence Experience, with time with its leaders and UTAS graduates who work there."

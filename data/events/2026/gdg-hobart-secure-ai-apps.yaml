@@ -38,7 +38,7 @@ about:
     - "The second session was presented by Yuba Raj Panta, a Senior DevOps/SRE Engineer at PageUp and Google Developer Expert in Cloud technologies. The session demonstrated how to build an AI chat application using Gemini, identify security vulnerabilities such as prompt injection and system prompt hijacking, and protect applications using Google Cloud Model Armor. It also covered containerisation and deployment using Cloud Run."
     - "For UTAS students, the event provided practical insights into AI development, cloud technologies, application security, and professional career pathways. It also offered opportunities to learn from experienced industry professionals and connect with Hobart's technology community."
   zh:
-    - "GDG Hobart 于 2026 年 7 月 30 日下午 5:15 至 6:45 在 University of Tasmania（UTAS）Sandy Bay 校区 Centenary Building 132 室举办了 Build It, Guard It, Ship It: Building Secure AI Apps。"
+    - "GDG Hobart 于 2026 年 7 月 30 日下午 5:15 至 6:45 在塔斯马尼亚大学（UTAS）Sandy Bay 校区 Centenary Building 132 室举办了 Build It, Guard It, Ship It: Building Secure AI Apps。"
     - "活动包括两场分享，探讨真实场景中的 AI 应用、安全的软件开发，以及 AI 系统的部署。"
     - "第一场由澳大利亚南极局（Australian Antarctic Division）网页开发者、UTAS 校友 Brodie Farrell-Oates 主讲，介绍澳大利亚南极计划如何用 AI 为 15 年以上的存档视频自动生成字幕，并更好地符合《澳大利亚政府写作风格手册》。他还分享了职业心得，为学生进入科技行业提供实用建议。"
     - "第二场由 PageUp 高级 DevOps/SRE 工程师、Google 云技术开发者专家（GDE）Yuba Raj Panta 主讲，演示如何用 Gemini 构建 AI 聊天应用，识别提示词注入、系统提示词劫持等安全漏洞，并用 Google Cloud Model Armor 保护应用，还讲解了如何用 Cloud Run 进行容器化和部署。"
@@ -71,7 +71,7 @@ linkedin_posts:
       ne: "AI डिप्लोयमेन्ट, सुरक्षा र उत्पादनका यथार्थमा गहिरिन UTAS Centenary Building मा हामीसँग सामेल हुनुहुने सबैलाई हार्दिक धन्यवाद।"
     summary:
       en: "GDG Hobart's recap of Build It, Guard It, Ship It: Building Secure AI Apps at the UTAS Centenary Building. Brodie Farrell-Oates showed how the Australian Antarctic Program uses AI in production, from captioning more than 15 years of video to checking style-guide compliance with AI agents, and Yuba Raj Panta demonstrated live prompt-injection attacks and how to defend against them on Google Cloud."
-      zh: "GDG Hobart对在UTAS Centenary Building举办的“Build It, Guard It, Ship It: Building Secure AI Apps”的回顾。Brodie Farrell-Oates展示了澳大利亚南极计划如何在生产中使用AI，从为15年以上的视频生成字幕到用AI代理检查写作规范；Yuba Raj Panta现场演示了提示词注入攻击以及如何在Google Cloud上防御。"
+      zh: "GDG Hobart对在UTAS Centenary Building举办的“Build It, Guard It, Ship It: Building Secure AI Apps”的回顾。Brodie Farrell-Oates展示了澳大利亚南极计划如何在生产中使用AI，从为15年以上的视频生成字幕到用AI 智能体检查写作规范；Yuba Raj Panta现场演示了提示词注入攻击以及如何在Google Cloud上防御。"
       ne: "UTAS Centenary Building मा भएको “Build It, Guard It, Ship It: Building Secure AI Apps” को GDG Hobart को समीक्षा। Brodie Farrell-Oates ले Australian Antarctic Program ले उत्पादनमा AI कसरी प्रयोग गर्छ भनी देखाए, 15 वर्षभन्दा बढीका भिडियोमा क्याप्सन राख्नेदेखि AI एजेन्टले लेखन-शैली जाँच्नेसम्म, र Yuba Raj Panta ले प्रत्यक्ष प्रम्प्ट इन्जेक्सन आक्रमण र Google Cloud मा तिनबाट बच्ने तरिका देखाए।"
     url: "https://www.linkedin.com/posts/gdghobart-googledevelopergroups-buildwithai-ugcPost-7488757896177164289-WWDy/"
 
@@ -100,7 +100,7 @@ linkedin_posts:
       ne: "म अर्को GDG Hobart कार्यक्रममा antarctica.gov.au का १५ वर्षभन्दा बढीका भिडियोमा AI ले कसरी स्वचालित क्याप्सन राख्यौं भन्नेबारे बोल्दै छु।"
     summary:
       en: "Brodie Farrell-Oates announced he would speak at the GDG Hobart event about AI captioning, style-manual compliance agents, and moving from student life into web development."
-      zh: "Brodie Farrell-Oates 宣布将在这场 GDG Hobart 活动中分享 AI 字幕、写作规范合规代理，以及从学生生活转入网页开发的经验。"
+      zh: "Brodie Farrell-Oates 宣布将在这场 GDG Hobart 活动中分享 AI 字幕、写作规范合规智能体，以及从学生生活转入网页开发的经验。"
       ne: "Brodie Farrell-Oates ले GDG Hobart कार्यक्रममा AI क्याप्सन, लेखन-शैली पालनाका एजेन्ट, र विद्यार्थी जीवनबाट वेब डेभलपमेन्टमा जाने अनुभवबारे बोल्ने घोषणा गरे।"
     url: "https://www.linkedin.com/posts/brodiefarrell_ill-be-speaking-at-the-next-gdg-hobart-event-activity-7483720781730852866-HZAF/"
   - name: "GDG Hobart"

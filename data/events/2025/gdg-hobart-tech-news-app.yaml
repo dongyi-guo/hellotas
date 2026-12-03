@@ -1,6 +1,6 @@
 title:
   en: "GDG Hobart: Build with AI – Build Your Own Tech News TL;DR App"
-  zh: "GDG Hobart：用 AI 构建——做一个属于你的科技新闻摘要应用"
+  zh: "GDG Hobart：Build with AI——做一个属于你的科技新闻摘要应用"
   ne: "GDG Hobart: AI सँग निर्माण – आफ्नै प्रविधि समाचार सारांश (TL;DR) एप बनाउनुहोस्"
 start: "2025-04-10T17:30:00+10:00"
 end: "2025-04-10T20:00:00+10:00"
@@ -42,8 +42,8 @@ about:
     - "To finish, they set up a daily email digest with Google Cloud's no-code Application Integration, so curated tech news arrives in their inbox without any extra work."
     - "For UTAS ICT students, it was a full evening of hands-on API building, cloud deployment and automation, ending with a working app they could keep using."
   zh:
-    - "GDG Hobart 于 2025 年 4 月 10 日（星期四）下午 5:30 至 8:00，在 University of Tasmania Sandy Bay 校区 Centenary Building 举办了 Build with AI: Build Your Own Tech News TL;DR App。这是 Google Build with AI 系列工作坊的一部分，因场地限制，报名上限为 60 人。"
-    - "Prezzee 高级软件工程师 Lovee Jain 带领大家动手做一个属于自己的 TL;DR（太长不看）科技新闻应用。参与者用 Node.js 搭建 API，借助 Google Cloud 的 Grounding with Google Search 获取并总结最新科技新闻，再部署到 Cloud Run，随时随地都能使用。"
+    - "GDG Hobart 于 2025 年 4 月 10 日（星期四）下午 5:30 至 8:00，在塔斯马尼亚大学 Sandy Bay 校区 Centenary Building 举办了 Build with AI: Build Your Own Tech News TL；DR App。这是 Google Build with AI 系列工作坊的一部分，因场地限制，报名上限为 60 人。"
+    - "Prezzee 高级软件工程师 Lovee Jain 带领大家动手做一个属于自己的 TL；DR（太长不看）科技新闻应用。参与者用 Node.js 搭建 API，借助 Google Cloud 的 Grounding with Google Search 获取并总结最新科技新闻，再部署到 Cloud Run，随时随地都能使用。"
     - "最后，大家用 Google Cloud 的无代码 Application Integration 设置了每日邮件摘要，精选的科技新闻会自动送到邮箱。"
     - "对 UTAS ICT 学生来说，这是一整晚动手实践 API 开发、云端部署和自动化的机会，结束时还能带走一个可以继续使用的应用。"
   ne:

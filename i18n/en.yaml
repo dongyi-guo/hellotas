@@ -638,8 +638,8 @@ funFitnessFactBased: "Made in"
 funFitnessFactCommunity: "Community"
 
 # Calendar feeds and the homepage's new-events panel (layouts/partials/happening-calendar.html, layouts/index.html)
-calendarFeedName: "Tasmania Welcome: ICT events"
-calendarFeedDescription: "Upcoming ICT events for students in Tasmania and online, from Tasmania Welcome."
+calendarFeedName: "ICT Futures in Tasmania: ICT events"
+calendarFeedDescription: "Upcoming ICT events for students in Tasmania and online, from ICT Futures in Tasmania."
 happeningSubscribeTitle: "Get these events in your calendar"
 happeningSubscribeText: "Subscribe once and new events appear in your calendar by themselves. Times are Hobart time."
 happeningSubscribeApple: "Apple, Outlook or other calendar"
