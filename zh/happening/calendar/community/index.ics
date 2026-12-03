@@ -3,18 +3,18 @@ VERSION:2.0
 PRODID:-//Tasmania Welcome//Happening zh//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:塔斯马尼亚欢迎：ICT活动 · 社区
+X-WR-CALNAME:塔斯马尼亚 ICT Futures：ICT 活动 · 社区
 X-WR-CALDESC:塔斯马尼亚及线上面向学生的ICT近期活动，来
- 自塔斯马尼亚欢迎网站。
+ 自塔斯马尼亚 ICT Futures 网站。
 X-WR-TIMEZONE:Australia/Hobart
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:digital-child-in-tasmania@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20261104T060000Z
 DTEND:20261104T083000Z
-SUMMARY:塔斯马尼亚的数字儿童
+SUMMARY:数字时代的塔斯马尼亚儿童
 DESCRIPTION:与教育工作者、研究人员、政策制定者和年轻人
  一起，探讨塔斯马尼亚青少年的数字包容、数字素养、
  网络安全与身心健康。提供茶点。\n\n免费 · 须提前报名
@@ -29,7 +29,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:sectalks-hobart-november-just-spoof-government@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20261110T070000Z
 DTEND:20261110T090000Z
 SUMMARY:SecTalks Hobart：直接冒充政府？

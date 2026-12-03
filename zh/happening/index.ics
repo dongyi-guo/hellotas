@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//Tasmania Welcome//Happening zh//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:塔斯马尼亚欢迎：ICT活动
+X-WR-CALNAME:塔斯马尼亚 ICT Futures：ICT 活动
 X-WR-CALDESC:塔斯马尼亚及线上面向学生的ICT近期活动，来
- 自塔斯马尼亚欢迎网站。
+ 自塔斯马尼亚 ICT Futures 网站。
 X-WR-TIMEZONE:Australia/Hobart
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:aisa-webinar-post-quantum-pki@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20261028T010000Z
 DTEND:20261028T020000Z
 SUMMARY:AISA网络研讨会：后量子密码PKI的实战抉择
@@ -27,7 +27,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ai-in-your-job-search-webinar@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20261029T010000Z
 DTEND:20261029T020000Z
 SUMMARY:求职中如何合乎道德、高效地使用AI
@@ -45,7 +45,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-career-toolkit-public-speaking@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20261103T073000Z
 DTEND:20261103T090000Z
 SUMMARY:职业工具箱：找到你的声音——新晋专业人士的公
@@ -63,10 +63,10 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:digital-child-in-tasmania@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20261104T060000Z
 DTEND:20261104T083000Z
-SUMMARY:塔斯马尼亚的数字儿童
+SUMMARY:数字时代的塔斯马尼亚儿童
 DESCRIPTION:与教育工作者、研究人员、政策制定者和年轻人
  一起，探讨塔斯马尼亚青少年的数字包容、数字素养、
  网络安全与身心健康。提供茶点。\n\n免费 · 须提前报名
@@ -81,14 +81,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:telstra-iot-fest-2026@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261204
 SUMMARY:Telstra IoT Fest 2026 黑客松
 DESCRIPTION:Telstra 与 Cisco 联合举办的物联网黑客松：最多五
  人一队，把网络信号变成解决实际问题的方案，入围队
- 伍在墨尔本路演，角逐 6\,000 澳元奖金池。UTAS 也将派队
- 参赛。\n\n免费参赛\n\nhttps://telstra.brightidea.com/TIF2026
+ 伍在墨尔本路演，角逐 6\,000 澳元奖金池，UTAS 也参与其
+ 中。\n\n免费参赛\n\nhttps://telstra.brightidea.com/TIF2026
 LOCATION:线上开发 · 决赛在墨尔本 Telstra（242 Exhibition Street
  ）
 URL:https://telstra.brightidea.com/TIF2026
@@ -98,7 +98,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:sectalks-hobart-november-just-spoof-government@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20261110T070000Z
 DTEND:20261110T090000Z
 SUMMARY:SecTalks Hobart：直接冒充政府？
@@ -114,7 +114,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-professional-year-webinar@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20261119T010000Z
 DTEND:20261119T020000Z
 SUMMARY:ACS职业年项目：在专家指导下加速你的IT职业发展
@@ -131,7 +131,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-career-toolkit-before-graduating@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20261124T073000Z
 DTEND:20261124T090000Z
 SUMMARY:职业工具箱：毕业前我希望知道的事
@@ -148,7 +148,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:aisa-webinar-attackers-use-ai@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20261125T010000Z
 DTEND:20261125T020000Z
 SUMMARY:AISA网络研讨会：当攻击者使用AI——防御者如何应
@@ -165,7 +165,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-get-a-job-in-it-support@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20261201T063000Z
 DTEND:20261201T073000Z
 SUMMARY:如何获得IT支持类工作
@@ -181,7 +181,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-beyond-graduation@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20261210T070000Z
 DTEND:20261210T080000Z
 SUMMARY:毕业之后：善用ACS会员身份助力职业发展
@@ -198,7 +198,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-get-a-job-in-data@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20270223T063000Z
 DTEND:20270223T073000Z
 SUMMARY:如何获得数据类工作：雇主看重什么
@@ -215,16 +215,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-industry-insights-beyond-ai-hype-building@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20270225T063000Z
 DTEND:20270225T073000Z
-SUMMARY:Industry Insights: Beyond the AI Hype - Building the AI-ready enter
- prise
-DESCRIPTION:Join us for the first edition of the 2027 Industry Insights ser
- ies featuring a captivating fireside chat with Richard Kendall\, Chief Dat
- a & AI Officer of AGL.\n\nFree for ACS members · $25 for non-members\n\nh
- ttps://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om00000sj
- 2IEIAY
+SUMMARY:行业洞察：超越 AI 热潮，打造 AI 就绪型企业
+DESCRIPTION:2027 年 Industry Insights 系列首场：AGL 首席数据与 A
+ I 官 Richard Kendall 的炉边对谈。\n\nACS 会员免费 · 非会员 
+ $25\n\nhttps://www.acs.org.au/cpd-education/event-detail.html?eventId=701O
+ m00000sj2IEIAY
 LOCATION:线上
 URL:https://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om000
  00sj2IEIAY
@@ -234,7 +232,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-get-a-job-in-gaming-ux@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20270504T073000Z
 DTEND:20270504T083000Z
 SUMMARY:如何进入游戏与用户体验行业：从热爱到职业

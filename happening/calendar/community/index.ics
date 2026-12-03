@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//Tasmania Welcome//Happening en//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Tasmania Welcome: ICT events · Community
+X-WR-CALNAME:ICT Futures in Tasmania: ICT events · Community
 X-WR-CALDESC:Upcoming ICT events for students in Tasmania and online\, from
-  Tasmania Welcome.
+  ICT Futures in Tasmania.
 X-WR-TIMEZONE:Australia/Hobart
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:digital-child-in-tasmania@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20261104T060000Z
 DTEND:20261104T083000Z
 SUMMARY:The Digital Child in Tasmania
@@ -29,7 +29,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:sectalks-hobart-november-just-spoof-government@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20261110T070000Z
 DTEND:20261110T090000Z
 SUMMARY:SecTalks Hobart: Just spoof the government?

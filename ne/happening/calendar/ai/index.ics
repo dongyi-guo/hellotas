@@ -3,18 +3,17 @@ VERSION:2.0
 PRODID:-//Tasmania Welcome//Happening ne//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:तस्मानियामा स्वागत: ICT क
- ार्यक्रमहरू · AI
+X-WR-CALNAME:ICT Futures in Tasmania: ICT कार्यक्रमहर
+ ू · AI
 X-WR-CALDESC:तस्मानिया र अनलाइनमा व
  िद्यार्थीका लागि आगामी ICT का
- र्यक्रमहरू\, तस्मानियामा स्
- वागतबाट।
+ र्यक्रमहरू\, ICT Futures in Tasmania बाट।
 X-WR-TIMEZONE:Australia/Hobart
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ai-in-your-job-search-webinar@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20261029T010000Z
 DTEND:20261029T020000Z
 SUMMARY:जागिर खोजीमा AI को नैतिक र 
@@ -37,7 +36,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:telstra-iot-fest-2026@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261204
 SUMMARY:Telstra IoT Fest 2026 ह्याकाथन
@@ -59,7 +58,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:aisa-webinar-attackers-use-ai@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20261125T010000Z
 DTEND:20261125T020000Z
 SUMMARY:AISA वेबिनार: आक्रमणकारीले AI
@@ -81,16 +80,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-industry-insights-beyond-ai-hype-building@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20270225T063000Z
 DTEND:20270225T073000Z
-SUMMARY:Industry Insights: Beyond the AI Hype - Building the AI-ready enter
- prise
-DESCRIPTION:Join us for the first edition of the 2027 Industry Insights ser
- ies featuring a captivating fireside chat with Richard Kendall\, Chief Dat
- a & AI Officer of AGL.\n\nFree for ACS members · $25 for non-members\n\nh
- ttps://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om00000sj
- 2IEIAY
+SUMMARY:Industry Insights: AI को हल्लाभन्दा पर\
+ , AI का लागि तयार संस्था बनाउँ
+ दै
+DESCRIPTION:2027 को Industry Insights शृङ्खलाको प
+ हिलो कार्यक्रम: AGL का Chief Data & AI Offic
+ er Richard Kendall सँग अनौपचारिक कुराक
+ ानी।\n\nACS सदस्यलाई निःशुल्क · 
+ गैरसदस्यलाई $25\n\nhttps://www.acs.org.au/cpd-educat
+ ion/event-detail.html?eventId=701Om00000sj2IEIAY
 LOCATION:अनलाइन
 URL:https://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om000
  00sj2IEIAY

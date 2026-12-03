@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//Tasmania Welcome//Happening en//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Tasmania Welcome: ICT events · UX
+X-WR-CALNAME:ICT Futures in Tasmania: ICT events · UX
 X-WR-CALDESC:Upcoming ICT events for students in Tasmania and online\, from
-  Tasmania Welcome.
+  ICT Futures in Tasmania.
 X-WR-TIMEZONE:Australia/Hobart
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:acs-get-a-job-in-gaming-ux@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20270504T073000Z
 DTEND:20270504T083000Z
 SUMMARY:How to Get a Job in Gaming & UX: From Passion to Career

@@ -3,18 +3,17 @@ VERSION:2.0
 PRODID:-//Tasmania Welcome//Happening ne//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:तस्मानियामा स्वागत: ICT क
- ार्यक्रमहरू · UX
+X-WR-CALNAME:ICT Futures in Tasmania: ICT कार्यक्रमहर
+ ू · UX
 X-WR-CALDESC:तस्मानिया र अनलाइनमा व
  िद्यार्थीका लागि आगामी ICT का
- र्यक्रमहरू\, तस्मानियामा स्
- वागतबाट।
+ र्यक्रमहरू\, ICT Futures in Tasmania बाट।
 X-WR-TIMEZONE:Australia/Hobart
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:acs-get-a-job-in-gaming-ux@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20270504T073000Z
 DTEND:20270504T083000Z
 SUMMARY:गेमिङ र UX मा जागिर कसरी पा

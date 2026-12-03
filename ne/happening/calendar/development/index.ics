@@ -3,18 +3,17 @@ VERSION:2.0
 PRODID:-//Tasmania Welcome//Happening ne//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:तस्मानियामा स्वागत: ICT क
- ार्यक्रमहरू · विकास
+X-WR-CALNAME:ICT Futures in Tasmania: ICT कार्यक्रमहर
+ ू · विकास
 X-WR-CALDESC:तस्मानिया र अनलाइनमा व
  िद्यार्थीका लागि आगामी ICT का
- र्यक्रमहरू\, तस्मानियामा स्
- वागतबाट।
+ र्यक्रमहरू\, ICT Futures in Tasmania बाट।
 X-WR-TIMEZONE:Australia/Hobart
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:telstra-iot-fest-2026@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261204
 SUMMARY:Telstra IoT Fest 2026 ह्याकाथन

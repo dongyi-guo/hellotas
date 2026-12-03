@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//Tasmania Welcome//Happening zh//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:塔斯马尼亚欢迎：ICT活动 · AI
+X-WR-CALNAME:塔斯马尼亚 ICT Futures：ICT 活动 · AI
 X-WR-CALDESC:塔斯马尼亚及线上面向学生的ICT近期活动，来
- 自塔斯马尼亚欢迎网站。
+ 自塔斯马尼亚 ICT Futures 网站。
 X-WR-TIMEZONE:Australia/Hobart
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ai-in-your-job-search-webinar@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20261029T010000Z
 DTEND:20261029T020000Z
 SUMMARY:求职中如何合乎道德、高效地使用AI
@@ -29,14 +29,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:telstra-iot-fest-2026@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261204
 SUMMARY:Telstra IoT Fest 2026 黑客松
 DESCRIPTION:Telstra 与 Cisco 联合举办的物联网黑客松：最多五
  人一队，把网络信号变成解决实际问题的方案，入围队
- 伍在墨尔本路演，角逐 6\,000 澳元奖金池。UTAS 也将派队
- 参赛。\n\n免费参赛\n\nhttps://telstra.brightidea.com/TIF2026
+ 伍在墨尔本路演，角逐 6\,000 澳元奖金池，UTAS 也参与其
+ 中。\n\n免费参赛\n\nhttps://telstra.brightidea.com/TIF2026
 LOCATION:线上开发 · 决赛在墨尔本 Telstra（242 Exhibition Street
  ）
 URL:https://telstra.brightidea.com/TIF2026
@@ -46,7 +46,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:aisa-webinar-attackers-use-ai@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20261125T010000Z
 DTEND:20261125T020000Z
 SUMMARY:AISA网络研讨会：当攻击者使用AI——防御者如何应
@@ -63,16 +63,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-industry-insights-beyond-ai-hype-building@hellotas
-DTSTAMP:20261203T163115Z
+DTSTAMP:20261203T163557Z
 DTSTART:20270225T063000Z
 DTEND:20270225T073000Z
-SUMMARY:Industry Insights: Beyond the AI Hype - Building the AI-ready enter
- prise
-DESCRIPTION:Join us for the first edition of the 2027 Industry Insights ser
- ies featuring a captivating fireside chat with Richard Kendall\, Chief Dat
- a & AI Officer of AGL.\n\nFree for ACS members · $25 for non-members\n\nh
- ttps://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om00000sj
- 2IEIAY
+SUMMARY:行业洞察：超越 AI 热潮，打造 AI 就绪型企业
+DESCRIPTION:2027 年 Industry Insights 系列首场：AGL 首席数据与 A
+ I 官 Richard Kendall 的炉边对谈。\n\nACS 会员免费 · 非会员 
+ $25\n\nhttps://www.acs.org.au/cpd-education/event-detail.html?eventId=701O
+ m00000sj2IEIAY
 LOCATION:线上
 URL:https://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om000
  00sj2IEIAY
