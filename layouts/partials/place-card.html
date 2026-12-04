@@ -23,7 +23,6 @@
       <button type="button" class="place-photo" data-caption="{{ i18n $ph.altKey }}" aria-label="{{ i18n "placePhotoEnlarge" }}: {{ i18n $ph.altKey }}">
         {{- $img := partial "img.html" (dict "src" $ph.src "width" 260) }}
         <img src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}"{{ end }} data-full="{{ $img.full }}" alt="{{ i18n $ph.altKey }}" loading="lazy" decoding="async" width="260" height="200">
-        <span class="place-photo-zoom" aria-hidden="true">🔍</span>
       </button>
     </li>
     {{ end }}

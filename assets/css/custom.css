@@ -678,8 +678,61 @@ html:has(.channel-dialog[open]) { overflow: hidden; }
   color: #1B5E20;
 }
 
+/* LinkedIn version (GDG Hobart page): LinkedIn blue, with its "in" mark and a follow button */
+.passon-bar--linkedin {
+  background: linear-gradient(120deg, #0A66C2 0%, #004182 100%);
+  box-shadow: 0 14px 34px rgba(10, 102, 194, 0.28);
+  flex-wrap: nowrap;
+  gap: 20px 24px;
+}
+.passon-li-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background: #FFFFFF;
+  color: #0A66C2;
+  font-family: Georgia, serif;
+  font-size: 28px;
+  font-weight: 800;
+}
+.passon-li-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 24px;
+  color: #0A66C2;
+  font-size: 15px;
+  text-decoration: none;
+}
+.passon-li-btn:hover { background: #E8F1FB; color: #004182; }
+
+/* "Follow on LinkedIn" under an empty Coming up (GDG Hobart page) */
+.hp-follow-li {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  padding: 10px 20px 10px 12px;
+  border-radius: 999px;
+  background: #0A66C2;
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.hp-follow-li:hover { background: #004182; }
+.hp-follow-li .linkedin-icon { width: 26px; height: 26px; border-radius: 6px; background: #FFFFFF; color: #0A66C2; font-size: 15px; }
+
 @media (max-width: 768px) {
   .passon-bar { margin-top: -76px; padding: 22px 20px; }
+  .passon-bar--linkedin { flex-wrap: wrap; }
+  .passon-li-mark { width: 44px; height: 44px; font-size: 24px; }
+  .passon-li-btn { width: 100%; justify-content: center; }
   .passon-eyebrow { font-size: 18px; }
   .passon-action { width: 100%; }
   .passon-url { flex: 1; max-width: none; }
@@ -4641,7 +4694,6 @@ html:has(.lightbox[open]) { overflow: hidden; }
 .place-photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .25s ease; }
 .place-photo:hover img, .place-photo:focus-visible img { transform: scale(1.05); }
 .place-photo:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
-.place-photo-zoom { position: absolute; right: 8px; bottom: 8px; width: 24px; height: 24px; border-radius: 50%; background: rgba(255,255,255,.9); font-size: 12px; line-height: 24px; text-align: center; }
 .place-card-meta { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 28px; align-items: start; }
 .place-map { display: flex; flex-direction: column; gap: 6px; }
 .place-map iframe { width: 100%; aspect-ratio: 16 / 10; border: 1px solid var(--border); border-radius: 14px; background: #F8FAFC; }
@@ -5633,7 +5685,6 @@ button[aria-busy="true"] { opacity: 0.6; cursor: progress; }
 .gdg-hero-row h1 { margin-bottom: 10px; }
 .gdg-hero-row .hero-sub { margin-bottom: 0; }
 .gdg-hero-logo { width: 88px; height: 88px; flex: none; border-radius: 50%; background: #FFFFFF; box-shadow: var(--tint-shadow); }
-.gdg-page { padding-bottom: 80px; }
 
 /* Speakers and organisers: on GDG cards, Happening cards and event pages (partials/event-people.html) */
 .gdg-people { margin: 0; display: grid; gap: 10px; }
@@ -5699,21 +5750,6 @@ button[aria-busy="true"] { opacity: 0.6; cursor: progress; }
 .gdg-line-people b { font-size: 10.5px; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; color: var(--brand); margin-right: 4px; }
 .gdg-line-go { font-size: 18px; color: var(--brand); }
 
-/* The LinkedIn button at the end */
-.gdg-more {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  padding: 24px 28px;
-  border-radius: 20px;
-  background: var(--tint-surface);
-  box-shadow: var(--tint-shadow);
-}
-.gdg-more .linkedin-icon { width: 44px; height: 44px; border-radius: 10px; font-size: 22px; flex: none; }
-.gdg-more-text { flex: 1; min-width: 0; }
-.gdg-more-text h2 { font-size: 20px; font-weight: 800; color: var(--text-dark); margin-bottom: 2px; }
-.gdg-more-text p { font-size: 15px; color: var(--text-mid); margin: 0; }
-.gdg-more .btn-primary { flex: none; }
 
 /* Link to the page from the events list */
 .gdg-promo {
@@ -5747,7 +5783,6 @@ button[aria-busy="true"] { opacity: 0.6; cursor: progress; }
   .gdg-row { grid-template-columns: minmax(0, 1fr); gap: 6px; }
   .gdg-card-body { padding: 18px; }
   .gdg-line { gap: 12px; padding: 12px 14px; }
-  .gdg-more { flex-direction: column; align-items: flex-start; }
   .gdg-promo { flex-wrap: wrap; }
   .gdg-promo-cta { width: 100%; padding-left: 72px; }
 }

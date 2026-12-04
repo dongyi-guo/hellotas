@@ -6,7 +6,7 @@
     Past       every GDG Hobart archive page, newest first, as cards or a list (switch remembered on this device);
                each shows the date and time, speakers and organisers, and opens the event's page
     Calendar   the Happening calendar with only GDG Hobart events, past and upcoming
-  linkedin (front matter) is GDG Hobart's LinkedIn page, for the button at the end.
+  linkedin (front matter) is GDG Hobart's LinkedIn page, for the blue bar under the title and the empty Coming up.
 */ -}}
 {{ define "main" }}
 {{- $host := "GDG Hobart" -}}
@@ -38,6 +38,18 @@
   </div>
 </section>
 
+{{- /* GDG Hobart's LinkedIn, where the share bar sits on other pages: new events are posted there first */ -}}
+<section class="container">
+  <div class="passon-bar passon-bar--linkedin">
+    <span class="passon-li-mark" aria-hidden="true">in</span>
+    <div class="passon-copy">
+      <span class="passon-eyebrow">{{ i18n "gdgMoreTitle" }}</span>
+      <p class="passon-message">{{ i18n "gdgMoreText" }}</p>
+    </div>
+    <a class="passon-btn passon-li-btn" href="{{ .Params.linkedin }}" target="_blank" rel="noopener">{{ i18n "gdgMoreButton" }} <span aria-hidden="true">↗</span><span class="sr-only"> ({{ i18n "happeningNewTab" }})</span></a>
+  </div>
+</section>
+
 {{- /* Past events, rendered here and placed by the board between its upcoming events and the calendar */ -}}
 {{- $pastHTML := "" -}}
 {{- with $past }}
@@ -50,18 +62,9 @@
     "upcoming" (dict "title" "gdgUpcomingTitle" "sub" "gdgUpcomingSub" "empty" "gdgUpcomingEmpty")
     "calendar" "gdgCalendarSub"
     "calendarTitle" "gdgCalendarTitle"
-    "middle" $pastHTML) }}
+    "middle" $pastHTML
+    "follow" .Params.linkedin) }}
 
-<div class="container gdg-page">
-  <div class="gdg-more">
-    <span class="linkedin-icon" aria-hidden="true">in</span>
-    <div class="gdg-more-text">
-      <h2>{{ i18n "gdgMoreTitle" }}</h2>
-      <p>{{ i18n "gdgMoreText" }}</p>
-    </div>
-    <a class="btn-primary" href="{{ .Params.linkedin }}" target="_blank" rel="noopener">{{ i18n "gdgMoreButton" }} <span aria-hidden="true">↗</span></a>
-  </div>
-</div>
 {{ end }}
 
 {{ define "scripts" }}

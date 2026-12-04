@@ -8,6 +8,7 @@
                 dict "title" … "sub" … "empty" …
     calendar, calendarTitle   optional i18n keys for the calendar's line and heading
     middle      optional HTML placed between the upcoming events and the calendar (the GDG page's past events)
+    follow      optional link for a "Follow on LinkedIn" button when nothing is coming up (the GDG page)
 */ -}}
 {{- $page := .page -}}
 {{- $only := .host | default "" -}}
@@ -217,6 +218,7 @@
 
     <div class="hp-empty" data-upcoming-empty hidden>
       <p>{{ i18n $keys.empty }}</p>
+      {{ with $.follow }}<a class="hp-follow-li" href="{{ . }}" target="_blank" rel="noopener"><span class="linkedin-icon" aria-hidden="true">in</span>{{ i18n "gdgFollowButton" }} <span aria-hidden="true">↗</span><span class="sr-only"> ({{ i18n "happeningNewTab" }})</span></a>{{ end }}
     </div>
 
     <div class="events-empty" data-search-empty hidden>
