@@ -121,7 +121,6 @@ awards:
       en: "The highest honours"
       zh: "最高荣誉"
       ne: "सर्वोच्च सम्मान"
-    icon: "🌟"
     items:
       - name:
           en: "2026 ICT Graduate of the Year"
@@ -155,7 +154,6 @@ awards:
       en: "Academic Excellence by major and specialisation"
       zh: "各专业方向学业卓越奖"
       ne: "मेजर र विशेषज्ञता अनुसार शैक्षिक उत्कृष्टता"
-    icon: "🎓"
     items:
       - name:
           en: "BICT Software Development"
@@ -231,7 +229,6 @@ awards:
       en: "Outstanding ICT Projects"
       zh: "杰出 ICT 项目奖"
       ne: "उत्कृष्ट ICT परियोजनाहरू"
-    icon: "💡"
     items:
       - name:
           en: "Game Development"
@@ -279,7 +276,6 @@ awards:
       en: "Students’ Choice"
       zh: "学生之选"
       ne: "विद्यार्थीको रोजाइ (Students’ Choice)"
-    icon: "🏆"
     items:
       - name:
           en: "The Inquisitor Award"
@@ -318,7 +314,6 @@ awards:
       en: "Community, industry and growth"
       zh: "社区、行业与成长"
       ne: "समुदाय, उद्योग र प्रगति"
-    icon: "🤝"
     items:
       - name:
           en: "ICT Community Spirit Award"
