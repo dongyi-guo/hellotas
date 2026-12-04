@@ -13,7 +13,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:aisa-webinar-post-quantum-pki@hellotas
-DTSTAMP:20261204T044711Z
+DTSTAMP:20261204T045126Z
 DTSTART:20261028T010000Z
 DTEND:20261028T020000Z
 SUMMARY:AISA वेबिनार: राम्रो\, बिग्रे
@@ -22,12 +22,12 @@ SUMMARY:AISA वेबिनार: राम्रो\, बिग्रे
 DESCRIPTION:Keyfactor का Tomas Gustavsson र Sven Rajala ले PKI 
  मा पोस्ट-क्वान्टम क्रिप्टो
  ग्राफी लागू गर्दा गरिने वास
- ्तविक निर्णयहरू — कुन एल्गो
- रिदम छान्ने र हाइब्रिड अपना
- उने कि नअपनाउने — बारे बताउन
- ुहुन्छ।\n\nAISA सदस्यहरूका लागि 
- निःशुल्क\n\nhttps://www.aisa.org.au/Event.aspx?EventKey=OB
- 260826
+ ्तविक निर्णयहरू\, जस्तै कुन 
+ एल्गोरिदम छान्ने र हाइब्रि
+ ड अपनाउने कि नअपनाउने\, बारे 
+ बताउनुहुन्छ।\n\nAISA सदस्यहरूक
+ ा लागि निःशुल्क\n\nhttps://www.aisa.org.au/Event
+ .aspx?EventKey=OB260826
 LOCATION:अनलाइन
 URL:https://www.aisa.org.au/Event.aspx?EventKey=OB260826
 CATEGORIES:cyber
@@ -36,7 +36,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:sectalks-hobart-november-just-spoof-government@hellotas
-DTSTAMP:20261204T044711Z
+DTSTAMP:20261204T045126Z
 DTSTART:20261110T070000Z
 DTEND:20261110T090000Z
 SUMMARY:SecTalks Hobart: सरकारकै नक्कल गर्न
@@ -57,12 +57,12 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:aisa-webinar-attackers-use-ai@hellotas
-DTSTAMP:20261204T044711Z
+DTSTAMP:20261204T045126Z
 DTSTART:20261125T010000Z
 DTEND:20261125T020000Z
 SUMMARY:AISA वेबिनार: आक्रमणकारीले AI
-  प्रयोग गर्दा — रक्षकहरूले क
- सरी जवाफ दिने
+  प्रयोग गर्दा रक्षकहरूले कस
+ री जवाफ दिने
 DESCRIPTION:SentinelOne का Brett Williams ले आपराधिक 
  समूहहरूले आक्रमणका हरेक चर
  णमा AI कसरी प्रयोग गर्छन् र नव
@@ -79,7 +79,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:sectalks-hobart-december-2026-social-night-community@hellotas
-DTSTAMP:20261204T044711Z
+DTSTAMP:20261204T045126Z
 DTSTART:20261208T070000Z
 DTEND:20261208T090000Z
 SUMMARY:SecTalks Hobart: डिसेम्बरको सामाजि
@@ -98,7 +98,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-esafety-safety-by-design@hellotas
-DTSTAMP:20261204T044711Z
+DTSTAMP:20261204T045126Z
 DTSTART:20270202T063000Z
 DTEND:20270202T073000Z
 SUMMARY:eSafety वेबिनार: Safety by Design व्यवहा
