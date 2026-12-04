@@ -23,6 +23,8 @@ def _when(value, tz) -> tuple[datetime | None, bool]:
 
 
 def parse_calendar(data: bytes | str, source: str, tz) -> list[RawEvent]:
+    if not data.strip():
+        return []  # The Events Calendar (WordPress) sends an empty body, not an empty calendar, when nothing is on
     cal = Calendar.from_ical(data)
     events = []
     for comp in cal.walk("VEVENT"):

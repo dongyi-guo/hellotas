@@ -1,0 +1,27 @@
+title:
+  en: "UTAS Orientation Week, Semester 1 2027"
+  zh: "塔斯马尼亚大学 2027 年第一学期迎新周"
+  ne: "UTAS अभिमुखीकरण सप्ताह, सेमेस्टर 1 2027"
+# The university gives the week, not session times; the program comes out in December 2026
+start: "2027-02-15T00:00:00+11:00"
+end: "2027-02-19T23:59:00+11:00"
+all_day: true
+type: "event"
+format: "in_person"
+topics: [community, annual]
+host: "University of Tasmania"
+location:
+  en: "All UTAS campuses, including Hobart and Launceston"
+  zh: "塔斯马尼亚大学各校区，包括 Hobart 和 Launceston"
+  ne: "Hobart र Launceston सहित UTAS का सबै क्याम्पस"
+cost:
+  en: "Free for UTAS students"
+  zh: "塔斯马尼亚大学学生免费"
+  ne: "UTAS विद्यार्थीलाई निःशुल्क"
+summary:
+  en: "The week before classes start: meet your course, teachers and classmates, find your way around campus and learn where to get help. Register for your sessions once the program is out."
+  zh: "开课前的一周：认识你的课程、老师和同学，熟悉校园，了解可以在哪里获得帮助。日程公布后请报名参加相应活动。"
+  ne: "कक्षा सुरु हुनुअघिको हप्ता: आफ्नो कोर्स, शिक्षक र सहपाठीसँग चिनजान गर्नुहोस्, क्याम्पस बुझ्नुहोस् र सहयोग कहाँ पाइन्छ थाहा पाउनुहोस्। कार्यक्रम सार्वजनिक भएपछि आफ्ना सत्रका लागि दर्ता गर्नुहोस्।"
+image: "/images/happening/utas-orientation-week-s1-2027/utas-orientation-week-s1-2027-1.jpg"
+url: "https://www.utas.edu.au/study/starting-at-the-university/orientation-program"
+added: "2026-12-04"

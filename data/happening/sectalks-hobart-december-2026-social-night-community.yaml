@@ -1,0 +1,28 @@
+# Added by the event collector from SecTalks Hobart on 2026-12-04.
+# Edit anything. The collector only ever changes start and end, when the organiser does.
+title:
+  en: "SecTalks Hobart: December Social Night"
+  zh: "SecTalks Hobart：12 月社交之夜"
+  ne: "SecTalks Hobart: डिसेम्बरको सामाजिक साँझ"
+start: "2026-12-08T18:00:00+11:00"
+end: "2026-12-08T20:00:00+11:00"
+type: "meetup"
+format: "in_person"
+topics: [cyber, community]
+host: "SecTalks Hobart"
+location:
+  en: "Telegraph Hotel, 19 Morrison St, Hobart"
+  zh: "Telegraph Hotel，19 Morrison St, Hobart"
+  ne: "Telegraph Hotel, 19 Morrison St, Hobart"
+cost:
+  en: "Free"
+  zh: "免费"
+  ne: "निःशुल्क"
+summary:
+  en: "SecTalks Hobart closes the year with a relaxed social night and a chat about what the group should run in 2027. No laptop needed, everyone welcome."
+  zh: "SecTalks Hobart 以一场轻松的社交之夜结束这一年，并一起讨论 2027 年想办哪些活动。无需带电脑，欢迎所有人参加。"
+  ne: "SecTalks Hobart ले रमाइलो सामाजिक साँझ र 2027 मा के-के कार्यक्रम गर्ने भन्ने छलफलसहित वर्ष बिदा गर्दैछ। ल्यापटप चाहिँदैन, सबैलाई स्वागत छ।"
+image: "/images/happening/sectalks-hobart-december-2026-social-night-community/sectalks-hobart-december-2026-social-night-community-1.jpg"
+url: "https://www.meetup.com/sectalks-hobart/events/317650370/"
+source: "sectalks-hobart"
+added: "2026-12-04"

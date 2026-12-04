@@ -1,0 +1,27 @@
+title:
+  en: "UNIHACK 2027"
+  zh: "UNIHACK 2027"
+  ne: "UNIHACK 2027"
+# UNIHACK gives the dates, not times
+start: "2027-03-12T00:00:00+11:00"
+end: "2027-03-14T23:59:00+11:00"
+all_day: true
+type: "hackathon"
+format: "hybrid"
+topics: [development, community]
+host: "UNIHACK"
+location:
+  en: "Online and in person"
+  zh: "线上及线下"
+  ne: "अनलाइन र प्रत्यक्ष"
+cost:
+  en: "Free · pre-register now"
+  zh: "免费 · 现可预先报名"
+  ne: "निःशुल्क · अहिले नै पूर्व-दर्ता गर्नुहोस्"
+summary:
+  en: "Australia's biggest student hackathon: 48 hours to build anything you like, with mentors and prizes. Open to university and TAFE students aged 18 and over, beginners included."
+  zh: "澳大利亚规模最大的学生黑客松：48 小时内自由创作，有导师指导和奖品。面向 18 岁及以上的大学和 TAFE 学生，新手也欢迎。"
+  ne: "अस्ट्रेलियाको सबैभन्दा ठूलो विद्यार्थी ह्याकाथन: मेन्टर र पुरस्कारसहित जे मन लाग्छ त्यही बनाउन 48 घण्टा। 18 वर्ष वा माथिका विश्वविद्यालय र TAFE विद्यार्थीका लागि खुला, नयाँ सिक्नेहरू पनि।"
+image: "/images/happening/unihack-2027/unihack-2027-1.jpg"
+url: "https://www.unihack.net/"
+added: "2026-12-04"

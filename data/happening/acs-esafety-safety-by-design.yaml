@@ -1,0 +1,21 @@
+title:
+  en: "eSafety Webinar: Applying Safety by Design in Practice"
+  zh: "eSafety 网络研讨会：在实践中应用“安全设计”"
+  ne: "eSafety वेबिनार: Safety by Design व्यवहारमा लागू गर्ने"
+start: "2027-02-02T17:30:00+11:00"
+end: "2027-02-02T18:30:00+11:00"
+type: "webinar"
+format: "online"
+topics: [cyber, development]
+host: "ACS"
+cost:
+  en: "Free"
+  zh: "免费"
+  ne: "निःशुल्क"
+summary:
+  en: "The eSafety Commissioner shows how to build user safety into the design and development of apps and digital products, with real case studies and a live Q&A."
+  zh: "eSafety 专员办公室介绍如何把用户安全融入应用和数字产品的设计与开发，包含真实案例和现场问答。"
+  ne: "eSafety Commissioner ले एप र डिजिटल उत्पादनको डिजाइन तथा विकासमै प्रयोगकर्ताको सुरक्षा कसरी समावेश गर्ने भन्ने वास्तविक उदाहरण र प्रत्यक्ष प्रश्नोत्तरसहित देखाउँछ।"
+image: "/images/happening/acs-esafety-safety-by-design/acs-esafety-safety-by-design-1.jpg"
+url: "https://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om00000mGfrdIAC"
+added: "2026-12-04"
