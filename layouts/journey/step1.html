@@ -55,16 +55,7 @@
             <ul class="journey-tip-list">
               {{ range . }}
               <li class="journey-tip">
-                <div class="journey-tip-head">
-                  <span class="journey-tip-icon" aria-hidden="true">
-                    <img src="{{ printf "icons/journey/%s.svg" .icon | relURL }}"
-                         alt=""
-                         width="24"
-                         height="24">
-                  </span>
-
-                  <h3>{{ i18n .titleKey }}</h3>
-                </div>
+                <h3>{{ i18n .titleKey }}</h3>
                 <p>{{ i18n .textKey | safeHTML }}</p>
               </li>
               {{ end }}

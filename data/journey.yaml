@@ -36,9 +36,9 @@ step1:
       tagClass: tag-free
       textKey: journeyStep1Priority1Text
       tips:
-        - { icon: "file-user", titleKey: journeyStep1IncomeResumeTitle, textKey: journeyStep1IncomeResumeText }
-        - { icon: "survival-income", titleKey: journeyStep1IncomeApplyTitle, textKey: journeyStep1IncomeApplyText }
-        - { icon: "delivery-work", titleKey: journeyStep1IncomeDeliveryTitle, textKey: journeyStep1IncomeDeliveryText }
+        - { titleKey: journeyStep1IncomeResumeTitle, textKey: journeyStep1IncomeResumeText }
+        - { titleKey: journeyStep1IncomeApplyTitle, textKey: journeyStep1IncomeApplyText }
+        - { titleKey: journeyStep1IncomeDeliveryTitle, textKey: journeyStep1IncomeDeliveryText }
       linksLabelKey: journeyStep1IncomeLinksLabel
       links:
         - { label: Seek, href: "https://www.seek.com.au/" }
@@ -57,9 +57,9 @@ step1:
       tagClass: tag-normal
       textKey: journeyStep1Priority2Text
       tips:
-        - { icon: "search", titleKey: journeyStep1HomeSearchTitle, textKey: journeyStep1HomeSearchText }
-        - { icon: "users", titleKey: journeyStep1HomeGroupsTitle, textKey: journeyStep1HomeGroupsText }
-        - { icon: "graduation-cap", titleKey: journeyStep1HomeAskTitle, textKey: journeyStep1HomeAskText }
+        - { titleKey: journeyStep1HomeSearchTitle, textKey: journeyStep1HomeSearchText }
+        - { titleKey: journeyStep1HomeGroupsTitle, textKey: journeyStep1HomeGroupsText }
+        - { titleKey: journeyStep1HomeAskTitle, textKey: journeyStep1HomeAskText }
       linksLabelKey: journeyStep1HomeLinksLabel
       links:
         - { label: Flatmates, href: "https://flatmates.com.au/" }
