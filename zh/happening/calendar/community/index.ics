@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:digital-child-in-tasmania@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART:20261104T060000Z
 DTEND:20261104T083000Z
 SUMMARY:数字时代的塔斯马尼亚儿童
@@ -29,7 +29,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:sectalks-hobart-november-just-spoof-government@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART:20261110T070000Z
 DTEND:20261110T090000Z
 SUMMARY:SecTalks Hobart：直接冒充政府？
@@ -40,6 +40,55 @@ DESCRIPTION:霍巴特的网络安全聚会：Ben 分享最近的一次安
 LOCATION:霍巴特Bathurst Street 108号Mathers House地下层
 URL:https://www.meetup.com/sectalks-hobart/events/317249458/
 CATEGORIES:cyber,community
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:sectalks-hobart-december-2026-social-night-community@hellotas
+DTSTAMP:20261204T043054Z
+DTSTART:20261208T070000Z
+DTEND:20261208T090000Z
+SUMMARY:SecTalks Hobart：12 月社交之夜
+DESCRIPTION:SecTalks Hobart 以一场轻松的社交之夜结束这一年
+ ，并一起讨论 2027 年想办哪些活动。无需带电脑，欢迎
+ 所有人参加。\n\n免费\n\nhttps://www.meetup.com/sectalks-hobart/eve
+ nts/317650370/
+LOCATION:Telegraph Hotel，19 Morrison St\, Hobart
+URL:https://www.meetup.com/sectalks-hobart/events/317650370/
+CATEGORIES:cyber,community
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:utas-orientation-week-s1-2027@hellotas
+DTSTAMP:20261204T043054Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270220
+SUMMARY:塔斯马尼亚大学 2027 年第一学期迎新周
+DESCRIPTION:开课前的一周：认识你的课程、老师和同学，熟
+ 悉校园，了解可以在哪里获得帮助。日程公布后请报名
+ 参加相应活动。\n\n塔斯马尼亚大学学生免费\n\nhttps://www.
+ utas.edu.au/study/starting-at-the-university/orientation-program
+LOCATION:塔斯马尼亚大学各校区，包括 Hobart 和 Launceston
+URL:https://www.utas.edu.au/study/starting-at-the-university/orientation-pr
+ ogram
+CATEGORIES:community,annual
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unihack-2027@hellotas
+DTSTAMP:20261204T043054Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:UNIHACK 2027
+DESCRIPTION:澳大利亚规模最大的学生黑客松：48 小时内自由
+ 创作，有导师指导和奖品。面向 18 岁及以上的大学和 TAF
+ E 学生，新手也欢迎。\n\n免费 · 现可预先报名\n\nhttps://w
+ ww.unihack.net/
+LOCATION:线上及线下
+URL:https://www.unihack.net/
+CATEGORIES:development,community
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:telstra-iot-fest-2026@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043053Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261204
 SUMMARY:Telstra IoT Fest 2026 Hackathon
@@ -23,6 +23,39 @@ LOCATION:Build online · finale at Telstra\, 242 Exhibition Street\, Melbou
  rne
 URL:https://telstra.brightidea.com/TIF2026
 CATEGORIES:development,data,ai
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:acs-esafety-safety-by-design@hellotas
+DTSTAMP:20261204T043053Z
+DTSTART:20270202T063000Z
+DTEND:20270202T073000Z
+SUMMARY:eSafety Webinar: Applying Safety by Design in Practice
+DESCRIPTION:The eSafety Commissioner shows how to build user safety into th
+ e design and development of apps and digital products\, with real case stu
+ dies and a live Q&A.\n\nFree\n\nhttps://www.acs.org.au/cpd-education/event
+ -detail.html?eventId=701Om00000mGfrdIAC
+LOCATION:Online
+URL:https://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om000
+ 00mGfrdIAC
+CATEGORIES:cyber,development
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unihack-2027@hellotas
+DTSTAMP:20261204T043053Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:UNIHACK 2027
+DESCRIPTION:Australia's biggest student hackathon: 48 hours to build anythi
+ ng you like\, with mentors and prizes. Open to university and TAFE student
+ s aged 18 and over\, beginners included.\n\nFree · pre-register now\n\nht
+ tps://www.unihack.net/
+LOCATION:Online and in person
+URL:https://www.unihack.net/
+CATEGORIES:development,community
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

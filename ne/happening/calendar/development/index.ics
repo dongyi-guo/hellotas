@@ -13,7 +13,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:telstra-iot-fest-2026@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261204
 SUMMARY:Telstra IoT Fest 2026 ह्याकाथन
@@ -30,6 +30,49 @@ LOCATION:अनलाइन निर्माण · फाइनल मे
  लबर्नमा Telstra\, 242 Exhibition Street
 URL:https://telstra.brightidea.com/TIF2026
 CATEGORIES:development,data,ai
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:acs-esafety-safety-by-design@hellotas
+DTSTAMP:20261204T043054Z
+DTSTART:20270202T063000Z
+DTEND:20270202T073000Z
+SUMMARY:eSafety वेबिनार: Safety by Design व्यवहा
+ रमा लागू गर्ने
+DESCRIPTION:eSafety Commissioner ले एप र डिजिटल उ
+ त्पादनको डिजाइन तथा विकासम
+ ै प्रयोगकर्ताको सुरक्षा कस
+ री समावेश गर्ने भन्ने वास्त
+ विक उदाहरण र प्रत्यक्ष प्रश
+ ्नोत्तरसहित देखाउँछ।\n\nनिःश
+ ुल्क\n\nhttps://www.acs.org.au/cpd-education/event-detail.html?eve
+ ntId=701Om00000mGfrdIAC
+LOCATION:अनलाइन
+URL:https://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om000
+ 00mGfrdIAC
+CATEGORIES:cyber,development
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unihack-2027@hellotas
+DTSTAMP:20261204T043054Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:UNIHACK 2027
+DESCRIPTION:अस्ट्रेलियाको सबैभन्द
+ ा ठूलो विद्यार्थी ह्याकाथन: 
+ मेन्टर र पुरस्कारसहित जे मन 
+ लाग्छ त्यही बनाउन 48 घण्टा। 18 
+ वर्ष वा माथिका विश्वविद्या
+ लय र TAFE विद्यार्थीका लागि खु
+ ला\, नयाँ सिक्नेहरू पनि।\n\nनि
+ ःशुल्क · अहिले नै पूर्व-दर्त
+ ा गर्नुहोस्\n\nhttps://www.unihack.net/
+LOCATION:अनलाइन र प्रत्यक्ष
+URL:https://www.unihack.net/
+CATEGORIES:development,community
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

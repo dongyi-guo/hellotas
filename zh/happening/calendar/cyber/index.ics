@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:aisa-webinar-post-quantum-pki@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART:20261028T010000Z
 DTEND:20261028T020000Z
 SUMMARY:AISA网络研讨会：后量子密码PKI的实战抉择
@@ -27,7 +27,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:sectalks-hobart-november-just-spoof-government@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART:20261110T070000Z
 DTEND:20261110T090000Z
 SUMMARY:SecTalks Hobart：直接冒充政府？
@@ -43,7 +43,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:aisa-webinar-attackers-use-ai@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART:20261125T010000Z
 DTEND:20261125T020000Z
 SUMMARY:AISA网络研讨会：当攻击者使用AI——防御者如何应
@@ -55,6 +55,39 @@ DESCRIPTION:SentinelOne的Brett Williams剖析犯罪团伙如何在攻击
 LOCATION:线上
 URL:https://www.aisa.org.au/Event.aspx?EventKey=OB281026
 CATEGORIES:cyber,ai
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:sectalks-hobart-december-2026-social-night-community@hellotas
+DTSTAMP:20261204T043054Z
+DTSTART:20261208T070000Z
+DTEND:20261208T090000Z
+SUMMARY:SecTalks Hobart：12 月社交之夜
+DESCRIPTION:SecTalks Hobart 以一场轻松的社交之夜结束这一年
+ ，并一起讨论 2027 年想办哪些活动。无需带电脑，欢迎
+ 所有人参加。\n\n免费\n\nhttps://www.meetup.com/sectalks-hobart/eve
+ nts/317650370/
+LOCATION:Telegraph Hotel，19 Morrison St\, Hobart
+URL:https://www.meetup.com/sectalks-hobart/events/317650370/
+CATEGORIES:cyber,community
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:acs-esafety-safety-by-design@hellotas
+DTSTAMP:20261204T043054Z
+DTSTART:20270202T063000Z
+DTEND:20270202T073000Z
+SUMMARY:eSafety 网络研讨会：在实践中应用“安全设计”
+DESCRIPTION:eSafety 专员办公室介绍如何把用户安全融入应用
+ 和数字产品的设计与开发，包含真实案例和现场问答。\n
+ \n免费\n\nhttps://www.acs.org.au/cpd-education/event-detail.html?eventId
+ =701Om00000mGfrdIAC
+LOCATION:线上
+URL:https://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om000
+ 00mGfrdIAC
+CATEGORIES:cyber,development
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

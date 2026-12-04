@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:telstra-iot-fest-2026@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261204
 SUMMARY:Telstra IoT Fest 2026 黑客松
@@ -23,6 +23,39 @@ LOCATION:线上开发 · 决赛在墨尔本 Telstra（242 Exhibition Street
  ）
 URL:https://telstra.brightidea.com/TIF2026
 CATEGORIES:development,data,ai
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:acs-esafety-safety-by-design@hellotas
+DTSTAMP:20261204T043054Z
+DTSTART:20270202T063000Z
+DTEND:20270202T073000Z
+SUMMARY:eSafety 网络研讨会：在实践中应用“安全设计”
+DESCRIPTION:eSafety 专员办公室介绍如何把用户安全融入应用
+ 和数字产品的设计与开发，包含真实案例和现场问答。\n
+ \n免费\n\nhttps://www.acs.org.au/cpd-education/event-detail.html?eventId
+ =701Om00000mGfrdIAC
+LOCATION:线上
+URL:https://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om000
+ 00mGfrdIAC
+CATEGORIES:cyber,development
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unihack-2027@hellotas
+DTSTAMP:20261204T043054Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:UNIHACK 2027
+DESCRIPTION:澳大利亚规模最大的学生黑客松：48 小时内自由
+ 创作，有导师指导和奖品。面向 18 岁及以上的大学和 TAF
+ E 学生，新手也欢迎。\n\n免费 · 现可预先报名\n\nhttps://w
+ ww.unihack.net/
+LOCATION:线上及线下
+URL:https://www.unihack.net/
+CATEGORIES:development,community
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:digital-child-in-tasmania@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043053Z
 DTSTART:20261104T060000Z
 DTEND:20261104T083000Z
 SUMMARY:The Digital Child in Tasmania
@@ -29,7 +29,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:sectalks-hobart-november-just-spoof-government@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043053Z
 DTSTART:20261110T070000Z
 DTEND:20261110T090000Z
 SUMMARY:SecTalks Hobart: Just spoof the government?
@@ -39,6 +39,56 @@ DESCRIPTION:Hobart's security meetup: Ben talks through a recent engagement
 LOCATION:Downstairs at Mathers House\, 108 Bathurst St\, Hobart
 URL:https://www.meetup.com/sectalks-hobart/events/317249458/
 CATEGORIES:cyber,community
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:sectalks-hobart-december-2026-social-night-community@hellotas
+DTSTAMP:20261204T043053Z
+DTSTART:20261208T070000Z
+DTEND:20261208T090000Z
+SUMMARY:SecTalks Hobart: December Social Night
+DESCRIPTION:SecTalks Hobart closes the year with a relaxed social night and
+  a chat about what the group should run in 2027. No laptop needed\, everyo
+ ne welcome.\n\nFree\n\nhttps://www.meetup.com/sectalks-hobart/events/31765
+ 0370/
+LOCATION:Telegraph Hotel\, 19 Morrison St\, Hobart
+URL:https://www.meetup.com/sectalks-hobart/events/317650370/
+CATEGORIES:cyber,community
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:utas-orientation-week-s1-2027@hellotas
+DTSTAMP:20261204T043053Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270220
+SUMMARY:UTAS Orientation Week\, Semester 1 2027
+DESCRIPTION:The week before classes start: meet your course\, teachers and 
+ classmates\, find your way around campus and learn where to get help. Regi
+ ster for your sessions once the program is out.\n\nFree for UTAS students\
+ n\nhttps://www.utas.edu.au/study/starting-at-the-university/orientation-pr
+ ogram
+LOCATION:All UTAS campuses\, including Hobart and Launceston
+URL:https://www.utas.edu.au/study/starting-at-the-university/orientation-pr
+ ogram
+CATEGORIES:community,annual
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unihack-2027@hellotas
+DTSTAMP:20261204T043053Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:UNIHACK 2027
+DESCRIPTION:Australia's biggest student hackathon: 48 hours to build anythi
+ ng you like\, with mentors and prizes. Open to university and TAFE student
+ s aged 18 and over\, beginners included.\n\nFree · pre-register now\n\nht
+ tps://www.unihack.net/
+LOCATION:Online and in person
+URL:https://www.unihack.net/
+CATEGORIES:development,community
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

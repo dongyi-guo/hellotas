@@ -13,7 +13,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:aisa-webinar-post-quantum-pki@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART:20261028T010000Z
 DTEND:20261028T020000Z
 SUMMARY:AISA वेबिनार: राम्रो\, बिग्रे
@@ -36,7 +36,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ai-in-your-job-search-webinar@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART:20261029T010000Z
 DTEND:20261029T020000Z
 SUMMARY:जागिर खोजीमा AI को नैतिक र 
@@ -59,7 +59,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-career-toolkit-public-speaking@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART:20261103T073000Z
 DTEND:20261103T090000Z
 SUMMARY:करियर टुलकिट: आफ्नो आवाज 
@@ -84,7 +84,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:digital-child-in-tasmania@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART:20261104T060000Z
 DTEND:20261104T083000Z
 SUMMARY:तस्मानियामा डिजिटल बालब
@@ -106,7 +106,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:telstra-iot-fest-2026@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261204
 SUMMARY:Telstra IoT Fest 2026 ह्याकाथन
@@ -128,7 +128,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:sectalks-hobart-november-just-spoof-government@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART:20261110T070000Z
 DTEND:20261110T090000Z
 SUMMARY:SecTalks Hobart: सरकारकै नक्कल गर्न
@@ -149,7 +149,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-professional-year-webinar@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART:20261119T010000Z
 DTEND:20261119T020000Z
 SUMMARY:ACS प्रोफेसनल इयर: विज्ञ मे
@@ -173,7 +173,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-career-toolkit-before-graduating@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART:20261124T073000Z
 DTEND:20261124T090000Z
 SUMMARY:करियर टुलकिट: स्नातक हुनु
@@ -196,7 +196,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:aisa-webinar-attackers-use-ai@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART:20261125T010000Z
 DTEND:20261125T020000Z
 SUMMARY:AISA वेबिनार: आक्रमणकारीले AI
@@ -218,7 +218,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-get-a-job-in-it-support@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART:20261201T063000Z
 DTEND:20261201T073000Z
 SUMMARY:IT सपोर्टमा जागिर कसरी पाउ
@@ -238,8 +238,27 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:sectalks-hobart-december-2026-social-night-community@hellotas
+DTSTAMP:20261204T043054Z
+DTSTART:20261208T070000Z
+DTEND:20261208T090000Z
+SUMMARY:SecTalks Hobart: डिसेम्बरको सामाजि
+ क साँझ
+DESCRIPTION:SecTalks Hobart ले रमाइलो सामाजिक
+  साँझ र 2027 मा के-के कार्यक्रम 
+ गर्ने भन्ने छलफलसहित वर्ष ब
+ िदा गर्दैछ। ल्यापटप चाहिँद
+ ैन\, सबैलाई स्वागत छ।\n\nनिःशु
+ ल्क\n\nhttps://www.meetup.com/sectalks-hobart/events/317650370/
+LOCATION:Telegraph Hotel\, 19 Morrison St\, Hobart
+URL:https://www.meetup.com/sectalks-hobart/events/317650370/
+CATEGORIES:cyber,community
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:acs-beyond-graduation@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART:20261210T070000Z
 DTEND:20261210T080000Z
 SUMMARY:स्नातकपछि: करियर सफलताका 
@@ -261,8 +280,55 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:acs-esafety-safety-by-design@hellotas
+DTSTAMP:20261204T043054Z
+DTSTART:20270202T063000Z
+DTEND:20270202T073000Z
+SUMMARY:eSafety वेबिनार: Safety by Design व्यवहा
+ रमा लागू गर्ने
+DESCRIPTION:eSafety Commissioner ले एप र डिजिटल उ
+ त्पादनको डिजाइन तथा विकासम
+ ै प्रयोगकर्ताको सुरक्षा कस
+ री समावेश गर्ने भन्ने वास्त
+ विक उदाहरण र प्रत्यक्ष प्रश
+ ्नोत्तरसहित देखाउँछ।\n\nनिःश
+ ुल्क\n\nhttps://www.acs.org.au/cpd-education/event-detail.html?eve
+ ntId=701Om00000mGfrdIAC
+LOCATION:अनलाइन
+URL:https://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om000
+ 00mGfrdIAC
+CATEGORIES:cyber,development
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:utas-orientation-week-s1-2027@hellotas
+DTSTAMP:20261204T043054Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270220
+SUMMARY:UTAS अभिमुखीकरण सप्ताह\, सेम
+ ेस्टर 1 2027
+DESCRIPTION:कक्षा सुरु हुनुअघिको हप
+ ्ता: आफ्नो कोर्स\, शिक्षक र सह
+ पाठीसँग चिनजान गर्नुहोस्\, क
+ ्याम्पस बुझ्नुहोस् र सहयोग 
+ कहाँ पाइन्छ थाहा पाउनुहोस्
+ । कार्यक्रम सार्वजनिक भएपछ
+ ि आफ्ना सत्रका लागि दर्ता गर
+ ्नुहोस्।\n\nUTAS विद्यार्थीलाई 
+ निःशुल्क\n\nhttps://www.utas.edu.au/study/starting-at-the-
+ university/orientation-program
+LOCATION:Hobart र Launceston सहित UTAS का सबै क्य
+ ाम्पस
+URL:https://www.utas.edu.au/study/starting-at-the-university/orientation-pr
+ ogram
+CATEGORIES:community,annual
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:acs-get-a-job-in-data@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART:20270223T063000Z
 DTEND:20270223T073000Z
 SUMMARY:डेटामा जागिर कसरी पाउने: 
@@ -284,7 +350,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-industry-insights-beyond-ai-hype-building@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART:20270225T063000Z
 DTEND:20270225T073000Z
 SUMMARY:Industry Insights: AI को हल्लाभन्दा पर\
@@ -304,8 +370,29 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:unihack-2027@hellotas
+DTSTAMP:20261204T043054Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:UNIHACK 2027
+DESCRIPTION:अस्ट्रेलियाको सबैभन्द
+ ा ठूलो विद्यार्थी ह्याकाथन: 
+ मेन्टर र पुरस्कारसहित जे मन 
+ लाग्छ त्यही बनाउन 48 घण्टा। 18 
+ वर्ष वा माथिका विश्वविद्या
+ लय र TAFE विद्यार्थीका लागि खु
+ ला\, नयाँ सिक्नेहरू पनि।\n\nनि
+ ःशुल्क · अहिले नै पूर्व-दर्त
+ ा गर्नुहोस्\n\nhttps://www.unihack.net/
+LOCATION:अनलाइन र प्रत्यक्ष
+URL:https://www.unihack.net/
+CATEGORIES:development,community
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:acs-get-a-job-in-gaming-ux@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART:20270504T073000Z
 DTEND:20270504T083000Z
 SUMMARY:गेमिङ र UX मा जागिर कसरी पा

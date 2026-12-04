@@ -13,7 +13,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:digital-child-in-tasmania@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART:20261104T060000Z
 DTEND:20261104T083000Z
 SUMMARY:तस्मानियामा डिजिटल बालब
@@ -35,7 +35,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:sectalks-hobart-november-just-spoof-government@hellotas
-DTSTAMP:20261204T042408Z
+DTSTAMP:20261204T043054Z
 DTSTART:20261110T070000Z
 DTEND:20261110T090000Z
 SUMMARY:SecTalks Hobart: सरकारकै नक्कल गर्न
@@ -51,6 +51,71 @@ LOCATION:Mathers House को तल्लो तला\, 108 Bathurst St\,
   होबार्ट
 URL:https://www.meetup.com/sectalks-hobart/events/317249458/
 CATEGORIES:cyber,community
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:sectalks-hobart-december-2026-social-night-community@hellotas
+DTSTAMP:20261204T043054Z
+DTSTART:20261208T070000Z
+DTEND:20261208T090000Z
+SUMMARY:SecTalks Hobart: डिसेम्बरको सामाजि
+ क साँझ
+DESCRIPTION:SecTalks Hobart ले रमाइलो सामाजिक
+  साँझ र 2027 मा के-के कार्यक्रम 
+ गर्ने भन्ने छलफलसहित वर्ष ब
+ िदा गर्दैछ। ल्यापटप चाहिँद
+ ैन\, सबैलाई स्वागत छ।\n\nनिःशु
+ ल्क\n\nhttps://www.meetup.com/sectalks-hobart/events/317650370/
+LOCATION:Telegraph Hotel\, 19 Morrison St\, Hobart
+URL:https://www.meetup.com/sectalks-hobart/events/317650370/
+CATEGORIES:cyber,community
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:utas-orientation-week-s1-2027@hellotas
+DTSTAMP:20261204T043054Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270220
+SUMMARY:UTAS अभिमुखीकरण सप्ताह\, सेम
+ ेस्टर 1 2027
+DESCRIPTION:कक्षा सुरु हुनुअघिको हप
+ ्ता: आफ्नो कोर्स\, शिक्षक र सह
+ पाठीसँग चिनजान गर्नुहोस्\, क
+ ्याम्पस बुझ्नुहोस् र सहयोग 
+ कहाँ पाइन्छ थाहा पाउनुहोस्
+ । कार्यक्रम सार्वजनिक भएपछ
+ ि आफ्ना सत्रका लागि दर्ता गर
+ ्नुहोस्।\n\nUTAS विद्यार्थीलाई 
+ निःशुल्क\n\nhttps://www.utas.edu.au/study/starting-at-the-
+ university/orientation-program
+LOCATION:Hobart र Launceston सहित UTAS का सबै क्य
+ ाम्पस
+URL:https://www.utas.edu.au/study/starting-at-the-university/orientation-pr
+ ogram
+CATEGORIES:community,annual
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unihack-2027@hellotas
+DTSTAMP:20261204T043054Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:UNIHACK 2027
+DESCRIPTION:अस्ट्रेलियाको सबैभन्द
+ ा ठूलो विद्यार्थी ह्याकाथन: 
+ मेन्टर र पुरस्कारसहित जे मन 
+ लाग्छ त्यही बनाउन 48 घण्टा। 18 
+ वर्ष वा माथिका विश्वविद्या
+ लय र TAFE विद्यार्थीका लागि खु
+ ला\, नयाँ सिक्नेहरू पनि।\n\nनि
+ ःशुल्क · अहिले नै पूर्व-दर्त
+ ा गर्नुहोस्\n\nhttps://www.unihack.net/
+LOCATION:अनलाइन र प्रत्यक्ष
+URL:https://www.unihack.net/
+CATEGORIES:development,community
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
