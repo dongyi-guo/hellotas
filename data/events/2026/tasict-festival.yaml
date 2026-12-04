@@ -62,9 +62,9 @@ linkedin_posts:
     url: "https://www.linkedin.com/posts/tasict_get-your-tickets-and-get-ready-for-tas-tech-activity-7428945685237977088-nUWM/"
   - name: "Russell Kelly"
     role:
-      en: "CEO TasICT | Founder | Advocate for Tasmania’s Digital Economy | Author Beyond The Art of War (Nov 2026)"
-      zh: "TasICT 首席执行官 | 创始人 | 塔斯马尼亚数字经济倡导者 | 《Beyond The Art of War》作者（2026 年 11 月）"
-      ne: "CEO TasICT | संस्थापक | तस्मानियाको डिजिटल अर्थतन्त्रका पक्षधर | Beyond The Art of War का लेखक (नोभेम्बर 2026)"
+      en: "Chief Executive Officer, TasICT"
+      zh: "TasICT 首席执行官"
+      ne: "TasICT का प्रमुख कार्यकारी अधिकृत"
     avatar: "/images/events/2026/tasict-festival/linkedin-russell-kelly-avatar.jpg"
     content:
       en: "Really looking forward to this year's Tas Tech Fest - especially the keynote from Incat's CEO Stephen Casey who will take us through how a company from Tasmania has been able to create the ground-breaking technology around electric ferries at scale and sell them to the world."
@@ -77,9 +77,9 @@ linkedin_posts:
     url: "https://www.linkedin.com/posts/russell-kelly-370b5b8_really-looking-forward-to-this-years-tas-activity-7428947513472352256-Vzdn/"
   - name: "David Mills"
     role:
-      en: "Technology and Transformation Delivery Leader | ICT Industry Evangelist | NFP Board Director"
-      zh: "技术与转型交付负责人 | ICT 行业倡导者 | 非营利组织董事会董事"
-      ne: "Technology and Transformation Delivery Leader | ICT Industry Evangelist | NFP Board Director"
+      en: "Technology and transformation delivery leader, NFP board director"
+      zh: "技术与转型交付负责人，非营利组织董事"
+      ne: "प्रविधि तथा रूपान्तरण कार्यान्वयन प्रमुख, गैरनाफामूलक संस्थाका सञ्चालक"
     avatar: "/images/events/2026/tasict-festival/linkedin-david-mills-avatar.jpg"
     content:
       en: "Another great TasICT event in the making with a great line up of speakers and exhibitors. Tickets going fast…"
@@ -160,9 +160,9 @@ linkedin_posts:
     url: "https://www.linkedin.com/posts/qibaofficial_tastechfest-tasict-qiba-activity-7437750266193473536-ZXpV/"
   - name: "Angus Evans"
     role:
-      en: "Senior Sales Engineer at Arctic Wolf"
+      en: "Senior Sales Engineer, Arctic Wolf"
       zh: "Arctic Wolf 高级销售工程师"
-      ne: "Senior Sales Engineer, Arctic Wolf"
+      ne: "Arctic Wolf का Senior Sales Engineer"
     avatar: "/images/events/2026/tasict-festival/linkedin-angus-evans-avatar.jpg"
     content:
       en: "I'm rather excited to be presenting at Tas TechFest next week."
@@ -175,9 +175,9 @@ linkedin_posts:
     url: "https://www.linkedin.com/posts/angus-evans-07509598_summary-tas-tech-fest-2026-activity-7438039105441075201-rJ8A/"
   - name: "Rebecca Chabot, PhD, MAICD"
     role:
-      en: "Wellbeing Strategist | Translating Neuroscience for Leaders | TEDx Hobart Speaker"
-      zh: "身心健康策略顾问 | 面向领导者的神经科学转译者 | TEDx Hobart 演讲人"
-      ne: "Wellbeing Strategist | Translating Neuroscience for Leaders | TEDx Hobart Speaker"
+      en: "Wellbeing strategist, TEDx Hobart speaker"
+      zh: "身心健康策略顾问，TEDx Hobart 演讲人"
+      ne: "वेलबिइङ रणनीतिकार, TEDx Hobart वक्ता"
     avatar: "/images/events/2026/tasict-festival/linkedin-rebecca-chabot-avatar.jpg"
     images:
       - "/images/events/2026/tasict-festival/linkedin-rebecca-chabot-1.jpg"
@@ -194,9 +194,9 @@ linkedin_posts:
     url: "https://www.linkedin.com/posts/rebecca-chabot-phd-maicd-47b689_are-you-ready-for-tas-tech-fest-2026-i-activity-7439080718883983360-MUTl/"
   - name: "Neil McGregor"
     role:
-      en: "Founder at You Mimic AI"
+      en: "Founder, You Mimic AI"
       zh: "You Mimic AI 创始人"
-      ne: "Founder, You Mimic AI"
+      ne: "You Mimic AI का संस्थापक"
     avatar: "/images/events/2026/tasict-festival/linkedin-neil-mcgregor-avatar.jpg"
     content:
       en: "I'm excited to speak at #TasTechFest2026 tomorrow in #Hobart"
@@ -226,9 +226,9 @@ linkedin_posts:
     url: "https://www.linkedin.com/posts/tasict_tastechfest26-activity-7439487777743908864-B-eG/"
   - name: "Intuit Technologies"
     role:
-      en: "National IT services with local teams. From advisory and security to AI and managed services."
-      zh: "全国 IT 服务，本地团队交付。涵盖咨询、安全、人工智能与托管服务。"
-      ne: "स्थानीय टोलीसहित राष्ट्रिय IT सेवाहरू। सल्लाह, सुरक्षा, AI र व्यवस्थापित सेवाहरूसम्म।"
+      en: "National IT services with local teams"
+      zh: "全国 IT 服务，本地团队交付"
+      ne: "स्थानीय टोलीसहितको राष्ट्रिय IT सेवा"
     avatar: "/images/events/2026/tasict-festival/linkedin-intuit-technologies-avatar.jpg"
     images:
       - "/images/events/2026/tasict-festival/linkedin-intuit-technologies-1.jpg"
@@ -243,9 +243,9 @@ linkedin_posts:
     url: "https://www.linkedin.com/posts/intuit-technologies_tastechfest-builtforthefullcourt-intuittechnologies-activity-7439615514546515968-CZui/"
   - name: "Luoyan Wei"
     role:
-      en: "Web Developer | UTAS Valedictorian 2026 | Senior Software Engineer & Project Manager | AV | AI"
-      zh: "Web 开发者 | UTAS 2026 届毕业生代表 | 高级软件工程师与项目经理 | AV | AI"
-      ne: "Web Developer | UTAS Valedictorian 2026 | Senior Software Engineer & Project Manager | AV | AI"
+      en: "Web developer, UTAS valedictorian 2026"
+      zh: "Web 开发者，UTAS 2026 届毕业生代表"
+      ne: "वेब डेभलपर, UTAS 2026 को भ्यालेडिक्टोरियन"
     avatar: "/images/events/2026/tasict-festival/linkedin-luoyan-wei-avatar.jpg"
     images:
       - "/images/events/2026/tasict-festival/linkedin-luoyan-wei-1.jpg"
@@ -263,9 +263,9 @@ linkedin_posts:
     url: "https://www.linkedin.com/posts/luoyan-wei-9693842b2_my-experience-at-tasict-2026-today-i-had-activity-7440003393202532353-LsSc/"
   - name: "Neil McGregor"
     role:
-      en: "Founder at You Mimic AI"
+      en: "Founder, You Mimic AI"
       zh: "You Mimic AI 创始人"
-      ne: "Founder, You Mimic AI"
+      ne: "You Mimic AI का संस्थापक"
     avatar: "/images/events/2026/tasict-festival/linkedin-neil-mcgregor-avatar.jpg"
     images:
       - "/images/events/2026/tasict-festival/linkedin-neil-mcgregor-panel-1.jpg"
@@ -281,9 +281,9 @@ linkedin_posts:
     url: "https://www.linkedin.com/posts/neiljmcgregor_ttfg6-ai-tasmania-activity-7440162064960176128-eFj4/"
   - name: "Kyle Robinson"
     role:
-      en: "Head of ICT Strategy and Operations | Tasmanian Aboriginal Centre"
+      en: "Head of ICT Strategy and Operations, Tasmanian Aboriginal Centre"
       zh: "Tasmanian Aboriginal Centre ICT 战略与运营负责人"
-      ne: "Head of ICT Strategy and Operations | Tasmanian Aboriginal Centre"
+      ne: "Tasmanian Aboriginal Centre का ICT रणनीति तथा सञ्चालन प्रमुख"
     avatar: "/images/events/2026/tasict-festival/linkedin-kyle-robinson-avatar.jpg"
     images:
       - "/images/events/2026/tasict-festival/linkedin-kyle-robinson-1.jpg"

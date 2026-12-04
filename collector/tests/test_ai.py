@@ -156,3 +156,13 @@ def test_ai_answers_are_cached(site, monkeypatch):
     again = fake("anthropic")
     _, result = run_with(site, "anthropic", again)
     assert again.requests == [] and result.ai["cache_hits"] == 2
+
+
+def test_only_models_that_have_a_fallback_ask_for_one(site, monkeypatch):
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "test")
+    for model, asks in (("claude-opus-5-5", True), ("claude-haiku-5-5", False)):
+        monkeypatch.setenv("COLLECTOR_MODEL", model)  # also checks the variable overrides sources.yaml
+        client = fake("anthropic")
+        run_with(site, "anthropic", client)
+        assert client.requests[0]["model"] == model
+        assert ("fallbacks" in client.requests[0]) is asks
