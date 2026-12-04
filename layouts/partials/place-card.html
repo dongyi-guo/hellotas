@@ -69,8 +69,13 @@
       {{ if and .pins $p.groups }}
       {{ $pins := slice }}
       {{ range $p.groups.list }}{{ range .items }}{{ $it := . }}{{ with .at }}{{ $pins = $pins | append (dict "name" $it.name "href" $it.href "venue" ($it.venue | default "") "lat" (index . 0) "lng" (index . 1)) }}{{ end }}{{ end }}{{ end }}
-      <div class="place-pin-map" role="region" aria-label="{{ i18n "placeMapTitle" }}: {{ i18n $p.titleKey }}" data-pins="{{ $pins | jsonify }}" data-fallback="{{ $iframe }}" data-club-page="{{ i18n "placeMapClubPage" }}" data-contact="{{ i18n "placeMapContact" }}"><noscript>{{ $iframe | safeHTML }}</noscript></div>
-      <p class="place-map-hint">{{ replace (i18n "placeMapPinsHint") "{n}" (string (len $pins)) }}</p>
+      
+      {{ $pageKey := .pageKey | default "placeMapClubPage" }}
+      {{ $contactKey := .contactKey | default "placeMapContact" }}
+      {{ $pinsHintKey := .pinsHintKey | default "placeMapPinsHint" }}
+      <div class="place-pin-map" role="region" aria-label="{{ i18n "placeMapTitle" }}: {{ i18n $p.titleKey }}" data-pins="{{ $pins | jsonify }}" data-fallback="{{ $iframe }}" data-club-page="{{ i18n $pageKey }}" data-contact="{{ i18n $contactKey }}"><noscript>{{ $iframe | safeHTML }}</noscript></div>
+      <p class="place-map-hint">{{ replace (i18n $pinsHintKey) "{n}" (string (len $pins)) }}</p>
+
       {{ else }}
       <iframe title="{{ $mapTitle }}" data-map-src="{{ $mapURL }}" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
       <noscript>{{ $iframe | safeHTML }}</noscript>

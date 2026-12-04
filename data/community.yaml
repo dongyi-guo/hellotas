@@ -296,3 +296,90 @@ sections:
             - { labelKey: journeyStep2WhereLabel, valueKey: journeyStep3GccWhere }
             - { labelKey: journeyStep3WhoLabel, valueKey: journeyStep3GccWho }
             - { labelKey: journeyStep2LinkLabel, valueKey: journeyStep3GccLink, href: "https://gccare.au/" }
+
+        - id: libraries-tasmania
+          titleKey: journeyStep3LibrariesTitle
+          tags:
+            - { key: tagVolunteer, class: tag-type }
+            - { key: tagCommunity, class: tag-free }
+          textKey: journeyStep3LibrariesText
+          photos:
+            - { src: images/journey/libraries-tasmania/libraries-tas1.jpg, altKey: journeyStep3LibrariesPhoto1Alt }
+            - { src: images/journey/libraries-tasmania/libraries-tas2.jpg, altKey: journeyStep3LibrariesPhoto2Alt }
+            - { src: images/journey/libraries-tasmania/libraries-tas3.jpg, altKey: journeyStep3LibrariesPhoto3Alt }
+            - { src: images/journey/libraries-tasmania/libraries-tas4.jpg, altKey: journeyStep3LibrariesPhoto4Alt }
+          map:
+            query: "Libraries Tasmania"
+            zoom: 7
+            pins: true
+            pageKey: placeMapLibraryPage
+            contactKey: placeMapLibraryContact
+            pinsHintKey: placeMapLibraryPinsHint
+          details:
+            - { labelKey: journeyStep2WhenLabel, valueKey: journeyStep3LibrariesWhen }
+            - { labelKey: journeyStep2WhereLabel, valueKey: journeyStep3LibrariesWhere }
+            - { labelKey: journeyStep3WhoLabel, valueKey: journeyStep3LibrariesWho }
+            - { labelKey: journeyStep2LinkLabel, valueKey: journeyStep3LibrariesLink, href: "https://libraries.tas.gov.au/" }
+          groups:
+            labelKey: journeyStep3LibrariesListLabel
+            list:
+              - titleKey: journeyStep3LibrariesRegion1
+                items:
+                  - { name: "Hobart Library", href: "https://libraries.tas.gov.au/locations/hobart-library/", at: [-42.8820, 147.3255] }
+                  - { name: "Kingston Library", href: "https://libraries.tas.gov.au/locations/kingston-library/", at: [-42.9750, 147.3090] }
+                  - { name: "Glenorchy Library", href: "https://libraries.tas.gov.au/locations/glenorchy-library/", at: [-42.8330, 147.2750] }
+                  - { name: "Rosny Library", href: "https://libraries.tas.gov.au/locations/rosny-library/", at: [-42.8660, 147.3710] }
+                  - { name: "Bridgewater Library", href: "https://libraries.tas.gov.au/locations/bridgewater-library/", at: [-42.7380, 147.2350] }
+                  - { name: "New Norfolk Library", href: "https://libraries.tas.gov.au/locations/new-norfolk-library/", at: [-42.7820, 147.0620] }
+                  - { name: "Huonville Library", href: "https://libraries.tas.gov.au/locations/huonville-library/", at: [-43.0310, 147.0490] }
+                  - { name: "Cygnet Library", href: "https://libraries.tas.gov.au/locations/cygnet-library/", at: [-43.1610, 147.0770] }
+                  - { name: "Geeveston Library", href: "https://libraries.tas.gov.au/locations/geeveston-library/", at: [-43.1640, 146.9250] }
+                  - { name: "Sorell Library", href: "https://libraries.tas.gov.au/locations/sorell-library/", at: [-42.7820, 147.5620] }
+                  - { name: "Tasman Library", href: "https://libraries.tas.gov.au/locations/tasman-library/", at: [-43.0960, 147.7440] }
+              - titleKey: journeyStep3LibrariesRegion2
+                items:
+                  - { name: "Launceston Library", href: "https://libraries.tas.gov.au/locations/launceston-library/", at: [-41.4370, 147.1370] }
+                  - { name: "Ravenswood Library", href: "https://libraries.tas.gov.au/locations/ravenswood-library/", at: [-41.4210, 147.1710] }
+                  - { name: "Kinimathatakinta/George Town Library", href: "https://libraries.tas.gov.au/locations/", at: [-41.1060, 146.8230] }
+                  - { name: "Beaconsfield Library", href: "https://libraries.tas.gov.au/locations/beaconsfield-library/", at: [-41.2020, 146.8170] }
+                  - { name: "Exeter Library", href: "https://libraries.tas.gov.au/locations/exeter-library/", at: [-41.3000, 146.9520] }
+                  - { name: "Lilydale Library", href: "https://libraries.tas.gov.au/locations/lilydale-library/", at: [-41.2500, 147.2150] }
+                  - { name: "Scottsdale Library", href: "https://libraries.tas.gov.au/locations/scottsdale-library/", at: [-41.1600, 147.5160] }
+                  - { name: "Bridport Library", href: "https://libraries.tas.gov.au/locations/bridport-library/", at: [-41.0030, 147.3920] }
+                  - { name: "Ringarooma Library", href: "https://libraries.tas.gov.au/locations/ringarooma-library/", at: [-41.2410, 147.7360] }
+                  - { name: "Deloraine Library", href: "https://libraries.tas.gov.au/locations/deloraine-library/", at: [-41.5250, 146.6570] }
+                  - { name: "Westbury Library", href: "https://libraries.tas.gov.au/locations/westbury-library/", at: [-41.5290, 146.8390] }
+                  - { name: "Longford Library", href: "https://libraries.tas.gov.au/locations/longford-library/", at: [-41.5960, 147.1210] }
+              - titleKey: journeyStep3LibrariesRegion3
+                items:
+                  - { name: "Burnie Library", href: "https://libraries.tas.gov.au/locations/burnie-library/", at: [-41.0520, 145.9060] }
+                  - { name: "Devonport Library", href: "https://libraries.tas.gov.au/locations/devonport-library/", at: [-41.1780, 146.3600] }
+                  - { name: "Ulverstone Library", href: "https://libraries.tas.gov.au/locations/ulverstone-library/", at: [-41.1580, 146.1710] }
+                  - { name: "Penguin Library", href: "https://libraries.tas.gov.au/locations/penguin-library/", at: [-41.1140, 146.0730] }
+                  - { name: "Wynyard Library", href: "https://libraries.tas.gov.au/locations/wynyard-library/", at: [-40.9890, 145.7270] }
+                  - { name: "Smithton Library", href: "https://libraries.tas.gov.au/locations/smithton-library/", at: [-40.8410, 145.1250] }
+                  - { name: "Latrobe Library", href: "https://libraries.tas.gov.au/locations/latrobe-library/", at: [-41.2370, 146.4120] }
+                  - { name: "Sheffield Library", href: "https://libraries.tas.gov.au/locations/sheffield-library/", at: [-41.3820, 146.3250] }
+              - titleKey: journeyStep3LibrariesRegion4
+                items:
+                  - { name: "St Helens Library", href: "https://libraries.tas.gov.au/locations/st-helens-library/", at: [-41.3210, 148.2490] }
+                  - { name: "St Marys Library", href: "https://libraries.tas.gov.au/locations/st-marys-library/", at: [-41.5790, 148.1850] }
+                  - { name: "Bicheno Library", href: "https://libraries.tas.gov.au/locations/bicheno-library/", at: [-41.8750, 148.3030] }
+                  - { name: "Swansea Library", href: "https://libraries.tas.gov.au/locations/swansea-library/", at: [-42.1250, 148.0750] }
+                  - { name: "Orford Library", href: "https://libraries.tas.gov.au/locations/orford-library/", at: [-42.5590, 147.8730] }
+              - titleKey: journeyStep3LibrariesRegion5
+                items:
+                  - { name: "Queenstown Library", href: "https://libraries.tas.gov.au/locations/queenstown-library/", at: [-42.0800, 145.5560] }
+                  - { name: "Rosebery Library", href: "https://libraries.tas.gov.au/locations/rosebery-library/", at: [-41.7780, 145.5390] }
+                  - { name: "Zeehan Library", href: "https://libraries.tas.gov.au/locations/zeehan-library/", at: [-41.8840, 145.3370] }
+                  - { name: "Strahan Library", href: "https://libraries.tas.gov.au/locations/strahan-library/", at: [-42.1520, 145.3270] }
+              - titleKey: journeyStep3LibrariesRegion6
+                items:
+                  - { name: "Campbell Town Library", href: "https://libraries.tas.gov.au/locations/campbell-town-library/", at: [-41.9300, 147.4930] }
+                  - { name: "Oatlands Library", href: "https://libraries.tas.gov.au/locations/oatlands-library/", at: [-42.3000, 147.3710] }
+                  - { name: "Bothwell Library", href: "https://libraries.tas.gov.au/locations/bothwell-library/", at: [-42.3830, 147.0080] }
+              - titleKey: journeyStep3LibrariesRegion7
+                items:
+                  - { name: "Currie Library", href: "https://libraries.tas.gov.au/locations/currie-library/", at: [-39.9300, 143.8540] }
+                  - { name: "Whitemark Library", href: "https://libraries.tas.gov.au/locations/whitemark-library/", at: [-40.1210, 148.0180] }
+                  - { name: "Bruny Online", href: "https://libraries.tas.gov.au/locations/bruny-online/", at: [-43.3180, 147.3200] }
