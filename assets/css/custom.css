@@ -2912,7 +2912,7 @@ img.author-avatar {
   }
 }
 
-/* Homepage — sources & acknowledgements (issue #20) */
+/* Homepage: sources & acknowledgements (issue #20) */
 .home-sources {
   background: #FFFFFF;
   border-top: 1px solid var(--border);
@@ -3814,7 +3814,7 @@ html:has(.lightbox[open]) { overflow: hidden; }
   .mobile-menu { padding: 10px 16px 16px; }
 }
 
-/* ===== Journey Step 2 — intro and voices ===== */
+/* ===== Journey Step 2: intro and voices ===== */
 .journey-why {
   background: var(--tint-surface);
   box-shadow: var(--tint-shadow);
@@ -3841,7 +3841,7 @@ html:has(.lightbox[open]) { overflow: hidden; }
   margin-bottom: 56px;
 }
 
-/* ===== Journey Step 2 — tips ===== */
+/* ===== Journey Step 2: tips ===== */
 .journey-tips {
   margin-bottom: 24px;
 }

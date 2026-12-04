@@ -165,7 +165,7 @@
       {{ with .Params.student_voice }}
       <figure class="voice-feature">
         <blockquote>{{ . }}</blockquote>
-        {{ with $.Params.student_role }}<figcaption>— {{ . }}</figcaption>{{ end }}
+        {{ with $.Params.student_role }}<figcaption>{{ . }}</figcaption>{{ end }}
       </figure>
       {{ else }}
       <div class="lp-empty">
@@ -274,7 +274,7 @@
         <span class="linkedin-label">{{ .Params.voice_label | default (i18n "studentVoice") }}</span>
       </div>
       <p class="voice-quote">"{{ .Params.student_voice }}"</p>
-      <p class="voice-role">— {{ .Params.student_role }}</p>
+      <p class="voice-role">{{ .Params.student_role }}</p>
     </div>
   </div>
   {{ end }}

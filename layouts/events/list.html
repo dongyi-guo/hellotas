@@ -159,7 +159,7 @@
             <span class="linkedin-label">{{ $event.Params.voice_label | default (i18n "studentVoice") }}</span>
           </div>
           <p class="voice-quote">"{{ . }}"</p>
-          <p class="voice-role">— {{ $event.Params.student_role }}</p>
+          <p class="voice-role">{{ $event.Params.student_role }}</p>
         </div>
         {{ else }}
         {{/* No quote: point to the LinkedIn posts instead, or show nothing rather than an empty box */}}

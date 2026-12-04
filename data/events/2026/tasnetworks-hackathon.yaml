@@ -118,7 +118,7 @@ linkedin_posts:
     content:
       en: "Today we launched the TasNetworks x University of Tasmania x Amazon Web Services (AWS) Open Innovation Hackathon – uniting students, industry, government and technology leaders to tackle real-world challenges facing our network here in Tasmania."
       zh: "今天，我们启动了 TasNetworks × 塔斯马尼亚大学 × 亚马逊云科技（AWS）开放创新黑客松，联合学生、产业、政府和技术领袖，共同应对塔斯马尼亚电网面临的现实挑战。"
-      ne: "आज हामीले TasNetworks x University of Tasmania x Amazon Web Services (AWS) Open Innovation Hackathon सुरु गर्‍यौं — विद्यार्थी, उद्योग, सरकार र प्रविधि नेतृत्वलाई तस्मानियाको सञ्जालका वास्तविक चुनौती समाधान गर्न एकसाथ ल्याउँदै।"
+      ne: "आज हामीले TasNetworks x University of Tasmania x Amazon Web Services (AWS) Open Innovation Hackathon सुरु गर्‍यौं, जसले विद्यार्थी, उद्योग, सरकार र प्रविधि नेतृत्वलाई तस्मानियाको सञ्जालका वास्तविक चुनौती समाधान गर्न एकसाथ ल्याउँछ।"
     summary:
       en: "TasNetworks CEO Renée Anderson marked the launch of the three-day Open Innovation Hackathon, noting that more than 50 UTAS ICT students would work on challenges written by TasNetworks staff, with Minister Madeleine Ogilvie attending the opening."
       zh: "TasNetworks 首席执行官 Renée Anderson 宣布为期三天的开放创新黑客松启动，50 多名 UTAS 信息与通信技术学生将处理由 TasNetworks 员工提出的课题，塔斯马尼亚创新、科学与数字经济部长 Madeleine Ogilvie 出席了启动仪式。"
@@ -151,9 +151,9 @@ linkedin_posts:
       - "/images/events/2026/tasnetworks-hackathon/linkedin-samin-rahman-srabon-1.jpg"
       - "/images/events/2026/tasnetworks-hackathon/linkedin-samin-rahman-srabon-2.jpg"
     content:
-      en: "We came second at the TasNetworks Open Innovation Hackathon 2026 — and what a ride it was."
-      zh: "我们在 2026 年 TasNetworks 开放创新黑客松中获得第二名——这段经历非常精彩。"
-      ne: "हामी 2026 को TasNetworks Open Innovation Hackathon मा दोस्रो भयौं — र यो यात्रा अद्भुत रह्यो।"
+      en: "We came second at the TasNetworks Open Innovation Hackathon 2026, and what a ride it was."
+      zh: "我们在 2026 年 TasNetworks 开放创新黑客松中获得第二名，这段经历非常精彩。"
+      ne: "हामी 2026 को TasNetworks Open Innovation Hackathon मा दोस्रो भयौं, र यो यात्रा अद्भुत रह्यो।"
     summary:
       en: "Samin Rahman Srabon wrote about finishing second at a first hackathon with teammates Neil Edriane Lerin, Mahad Ahmed and Minerva V., after building TasSocial to help relocating TasNetworks employees settle in and belong."
       zh: "Samin Rahman Srabon 回顾了自己参加的首场黑客松：与队友 Neil Edriane Lerin、Mahad Ahmed 和 Minerva V. 获得第二名，并开发了 TasSocial，帮助迁居塔斯马尼亚的 TasNetworks 员工安顿并建立归属感。"
@@ -189,7 +189,7 @@ linkedin_posts:
     summary:
       en: "Hosna Ara Begum said Team 7 won with ThreatBrief AI, a prototype for automated threat intelligence built on AWS and Amazon Bedrock during a 72-hour challenge, and thanked TasNetworks, AWS and the University of Tasmania."
       zh: "Hosna Ara Begum 表示，第 7 队凭借 ThreatBrief AI 获胜。该原型在 72 小时课题中基于 AWS 和 Amazon Bedrock 构建，用于自动化威胁情报，并感谢 TasNetworks、AWS 和塔斯马尼亚大学。"
-      ne: "Hosna Ara Begum ले टोली 7 ले ThreatBrief AI बाट जितेको बताउनुभयो — 72 घण्टाको चुनौतीमा AWS र Amazon Bedrock मा बनेको स्वचालित खतरा खुफिया प्रोटोटाइप। उहाँले TasNetworks, AWS र University of Tasmania लाई धन्यवाद दिनुभयो।"
+      ne: "Hosna Ara Begum ले टोली 7 ले ThreatBrief AI बाट जितेको बताउनुभयो: 72 घण्टाको चुनौतीमा AWS र Amazon Bedrock मा बनेको स्वचालित खतरा खुफिया प्रोटोटाइप। उहाँले TasNetworks, AWS र University of Tasmania लाई धन्यवाद दिनुभयो।"
     url: "https://www.linkedin.com/posts/habegum_tasnetworks-aws-utas-activity-7466635749598240768-sJnL/"
   - name: "TasNetworks"
     role:
