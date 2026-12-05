@@ -127,7 +127,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git push -u origin "$BRANCH"
+          git push --force-with-lease -u origin "$BRANCH"  # it may have started again from main (see above)
           {
             echo "The event collector found these events. Review them, edit anything in this branch, then merge."
             echo
