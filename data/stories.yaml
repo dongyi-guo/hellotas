@@ -42,6 +42,16 @@ items:
     source: utas
     url: https://www.utas.edu.au/about/news-and-stories/articles/2026/rising-star-win-caps-standout-night-at-tasict-awards
 
+  - year: 2026
+    name: Juman Ashfi
+    title: { en: "Bachelor of ICT graduate · Sustainability placement", zh: "ICT 学士毕业生 · 可持续发展实习", ne: "Bachelor of ICT स्नातक · दिगोपन प्लेसमेन्ट" }
+    tagKey: storyTagGraduate
+    quote: "It shifted my perspective to see technology not just as an operational tool, but as a crucial enabler for environmental responsibility…"
+    image: images/stories/juman-ashfi.jpg
+    imagePosition: "50% 25%"
+    source: utas
+    url: https://www.utas.edu.au/about/news-and-stories/articles/2026/juman-fought-invasive-weeds-with-computer-science-during-grass-roots-sustainability-placement
+
   - id: ashik-cyberquiz-2026
     year: 2026
     name: MD Ashik Mahmud

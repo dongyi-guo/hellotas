@@ -21,6 +21,9 @@ image: "/images/events/2026/tasnetworks-hackathon/tasnetworks-hackathon-2026-cov
 gallery:
   - "/images/events/2026/tasnetworks-hackathon/tasnetworks-hackathon-2026-1.jpg"
   - "/images/events/2026/tasnetworks-hackathon/tasnetworks-hackathon-2026-2.jpg"
+  # From the University of Tasmania's story naming the winners (see references)
+  - "/images/events/2026/tasnetworks-hackathon/utas-winning-team.jpg"
+  - "/images/events/2026/tasnetworks-hackathon/utas-teams-at-work.jpg"
 about:
   en:
     - "The TasNetworks x UTAS x AWS Hackathon 2026 was a three-day industry collaboration held from 25 May 2026 at The Forest, the University of Tasmania's inner-city hub in Hobart. Organised by TasNetworks, the University of Tasmania (UTAS) School of ICT, and Amazon Web Services (AWS), the event challenged students to develop innovative technology solutions to real-world problems facing Tasmania's electricity network."
@@ -28,6 +31,7 @@ about:
     - "Fifty UTAS students worked in teams to address seven industry challenges identified by TasNetworks employees through the organisation's internal Think Tank program. These challenges covered areas such as network data modelling, customer design processes, asset identification, and protecting threatened bird species. Students explored how cloud computing, artificial intelligence, and emerging technologies could be applied to these practical challenges."
     - "Over three days, participating teams collaborated to design, develop, and present prototype solutions. One example was GridMind AI, developed by a five-member student team to address the management of more than 800 technical documents used by TasNetworks field workers. The prototype used AWS serverless technologies to identify document quality issues, support expert review, and make approved technical information easier to search and access."
     - "A judging panel representing TasNetworks, UTAS, and AWS evaluated the teams based on their understanding of the challenges, critical thinking, teamwork, system architecture, technical ambition, feasibility, and presentation skills."
+    - "Brian Taylor, Hosna Ara Begum, Ngoc Tuan Cao and Jannat Un Nayeem Iqra were named the winning team. Head of School Professor Nicole Herbert said the result showed what students can do when learning meets real industry need: “Hackathons like this help students turn STEM learning into real capability.”"
     - "The announced prizes included paid internship opportunities with TasNetworks for the winning team, Amazon vouchers provided by AWS, and an opportunity for the second-placed team to have lunch with TasNetworks executives. Several challenge statements were also expected to be developed further through School of ICT final-year projects in Semester 2 2026 and Semester 1 2027."
     - "For UTAS students, the hackathon demonstrated the value of applying academic knowledge to real industry problems within a limited timeframe. It provided practical experience in cloud-based solution development, collaborative problem-solving, technical communication, and presenting ideas to industry professionals. The event also highlighted opportunities to build professional networks, gain industry exposure, and explore potential career pathways in Tasmania's technology and energy sectors."
   zh:
@@ -36,6 +40,7 @@ about:
     - "50 名 UTAS 学生分组应对七项行业挑战，这些挑战由 TasNetworks 员工通过公司内部的 Think Tank 计划提出，涵盖电网数据建模、客户设计流程、资产识别和保护受威胁鸟类等领域。学生们探讨了如何把云计算、人工智能和新兴技术用于这些实际问题。"
     - "三天里，各团队协作设计、开发并展示原型方案。例如，一支五人学生团队开发了 GridMind AI，用来管理 TasNetworks 一线员工使用的 800 多份技术文档。这个原型利用 AWS 无服务器技术识别文档质量问题、支持专家审核，并让经过审批的技术信息更容易搜索和查阅。"
     - "由 TasNetworks、UTAS 和 AWS 代表组成的评审团，根据对挑战的理解、批判性思维、团队合作、系统架构、技术雄心、可行性和展示能力对各团队进行评审。"
+    - "Brian Taylor、Hosna Ara Begum、Ngoc Tuan Cao 和 Jannat Un Nayeem Iqra 组成的团队获得冠军。ICT 学院院长 Nicole Herbert 教授表示，这一结果说明了学习与真实行业需求结合时学生能做到什么：“这样的黑客松帮助学生把 STEM 学习转化为真正的能力。”"
     - "公布的奖励包括：冠军团队获得 TasNetworks 带薪实习机会，AWS 提供亚马逊购物券，亚军团队获得与 TasNetworks 高管共进午餐的机会。部分挑战题目还预计会在 2026 年第二学期和 2027 年第一学期通过 ICT 学院的毕业设计项目继续推进。"
     - "对 UTAS 学生来说，这次黑客松说明了在有限时间内把课堂知识用于解决真实行业问题的价值。学生积累了云端方案开发、协作解决问题、技术沟通和向业界人士展示想法的实践经验。活动也让他们有机会建立职业人脉、接触行业，并探索塔斯马尼亚科技和能源领域的职业道路。"
   ne:
@@ -44,11 +49,14 @@ about:
     - "पचास जना UTAS विद्यार्थीले टोली बनाएर TasNetworks का कर्मचारीहरूले संस्थाको आन्तरिक Think Tank कार्यक्रममार्फत पहिचान गरेका सात उद्योग चुनौतीमा काम गरे। यी चुनौतीहरूले सञ्जाल डेटा मोडलिङ, ग्राहक डिजाइन प्रक्रिया, सम्पत्ति पहिचान र लोपोन्मुख चराका प्रजाति संरक्षणजस्ता क्षेत्र समेटे। विद्यार्थीहरूले क्लाउड कम्प्युटिङ, कृत्रिम बुद्धिमत्ता र नयाँ प्रविधि यी व्यावहारिक चुनौतीमा कसरी प्रयोग गर्न सकिन्छ भनेर खोजे।"
     - "तीन दिनसम्म सहभागी टोलीहरूले मिलेर प्रोटोटाइप समाधान डिजाइन, विकास र प्रस्तुत गरे। एउटा उदाहरण GridMind AI थियो, जुन पाँच सदस्यीय विद्यार्थी टोलीले TasNetworks का फिल्ड कर्मचारीले प्रयोग गर्ने 800 भन्दा बढी प्राविधिक कागजात व्यवस्थापन गर्न बनाएको थियो। प्रोटोटाइपले AWS serverless प्रविधि प्रयोग गरेर कागजातका गुणस्तर समस्या पहिचान गर्‍यो, विज्ञको समीक्षामा सहयोग गर्‍यो र स्वीकृत प्राविधिक जानकारी खोज्न तथा पाउन सजिलो बनायो।"
     - "TasNetworks, UTAS र AWS को प्रतिनिधित्व गर्ने निर्णायक मण्डलले टोलीहरूलाई चुनौतीको बुझाइ, आलोचनात्मक सोच, टिमवर्क, प्रणाली संरचना, प्राविधिक महत्त्वाकांक्षा, सम्भाव्यता र प्रस्तुति सीपका आधारमा मूल्याङ्कन गर्‍यो।"
+    - "Brian Taylor, Hosna Ara Begum, Ngoc Tuan Cao र Jannat Un Nayeem Iqra विजेता टोली घोषित हुनुभयो। School of ICT प्रमुख प्राध्यापक Nicole Herbert ले सिकाइ वास्तविक उद्योगको आवश्यकतासँग जोडिँदा विद्यार्थीले के गर्न सक्छन् भन्ने यो नतिजाले देखाएको बताउनुभयो: “यस्ता ह्याकाथनले विद्यार्थीलाई STEM सिकाइलाई वास्तविक क्षमतामा बदल्न मद्दत गर्छन्।”"
     - "घोषित पुरस्कारमा विजेता टोलीलाई TasNetworks मा पारिश्रमिकसहितको इन्टर्नसिपको अवसर, AWS ले दिएका Amazon भाउचर र दोस्रो हुने टोलीलाई TasNetworks का कार्यकारीहरूसँग खाना खाने अवसर थिए। केही चुनौतीहरूलाई सेमेस्टर 2 2026 र सेमेस्टर 1 2027 मा School of ICT का अन्तिम वर्षका परियोजनामार्फत अझ अघि बढाउने अपेक्षा पनि गरिएको थियो।"
     - "UTAS विद्यार्थीहरूका लागि ह्याकाथनले सीमित समयभित्र शैक्षिक ज्ञानलाई उद्योगका वास्तविक समस्यामा प्रयोग गर्नुको महत्त्व देखायो। यसले क्लाउडमा आधारित समाधान विकास, मिलेर समस्या समाधान, प्राविधिक सञ्चार र उद्योगका पेसाकर्मीहरूसामु विचार प्रस्तुत गर्ने व्यावहारिक अनुभव दियो। पेसागत नेटवर्क बनाउने, उद्योगको अनुभव लिने र तस्मानियाको प्रविधि तथा ऊर्जा क्षेत्रमा सम्भावित करियर मार्ग खोज्ने अवसर पनि कार्यक्रमले देखायो।"
 references:
   - title: "University of Tasmania – Hackathon Launched to Tackle Real-World Energy Challenges"
     url: "https://www.utas.edu.au/about/news-and-stories/articles/2026/hackathon-launched-to-tackle-real-world-energy-challenges"
+  - title: "University of Tasmania – Winning Team Named for 2026 Hackathon"
+    url: "https://www.utas.edu.au/about/news-and-stories/articles/2026/winning-team-named-for-2026-hackathon"
   - title: "Chavin Wickramatunge – TasNetworks Hackathon Experience (LinkedIn)"
     url: "https://www.linkedin.com/posts/chavin-wickramatunge_tasmania-tasnetworks-utas-ugcPost-7499292794872791040-CxMw"
 linkedin_posts:

@@ -21,22 +21,29 @@ summary:
   zh: "在墨尔本举办、为期三天的全国性网络安全会议，汇聚业界人士、研究人员和学生。高 GPA 学生借此在塔斯马尼亚以外接触到真实的行业。"
   ne: "मेलबर्नमा भएको तीन दिने राष्ट्रिय साइबर सुरक्षा सम्मेलन, जसले उद्योगका पेसाकर्मी, अनुसन्धानकर्ता र विद्यार्थीलाई एकै ठाउँमा ल्यायो। उच्च GPA भएका विद्यार्थीहरूले तस्मानियाबाहिर वास्तविक उद्योगको अनुभव पाए।"
 image: "/images/events/2025/cybersecurity-melbourne/cybersecurity-melbourne-2025.jpg"
+# From the University of Tasmania's story about these students (see references)
+gallery:
+  - "/images/events/2025/cybersecurity-melbourne/utas-cybercon-team.jpg"
+  - "/images/events/2025/cybersecurity-melbourne/utas-cybercon-team-indoors.jpg"
 about:
   en:
     - "AISA CyberCon Melbourne 2025, organised by the Australian Information Security Association (AISA), was held from 15 to 17 October 2025 at the Melbourne Convention & Exhibition Centre (MCEC)."
     - "Under the theme Transform to Evolve, the three-day conference brought together cybersecurity professionals, industry leaders, researchers, and students to explore emerging cybersecurity threats, technological developments, digital resilience, and industry challenges."
     - "The conference featured keynote presentations, technical discussions, interactive activities, and professional networking opportunities. Specialised areas included the Careers Village, Knowledge Hub, Locksport Village, and Incident Response Competition Village."
     - "For University of Tasmania students, the conference provided opportunities to connect academic learning with real-world cybersecurity practices, develop practical insights, and explore career pathways beyond Tasmania."
+    - "The University of Tasmania later featured the group that attended with senior ICT lecturer David Herbert: Chanatda Chaithanakunmongkhon, Luoyan Wei, Abir Hossain Khondoker, Paras Kaushik and Bronson Billing. Abir said he had gained exposure “through ICT industry visits and attending major cybersecurity conferences, sponsored by the University.”"
   zh:
     - "AISA CyberCon Melbourne 2025 由澳大利亚信息安全协会（AISA）主办，于 2025 年 10 月 15 日至 17 日在墨尔本会展中心（MCEC）举行。"
     - "这场为期三天的会议以 Transform to Evolve（转型以进化）为主题，汇聚网络安全从业者、行业领袖、研究人员和学生，共同探讨新出现的网络安全威胁、技术发展、数字韧性和行业挑战。"
     - "会议包括主题演讲、技术讨论、互动活动和职业社交机会，还设有 Careers Village（职业村）、Knowledge Hub（知识中心）、Locksport Village（开锁技术村）和 Incident Response Competition Village（事件响应竞赛村）等专区。"
     - "对 UTAS 学生来说，这次会议让他们把课堂所学与真实的网络安全实践联系起来，获得实用见解，并探索塔斯马尼亚以外的职业道路。"
+    - "塔斯马尼亚大学后来专题介绍了与 ICT 高级讲师 David Herbert 一同参会的学生：Chanatda Chaithanakunmongkhon、Luoyan Wei、Abir Hossain Khondoker、Paras Kaushik 和 Bronson Billing。Abir 表示，他通过“由大学资助的 ICT 行业参观和大型网络安全会议”积累了经验。"
   ne:
     - "Australian Information Security Association (AISA) ले आयोजना गरेको AISA CyberCon Melbourne 2025, 15 देखि 17 अक्टोबर 2025 सम्म Melbourne Convention & Exhibition Centre (MCEC) मा सम्पन्न भयो।"
     - "Transform to Evolve भन्ने मूल विषयमा भएको यो तीन दिने सम्मेलनले साइबर सुरक्षाका पेसाकर्मी, उद्योगका अगुवा, अनुसन्धानकर्ता र विद्यार्थीहरूलाई नयाँ साइबर खतरा, प्रविधिको विकास, डिजिटल सहनशीलता र उद्योगका चुनौतीहरूबारे छलफल गर्न एकै ठाउँमा ल्यायो।"
     - "सम्मेलनमा मुख्य प्रस्तुति, प्राविधिक छलफल, अन्तरक्रियात्मक गतिविधि र पेसागत नेटवर्किङका अवसरहरू थिए। Careers Village, Knowledge Hub, Locksport Village र Incident Response Competition Village जस्ता विशेष क्षेत्रहरू पनि थिए।"
     - "University of Tasmania का विद्यार्थीहरूका लागि यो सम्मेलनले कक्षाको ज्ञानलाई वास्तविक साइबर सुरक्षा अभ्याससँग जोड्ने, व्यावहारिक बुझाइ बढाउने र तस्मानियाभन्दा बाहिरका करियर मार्गहरू खोज्ने अवसर दियो।"
+    - "University of Tasmania ले पछि ICT वरिष्ठ प्राध्यापक David Herbert सँग सम्मेलनमा गएको समूहबारे लेख्यो: Chanatda Chaithanakunmongkhon, Luoyan Wei, Abir Hossain Khondoker, Paras Kaushik र Bronson Billing। Abir ले आफूले “विश्वविद्यालयले प्रायोजन गरेका ICT उद्योग भ्रमण र ठूला साइबर सुरक्षा सम्मेलनमा सहभागी भएर” अनुभव पाएको बताउनुभयो।"
 student_voice:
   en: "I never thought I'd be in the same room as leading security professionals. That trip changed what I believed was possible for my career."
   zh: "我从没想过能和顶尖的安全专家同处一室。那次旅程改变了我对自己职业可能性的看法。"
@@ -46,6 +53,8 @@ student_role:
   zh: "网络安全专业学生"
   ne: "साइबर सुरक्षा विद्यार्थी"
 references:
+  - title: "University of Tasmania – A Global Journey to Tasmania: International Students Building Confident Careers in Tech"
+    url: "https://www.utas.edu.au/about/news-and-stories/articles/2026/a-global-journey-to-tasmania-international-students-building-confident-tech-careers"
   - title: "AISA CyberCon Melbourne 2025 – Official Website"
     url: "https://melbourne2025.cyberconference.com.au/"
   - title: "Official Programme"
