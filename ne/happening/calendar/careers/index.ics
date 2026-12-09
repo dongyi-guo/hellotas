@@ -13,7 +13,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ai-in-your-job-search-webinar@hellotas
-DTSTAMP:20261205T074718Z
+DTSTAMP:20261209T054614Z
 DTSTART:20261029T010000Z
 DTEND:20261029T020000Z
 SUMMARY:जागिर खोजीमा AI को नैतिक र 
@@ -36,7 +36,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-career-toolkit-public-speaking@hellotas
-DTSTAMP:20261205T074718Z
+DTSTAMP:20261209T054614Z
 DTSTART:20261103T073000Z
 DTEND:20261103T090000Z
 SUMMARY:करियर टुलकिट\, आफ्नो आवाज 
@@ -61,7 +61,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-professional-year-webinar@hellotas
-DTSTAMP:20261205T074718Z
+DTSTAMP:20261209T054614Z
 DTSTART:20261119T010000Z
 DTEND:20261119T020000Z
 SUMMARY:ACS प्रोफेसनल इयर: विज्ञ मे
@@ -85,7 +85,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-career-toolkit-before-graduating@hellotas
-DTSTAMP:20261205T074718Z
+DTSTAMP:20261209T054614Z
 DTSTART:20261124T073000Z
 DTEND:20261124T090000Z
 SUMMARY:करियर टुलकिट: स्नातक हुनु
@@ -108,7 +108,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-get-a-job-in-it-support@hellotas
-DTSTAMP:20261205T074718Z
+DTSTAMP:20261209T054614Z
 DTSTART:20261201T063000Z
 DTEND:20261201T073000Z
 SUMMARY:IT सपोर्टमा जागिर कसरी पाउ
@@ -129,7 +129,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-beyond-graduation@hellotas
-DTSTAMP:20261205T074718Z
+DTSTAMP:20261209T054614Z
 DTSTART:20261210T070000Z
 DTEND:20261210T080000Z
 SUMMARY:स्नातकपछि: करियर सफलताका 
@@ -151,8 +151,31 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:acs-how-ai-is-changing-data-management@hellotas
+DTSTAMP:20261209T054614Z
+DTSTART:20270209T070000Z
+DTEND:20270209T080000Z
+SUMMARY:AI ले डेटा व्यवस्थापन कसरी 
+ बदलिरहेको छ
+DESCRIPTION:संस्थाहरूले डेटा व्यवस
+ ्थापन\, सुशासन र प्रयोग गर्न
+ े तरिका AI ले कसरी बदलिरहेको छ
+ : डेटाको गुणस्तर स्वचालित गर
+ ्नेदेखि विश्वास\, गोपनीयता र
+  सुशासनका नयाँ प्रश्नसम्म।\n
+ \nACS सदस्यलाई निःशुल्क · गैरसद
+ स्यलाई $15\n\nhttps://www.acs.org.au/cpd-education/event-detai
+ l.html?eventId=701Om00000uvao7IAA
+LOCATION:अनलाइन
+URL:https://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om000
+ 00uvao7IAA
+CATEGORIES:ai,careers,data
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:acs-get-a-job-in-data@hellotas
-DTSTAMP:20261205T074718Z
+DTSTAMP:20261209T054614Z
 DTSTART:20270223T063000Z
 DTEND:20270223T073000Z
 SUMMARY:डेटामा जागिर कसरी पाउने: 
@@ -174,7 +197,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-industry-insights-beyond-ai-hype-building@hellotas
-DTSTAMP:20261205T074718Z
+DTSTAMP:20261209T054614Z
 DTSTART:20270225T063000Z
 DTEND:20270225T073000Z
 SUMMARY:Industry Insights: AI को हल्लाभन्दा पर\
@@ -194,8 +217,29 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:tas-tech-fest-2027@hellotas
+DTSTAMP:20261209T054614Z
+DTSTART:20270317T220000Z
+DTEND:20270318T070000Z
+SUMMARY:Tas Tech Fest 2027
+DESCRIPTION:TasICT को वार्षिक उद्योग दि
+ वस: तस्मानियाली सरकारको उद्
+ योग सम्मेलन\, स्थानीय प्रविध
+ ि कम्पनीका प्रस्तुति\, टेक ए
+ क्स्पो र तस्मानियामा काममा 
+ लिनेहरूसँग नेटवर्किङ।\n\nदर्
+ ता छिट्टै खुल्छ\n\nhttps://www.tasict.com.au/eve
+ nt/tas-tech-fest-2027/
+LOCATION:होबार्ट (स्थान घोषणा हुन 
+ बाँकी)
+URL:https://www.tasict.com.au/event/tas-tech-fest-2027/
+CATEGORIES:community,careers
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:acs-get-a-job-in-gaming-ux@hellotas
-DTSTAMP:20261205T074718Z
+DTSTAMP:20261209T054614Z
 DTSTART:20270504T073000Z
 DTEND:20270504T083000Z
 SUMMARY:गेमिङ र UX मा जागिर कसरी पा

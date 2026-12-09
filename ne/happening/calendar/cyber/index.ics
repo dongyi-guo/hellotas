@@ -13,7 +13,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:aisa-webinar-post-quantum-pki@hellotas
-DTSTAMP:20261205T074718Z
+DTSTAMP:20261209T054614Z
 DTSTART:20261028T010000Z
 DTEND:20261028T020000Z
 SUMMARY:AISA वेबिनार: राम्रो\, बिग्रे
@@ -36,7 +36,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:sectalks-hobart-november-just-spoof-government@hellotas
-DTSTAMP:20261205T074718Z
+DTSTAMP:20261209T054614Z
 DTSTART:20261110T070000Z
 DTEND:20261110T090000Z
 SUMMARY:SecTalks Hobart: सरकारकै नक्कल गर्न
@@ -57,7 +57,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:aisa-webinar-attackers-use-ai@hellotas
-DTSTAMP:20261205T074718Z
+DTSTAMP:20261209T054614Z
 DTSTART:20261125T010000Z
 DTEND:20261125T020000Z
 SUMMARY:AISA वेबिनार: आक्रमणकारीले AI
@@ -79,7 +79,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:sectalks-hobart-december-2026-social-night-community@hellotas
-DTSTAMP:20261205T074718Z
+DTSTAMP:20261209T054614Z
 DTSTART:20261208T070000Z
 DTEND:20261208T090000Z
 SUMMARY:SecTalks Hobart: डिसेम्बरको सामाजि
@@ -98,7 +98,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:acs-esafety-safety-by-design@hellotas
-DTSTAMP:20261205T074718Z
+DTSTAMP:20261209T054614Z
 DTSTART:20270202T063000Z
 DTEND:20270202T073000Z
 SUMMARY:eSafety वेबिनार: Safety by Design व्यवहा
@@ -115,6 +115,27 @@ LOCATION:अनलाइन
 URL:https://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om000
  00mGfrdIAC
 CATEGORIES:cyber,development
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:tasict-aisa-cyber-conference-2027@hellotas
+DTSTAMP:20261209T054614Z
+DTSTART:20270818T230000Z
+DTEND:20270819T080000Z
+SUMMARY:TasICT-AISA Cyber Conference 2027
+DESCRIPTION:तस्मानियाको सबैभन्दा ठ
+ ूलो साइबर सुरक्षा सम्मेलन: अ
+ ग्रपङ्क्तिका विज्ञबाट पछिल
+ ्ला खतरा र सुरक्षा उपाय\, साथ
+ ै भेट्न सकिने स्थानीय ICT व्यव
+ साय र विक्रेता।\n\nजुन 2027 मा दर
+ ्ता खुल्छ\n\nhttps://www.tasict.com.au/event/2027-tasict-a
+ isa-cyber-conference/
+LOCATION:होबार्ट (स्थान घोषणा हुन 
+ बाँकी)
+URL:https://www.tasict.com.au/event/2027-tasict-aisa-cyber-conference/
+CATEGORIES:cyber,community
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

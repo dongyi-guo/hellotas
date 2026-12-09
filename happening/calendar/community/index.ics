@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:digital-child-in-tasmania@hellotas
-DTSTAMP:20261205T074717Z
+DTSTAMP:20261209T054614Z
 DTSTART:20261104T060000Z
 DTEND:20261104T083000Z
 SUMMARY:The Digital Child in Tasmania
@@ -29,7 +29,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:sectalks-hobart-november-just-spoof-government@hellotas
-DTSTAMP:20261205T074717Z
+DTSTAMP:20261209T054614Z
 DTSTART:20261110T070000Z
 DTEND:20261110T090000Z
 SUMMARY:SecTalks Hobart: Just spoof the government?
@@ -44,7 +44,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:sectalks-hobart-december-2026-social-night-community@hellotas
-DTSTAMP:20261205T074717Z
+DTSTAMP:20261209T054614Z
 DTSTART:20261208T070000Z
 DTEND:20261208T090000Z
 SUMMARY:SecTalks Hobart: December Social Night
@@ -60,7 +60,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:utas-orientation-week-s1-2027@hellotas
-DTSTAMP:20261205T074717Z
+DTSTAMP:20261209T054614Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270220
 SUMMARY:UTAS Orientation Week\, Semester 1 2027
@@ -78,7 +78,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:unihack-2027@hellotas
-DTSTAMP:20261205T074717Z
+DTSTAMP:20261209T054614Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270315
 SUMMARY:UNIHACK 2027
@@ -89,6 +89,38 @@ DESCRIPTION:Australia's biggest student hackathon: 48 hours to build anythi
 LOCATION:Online and in person
 URL:https://www.unihack.net/
 CATEGORIES:development,community
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:tas-tech-fest-2027@hellotas
+DTSTAMP:20261209T054614Z
+DTSTART:20270317T220000Z
+DTEND:20270318T070000Z
+SUMMARY:Tas Tech Fest 2027
+DESCRIPTION:TasICT's yearly industry day: a Tasmanian Government industry s
+ ummit\, talks from local tech companies\, a tech expo and networking with 
+ the people who hire in Tassie.\n\nRegistrations open soon\n\nhttps://www.t
+ asict.com.au/event/tas-tech-fest-2027/
+LOCATION:Hobart (venue to be announced)
+URL:https://www.tasict.com.au/event/tas-tech-fest-2027/
+CATEGORIES:community,careers
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:tasict-aisa-cyber-conference-2027@hellotas
+DTSTAMP:20261209T054614Z
+DTSTART:20270818T230000Z
+DTEND:20270819T080000Z
+SUMMARY:TasICT-AISA Cyber Conference 2027
+DESCRIPTION:Tasmania's biggest cyber security conference: the latest threat
+ s and defences from people on the front line\, plus local ICT businesses a
+ nd vendors to meet.\n\nRegistrations open in June 2027\n\nhttps://www.tasi
+ ct.com.au/event/2027-tasict-aisa-cyber-conference/
+LOCATION:Hobart (venue to be announced)
+URL:https://www.tasict.com.au/event/2027-tasict-aisa-cyber-conference/
+CATEGORIES:cyber,community
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
