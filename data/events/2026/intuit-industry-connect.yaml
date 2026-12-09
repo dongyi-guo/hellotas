@@ -1,0 +1,83 @@
+title:
+  en: "Industry Connect: ICT Excellence Experience at Intuit Technologies"
+  zh: "Industry Connect：Intuit Technologies ICT 卓越体验日"
+  ne: "Industry Connect: Intuit Technologies मा ICT Excellence Experience"
+# The date of the day wasn't announced; Intuit Technologies shared it on 4 December 2026
+event_time:
+  en: "Late 2026, after the ICT Awards Night"
+  zh: "2026 年底，ICT 颁奖之夜之后"
+  ne: "2026 को अन्त्यतिर, ICT Awards Night पछि"
+type: "industryVisit"
+topics: [careers, industry, networking]
+location: "Intuit Technologies, 39 Sandy Bay Road, Hobart"
+cost:
+  en: "By invitation"
+  zh: "仅限受邀"
+  ne: "निमन्त्रणामा मात्र"
+eligibility:
+  en: "2026 School of ICT award recipients"
+  zh: "2026 年 ICT 学院获奖学生"
+  ne: "2026 का School of ICT पुरस्कार विजेता"
+summary:
+  en: "School of ICT award winners spent a day with Intuit Technologies' leaders and graduates, hearing the many ways into a tech career."
+  zh: "ICT 学院获奖学生在 Intuit Technologies 与公司管理层和毕业生共度一天，了解进入科技行业的多种途径。"
+  ne: "School of ICT का पुरस्कार विजेताले Intuit Technologies का अगुवा र स्नातकहरूसँग एक दिन बिताए, र प्रविधि करियरमा प्रवेश गर्ने धेरै बाटाबारे सुने।"
+image: "/images/events/2026/intuit-industry-connect/intuit-industry-connect-1.jpg"
+gallery:
+  - "/images/events/2026/intuit-industry-connect/intuit-industry-connect-2.jpg"
+url: "https://www.linkedin.com/posts/intuit-technologies_utas-ictawards-industryconnect-activity-7534422653517070336-qmPj"
+about:
+  en:
+    - "Industry Connect: ICT Excellence Experience was the first day of its kind run by Intuit Technologies, a Tasmanian IT services company, for a small group of University of Tasmania students and graduates who won awards at the 2026 School of ICT Awards Night. It was held at Intuit Technologies' office at 39 Sandy Bay Road, Hobart, in partnership with the School of ICT, and sponsored by Dell Technologies."
+    - "The award winners spent the day with CEO Stuart Mitchell and senior executives Alex Ladaniwskyj, Heath Roberts and Brendon Jessup, as well as recent graduates working at the company. Discussions covered software development, the service desk, field services, cloud, cyber security and business solutions."
+    - "The graduates' message was plain: people are hired for their potential, not because they have every answer. Imposter syndrome is normal at every stage, curiosity matters more than knowing everything, and there is more than one way into tech, with the service desk, field services, cyber analyst roles and even sales all real starting points."
+    - "For UTAS ICT students, the day showed what an award can lead to beyond the night itself: time with the leaders of a local employer, honest advice from people who started their careers recently, and a clearer picture of the different roles in Tasmania's technology industry."
+  zh:
+    - "Industry Connect: ICT Excellence Experience 是塔斯马尼亚 IT 服务公司 Intuit Technologies 首次举办的此类活动，邀请在 2026 年 ICT 学院颁奖之夜获奖的一小批塔斯马尼亚大学学生和毕业生参加。活动在 Intuit Technologies 位于霍巴特 39 Sandy Bay Road 的办公室举行，与 ICT 学院合作，并由 Dell Technologies 赞助。"
+    - "获奖学生与首席执行官 Stuart Mitchell、高管 Alex Ladaniwskyj、Heath Roberts 和 Brendon Jessup，以及在公司工作的应届毕业生共度一天。讨论内容涵盖软件开发、服务台、现场服务、云、网络安全和商业解决方案。"
+    - "毕业生们说得很直接：企业招人看的是潜力，而不是你能回答所有问题。冒名顶替综合症在每个阶段都很正常，好奇心比无所不知更重要，进入科技行业也不止一条路，服务台、现场服务、网络安全分析师，甚至销售岗位都是真正的起点。"
+    - "对 UTAS ICT 学生来说，这一天说明了获奖在颁奖之夜之外还能带来什么：与本地雇主的管理层面对面交流，听刚入行不久的人坦诚分享经验，并更清楚地了解塔斯马尼亚科技行业的各种岗位。"
+  ne:
+    - "Industry Connect: ICT Excellence Experience तस्मानियाको IT सेवा कम्पनी Intuit Technologies ले पहिलोपटक आयोजना गरेको यस्तो दिन थियो, जसमा 2026 को School of ICT Awards Night मा पुरस्कार जितेका University of Tasmania का केही विद्यार्थी र स्नातक सहभागी भए। यो School of ICT सँगको साझेदारीमा होबार्टको 39 Sandy Bay Road स्थित Intuit Technologies को कार्यालयमा भयो, र Dell Technologies ले प्रायोजन गर्‍यो।"
+    - "पुरस्कार विजेताहरूले CEO Stuart Mitchell, वरिष्ठ कार्यकारी Alex Ladaniwskyj, Heath Roberts र Brendon Jessup, साथै कम्पनीमा काम गर्ने हालैका स्नातकहरूसँग दिन बिताए। छलफलमा सफ्टवेयर विकास, सर्भिस डेस्क, फिल्ड सेवा, क्लाउड, साइबर सुरक्षा र व्यावसायिक समाधान समेटिए।"
+    - "स्नातकहरूको सन्देश सीधा थियो: मानिसलाई सबै प्रश्नको उत्तर थाहा भएर होइन, सम्भावनाका आधारमा काममा लिइन्छ। Imposter syndrome हरेक चरणमा सामान्य हो, सबै कुरा जान्नुभन्दा जिज्ञासा बढी महत्त्वपूर्ण हो, र प्रविधिमा प्रवेश गर्ने बाटो एउटा मात्र छैन: सर्भिस डेस्क, फिल्ड सेवा, साइबर एनालिस्टका भूमिका र बिक्रीसमेत वास्तविक सुरुवात बिन्दु हुन्।"
+    - "UTAS ICT विद्यार्थीहरूका लागि यो दिनले पुरस्कारले त्यो साँझभन्दा पर के ल्याउन सक्छ भन्ने देखायो: स्थानीय रोजगारदाताका अगुवासँग समय, भर्खरै करियर सुरु गरेका मानिसबाट इमानदार सल्लाह, र तस्मानियाको प्रविधि उद्योगका विभिन्न भूमिकाबारे स्पष्ट चित्र।"
+references:
+  - title: "Intuit Technologies – Industry Connect: ICT Excellence Experience (LinkedIn)"
+    url: "https://www.linkedin.com/posts/intuit-technologies_utas-ictawards-industryconnect-activity-7534422653517070336-qmPj"
+  - title: "University of Tasmania: Students celebrated at inaugural ICT Awards Night"
+    url: "https://www.utas.edu.au/about/news-and-stories/articles/2026/students-celebrated-at-inaugural-ict-awards-night"
+linkedin_posts:
+  - name: "Intuit Technologies"
+    role:
+      en: "Tasmanian IT services company"
+      zh: "塔斯马尼亚 IT 服务公司"
+      ne: "तस्मानियाको IT सेवा कम्पनी"
+    avatar: "/images/events/2026/intuit-industry-connect/linkedin-intuit-technologies-avatar.jpg"
+    images:
+      - "/images/events/2026/intuit-industry-connect/intuit-industry-connect-1.jpg"
+      - "/images/events/2026/intuit-industry-connect/intuit-industry-connect-2.jpg"
+    content:
+      en: "Graduates are hired for their potential, not because they have every answer."
+      zh: "企业录用毕业生看的是潜力，而不是因为他们能回答所有问题。"
+      ne: "स्नातकलाई सबै प्रश्नको उत्तर थाहा भएर होइन, सम्भावनाका आधारमा काममा लिइन्छ।"
+    summary:
+      en: "Intuit Technologies describes its first Industry Connect day with University of Tasmania ICT award winners, thanks Ming Wong and the School of ICT for the partnership, and Dell Technologies for sponsoring the session."
+      zh: "Intuit Technologies 介绍了与塔斯马尼亚大学 ICT 获奖学生举办的首个 Industry Connect 活动日，感谢 Ming Wong 和 ICT 学院的合作，以及 Dell Technologies 对活动的赞助。"
+      ne: "Intuit Technologies ले University of Tasmania का ICT पुरस्कार विजेतासँगको पहिलो Industry Connect दिनबारे लेख्छ, साझेदारीका लागि Ming Wong र School of ICT लाई, र सत्र प्रायोजन गरेकोमा Dell Technologies लाई धन्यवाद दिन्छ।"
+    url: "https://www.linkedin.com/posts/intuit-technologies_utas-ictawards-industryconnect-activity-7534422653517070336-qmPj"
+  - name: "Syed Ali Hossain"
+    role:
+      en: "ICT graduate, Software Development, AI and Data Science · UTAS Roll of Excellence"
+      zh: "ICT 毕业生（软件开发、AI 与数据科学）· UTAS 卓越荣誉榜"
+      ne: "ICT स्नातक, सफ्टवेयर विकास, AI र डेटा साइन्स · UTAS Roll of Excellence"
+    avatar: "/images/events/2026/intuit-industry-connect/linkedin-syed-ali-hossain-avatar.jpg"
+    content:
+      en: "How important it is to stay curious, adaptable and willing to keep developing your skills."
+      zh: "保持好奇、灵活应变并愿意不断提升技能是多么重要。"
+      ne: "जिज्ञासु, अनुकूलनशील र सीप विकास गरिरहन इच्छुक रहनु कति महत्त्वपूर्ण छ।"
+    summary:
+      en: "Syed found it useful to hear from experienced leaders and recent starters alike, and came away with a better idea of how people build ICT careers and what helps graduates stand out."
+      zh: "Syed 觉得同时听取资深管理者和刚入行员工的分享很有帮助，也更清楚了人们如何建立 ICT 职业，以及什么能让毕业生脱颖而出。"
+      ne: "अनुभवी अगुवा र भर्खरै काम सुरु गरेकाहरू दुवैबाट सुन्न पाउँदा Syed लाई उपयोगी लाग्यो, र मानिसले ICT करियर कसरी बनाउँछन् र स्नातकलाई के कुराले फरक देखाउँछ भन्ने राम्रो बुझाइ लिएर फर्कनुभयो।"
+    url: "https://www.linkedin.com/posts/syed-ali-hossain-7077562b7_im-grateful-to-have-been-part-of-intuit-activity-7535840618791546880-mrm0"

@@ -1,0 +1,26 @@
+title:
+  en: "TasICT-AISA Cyber Conference 2027"
+  zh: "TasICT-AISA 网络安全大会 2027"
+  ne: "TasICT-AISA Cyber Conference 2027"
+start: "2027-08-19T09:00:00+10:00"
+end: "2027-08-19T18:00:00+10:00"
+type: "conference"
+format: "in_person"
+topics: [cyber, community]
+host: "TasICT & AISA"
+location:
+  en: "Hobart (venue to be announced)"
+  zh: "霍巴特（场地待公布）"
+  ne: "होबार्ट (स्थान घोषणा हुन बाँकी)"
+cost:
+  en: "Registrations open in June 2027"
+  zh: "2027 年 6 月开放报名"
+  ne: "जुन 2027 मा दर्ता खुल्छ"
+summary:
+  en: "Tasmania's biggest cyber security conference: the latest threats and defences from people on the front line, plus local ICT businesses and vendors to meet."
+  zh: "塔斯马尼亚规模最大的网络安全大会：一线专家分享最新威胁与防御，还能结识本地 ICT 企业和供应商。"
+  ne: "तस्मानियाको सबैभन्दा ठूलो साइबर सुरक्षा सम्मेलन: अग्रपङ्क्तिका विज्ञबाट पछिल्ला खतरा र सुरक्षा उपाय, साथै भेट्न सकिने स्थानीय ICT व्यवसाय र विक्रेता।"
+# A photo from the 2026 conference at Wrest Point (shared on LinkedIn by Umama Marzan Rubai, who volunteered there)
+image: "/images/happening/tasict-aisa-cyber-conference-2027/tasict-aisa-cyber-conference-2027-1.jpg"
+url: "https://www.tasict.com.au/event/2027-tasict-aisa-cyber-conference/"
+added: "2026-12-09"

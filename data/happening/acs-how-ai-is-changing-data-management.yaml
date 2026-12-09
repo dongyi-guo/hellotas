@@ -1,0 +1,24 @@
+# Added by the event collector from Australian Computer Society on 2026-12-08.
+# Edit anything. The collector only ever changes start and end, when the organiser does.
+title:
+  en: "How AI is Changing Data Management"
+  zh: "AI 如何改变数据管理"
+  ne: "AI ले डेटा व्यवस्थापन कसरी बदलिरहेको छ"
+start: "2027-02-09T18:00:00+11:00"
+end: "2027-02-09T19:00:00+11:00"
+type: "webinar"
+format: "online"
+topics: [ai, careers, data]
+host: "ACS"
+cost:
+  en: "Free for ACS members · $15 for non-members"
+  zh: "ACS 会员免费 · 非会员 $15"
+  ne: "ACS सदस्यलाई निःशुल्क · गैरसदस्यलाई $15"
+summary:
+  en: "How AI is changing the way organisations manage, govern and use data, from automating data quality to new questions of trust, privacy and governance."
+  zh: "AI 正在改变机构管理、治理和使用数据的方式，从自动化数据质量管理，到信任、隐私和治理方面的新问题。"
+  ne: "संस्थाहरूले डेटा व्यवस्थापन, सुशासन र प्रयोग गर्ने तरिका AI ले कसरी बदलिरहेको छ: डेटाको गुणस्तर स्वचालित गर्नेदेखि विश्वास, गोपनीयता र सुशासनका नयाँ प्रश्नसम्म।"
+image: "/images/happening/acs-how-ai-is-changing-data-management/acs-how-ai-is-changing-data-management-1.jpg"
+url: "https://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om00000uvao7IAA"
+source: "acs"
+added: "2026-12-08"

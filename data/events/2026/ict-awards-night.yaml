@@ -1088,6 +1088,41 @@ linkedin_posts:
       zh: "AMC Mate 的客户 AMC Search 祝贺获得“杰出 ICT 团队项目：复杂集成系统解决方案”奖的学生团队。这个工具让航海专业学生向虚拟形象练习回答 M45 口试的问题，团队每位成员都获得了 High Distinction。Australian Maritime College 也发布了同样的帖子。"
       ne: "AMC Mate को ग्राहक AMC Search ले Complex Integrated Systems Solution का लागि Outstanding ICT Team Project पुरस्कार जित्ने विद्यार्थी टोलीलाई बधाई दिन्छ। यो उपकरणले सामुद्रिक विद्यार्थीहरूलाई M45 मौखिक परीक्षाका लागि अवतारका प्रश्नको उत्तर अभ्यास गर्न दिन्छ, र टोलीका हरेक सदस्यले High Distinction पाए। Australian Maritime College ले पनि यही पोस्ट साझा गर्‍यो।"
     url: "https://www.linkedin.com/posts/ict-project-share-7529317617975881728-ApDl/"
+  - name: "Luu Duy Dinh"
+    role:
+      en: "Enterprise Systems Administrator, Catholic Education Tasmania · Bachelor of ICT graduate, University of Tasmania"
+      zh: "Catholic Education Tasmania 企业系统管理员 · 塔斯马尼亚大学 ICT 学士毕业生"
+      ne: "Enterprise Systems Administrator, Catholic Education Tasmania · Bachelor of ICT स्नातक, University of Tasmania"
+    avatar: "/images/events/2026/ict-awards-night/linkedin-luu-duy-dinh-avatar.jpg"
+    images:
+      - "/images/events/2026/ict-awards-night/linkedin-luu-duy-dinh-1.jpg"
+      - "/images/events/2026/ict-awards-night/linkedin-luu-duy-dinh-2.jpg"
+    content:
+      en: "Three years ago, when I came to UTAS as an international student, I never imagined that I would achieve so much."
+      zh: "三年前我作为国际学生来到 UTAS 时，从没想过自己能取得这么多成绩。"
+      ne: "तीन वर्षअघि अन्तर्राष्ट्रिय विद्यार्थीका रूपमा UTAS आउँदा, यति धेरै हासिल गर्छु भनेर मैले कहिल्यै सोचेको थिइनँ।"
+    summary:
+      en: "Luu received the Unit Academic Excellence Award for KIT300 ICT Project and was a finalist for the Business Analysis Major award. Luu has since started as an Enterprise Systems Administrator, and thanks Nicole Herbert and Ming Wong for the night."
+      zh: "Luu 获得 KIT300 ICT Project 单元学业卓越奖，并入围商业分析专业学业卓越奖决赛。Luu 随后入职企业系统管理员一职，并感谢 Nicole Herbert 和 Ming Wong 组织这个夜晚。"
+      ne: "Luu ले KIT300 ICT Project का लागि Unit Academic Excellence Award पाउनुभयो र Business Analysis मेजरको पुरस्कारमा फाइनलिस्ट हुनुभयो। त्यसपछि उहाँले Enterprise Systems Administrator का रूपमा काम सुरु गर्नुभएको छ, र यो साँझका लागि Nicole Herbert र Ming Wong लाई धन्यवाद दिनुहुन्छ।"
+    url: "https://www.linkedin.com/posts/luuduydinh_earlier-this-month-i-was-honoured-to-receive-ugcPost-7533151164645810176-Jr8P/"
+  - name: "Junji Liao"
+    role:
+      en: "Quantitative Analyst · Bachelor of ICT graduate (Artificial Intelligence), University of Tasmania"
+      zh: "量化分析师 · 塔斯马尼亚大学 ICT 学士毕业生（人工智能）"
+      ne: "Quantitative Analyst · Bachelor of ICT स्नातक (Artificial Intelligence), University of Tasmania"
+    avatar: "/images/events/2026/ict-awards-night/linkedin-junji-liao-avatar.jpg"
+    images:
+      - "/images/events/2026/ict-awards-night/linkedin-junji-liao-1.jpg"
+    content:
+      en: "My university experience has been about much more than lectures, assignments and exams."
+      zh: "我的大学经历远不止课堂、作业和考试。"
+      ne: "मेरो विश्वविद्यालयको अनुभव कक्षा, असाइनमेन्ट र परीक्षाभन्दा धेरै बढी रह्यो।"
+    summary:
+      en: "Junji was a finalist for the 2026 BICT Artificial Intelligence Major Academic Excellence Award, and thanks lecturers, classmates and Luoyan Wei for their guidance on the way to an AI and software career."
+      zh: "Junji 入围 2026 年 ICT 学士人工智能专业学业卓越奖决赛，并感谢老师、同学和 Luoyan Wei 在其走向 AI 与软件职业道路上的指导。"
+      ne: "Junji 2026 BICT Artificial Intelligence Major Academic Excellence Award को फाइनलिस्ट हुनुभयो, र AI तथा सफ्टवेयर करियरतर्फको बाटोमा मार्गदर्शन गर्ने लेक्चरर, सहपाठी र Luoyan Wei लाई धन्यवाद दिनुहुन्छ।"
+    url: "https://www.linkedin.com/posts/elana-junji-liao_universityoftasmania-utas-ict-share-7526517335936086016-h4u_/"
 pinned: 1
 weight: -1
 aliases: ["/events/ict-awards-night-2026/"]
