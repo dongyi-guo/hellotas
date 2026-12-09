@@ -3,15 +3,6 @@
 {{- $it := .item -}}
 {{- $photos := slice -}}{{- $captions := slice -}}
 {{- range $it.photos }}{{ $photos = $photos | append .src }}{{ $captions = $captions | append (.caption | default "") }}{{ end -}}
-{{- $icons := dict
-  "hours" `<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>`
-  "address" `<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>`
-  "price" `<path d="M3 12V4h8l10 10-8 8L3 12z"/><circle cx="7.5" cy="8.5" r="1.5"/>`
-  "contact" `<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>`
-  "works" `<rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3"/><circle cx="16" cy="11.5" r="1"/><circle cx="18" cy="13.5" r="1"/>`
-  "based" `<path d="M3 21h18M5 21V10l7-5 7 5v11"/><path d="M10 21v-6h4v6"/>`
-  "community" `<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.3c.6-.2 1.3-.3 2-.3 2.8 0 5 2.2 5 5"/>`
--}}
 <article class="ff-card" id="{{ $it.id }}">
   {{- with $photos }}
   <div class="ff-media">
@@ -37,7 +28,7 @@
     <aside class="ff-facts" aria-label="{{ i18n "funFitnessFactsLabel" }}: {{ $it.title }}">
       {{ range . }}
       <div class="ff-fact">
-        <p class="ff-fact-label"><svg viewBox="0 0 24 24" aria-hidden="true">{{ index $icons .type | safeHTML }}</svg>{{ i18n (printf "funFitnessFact%s" (strings.FirstUpper .type)) }}</p>
+        <p class="ff-fact-label">{{ i18n (printf "funFitnessFact%s" (strings.FirstUpper .type)) }}</p>
         {{ $href := .href | default "" }}
         <ul class="ff-fact-lines">
           {{ range $i, $line := .lines }}

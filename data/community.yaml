@@ -146,7 +146,8 @@ sections:
             - { labelKey: journeyStep2WhenLabel, valueKey: journeyStep3MotorsportWhen }
             - { labelKey: journeyStep2WhereLabel, valueKey: journeyStep3MotorsportWhere }
             - { labelKey: journeyStep3WhoLabel, valueKey: journeyStep3WhoAll }
-            - { labelKey: journeyStep2LinkLabel, valueKey: journeyStep3MotorsportLink, href: "https://www.utas.edu.au/about/colleges-and-schools/cose/engineering/motorsport-team" }
+            - { labelKey: journeyStep2LinkLabel, valueKey: journeyStep3MotorsportLink, href: "https://www.utas.edu.au/about/academic-structure/engineering/motorsport-team" }
+            - { labelKey: motorsportTeamPageLabel, valueKey: motorsportTeamPageLink, href: "utas/motorsport/" }
         - id: tusa-food-hub
           titleKey: journeyStep3FoodHubTitle
           tags:

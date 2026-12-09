@@ -14,7 +14,7 @@
 {{ with sort (where .Pages "Params.pinned" "gt" 0) "Params.pinned" }}
 <section class="container events-picks" aria-labelledby="events-picks-title">
   <div class="hp-head">
-    <h2 id="events-picks-title">{{ partial "pin-icon.html" 24 }}{{ i18n "eventsPickedTitle" }}</h2>
+    <h2 id="events-picks-title">{{ i18n "eventsPickedTitle" }}</h2>
     <p>{{ i18n "eventsPickedSub" }}</p>
   </div>
   <div class="hp-deck" data-deck-static data-label-prev="{{ i18n "happeningPrevEvent" }}" data-label-next="{{ i18n "happeningNextEvent" }}" data-label-pause="{{ i18n "carouselPause" }}" data-label-play="{{ i18n "carouselPlay" }}" aria-roledescription="carousel" aria-label="{{ i18n "eventsPickedTitle" }}">
@@ -26,7 +26,7 @@
       {{ with .Params.image }}{{ $photos = $photos | append . }}{{ end }}
       {{ with .Params.gallery }}{{ $photos = $photos | append . }}{{ end }}
       <article class="hp-card hp-card--pinned hp-card--spot" id="pick-{{ .Params.year }}-{{ path.Base .RelPermalink }}">
-        <span class="hp-pin">{{ partial "pin-icon.html" 18 }}{{ i18n "happeningPinned" }}</span>
+        <span class="hp-pin">{{ i18n "happeningPinned" }}</span>
         <div class="hp-card-media{{ if $photos }} hp-card-media--photos{{ end }}">
           {{ with $photos }}
           {{ $from := partial "photo-sources.html" $event }}
@@ -45,8 +45,8 @@
             <h3 class="hp-card-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
           </div>
           <ul class="hp-facts">
-            {{ with $facts.when }}<li><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false"><rect x="1.75" y="2.75" width="12.5" height="11.5" rx="2"/><path d="M1.75 6.25h12.5M5 1.25v3M11 1.25v3"/></svg><span>{{ . }}</span></li>{{ end }}
-            {{ with $facts.location }}<li><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false"><path d="M8 14.5s-4.75-4-4.75-7.75a4.75 4.75 0 0 1 9.5 0C12.75 10.5 8 14.5 8 14.5z"/><circle cx="8" cy="6.75" r="1.6"/></svg><span>{{ . }}</span></li>{{ end }}
+            {{ with $facts.when }}<li><span>{{ . }}</span></li>{{ end }}
+            {{ with $facts.location }}<li><span>{{ . }}</span></li>{{ end }}
           </ul>
           {{ with .Params.summary }}<p class="hp-summary">{{ . }}</p>{{ end }}
           <div class="hp-actions">

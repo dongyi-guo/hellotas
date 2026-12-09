@@ -26,8 +26,8 @@
               {{ with $s.links }}
               <div class="journey-first-links">
                 {{ range . }}
-                {{ $external := strings.HasPrefix .href "http" }}
-                <a href="{{ .href | safeURL }}"{{ if $external }} target="_blank" rel="noopener"{{ end }}>{{ with .labelKey }}{{ i18n . }}{{ end }}{{ .label }} {{ if $external }}↗{{ else }}↓{{ end }}</a>
+                {{ $external := strings.HasPrefix .href "http" }}{{ $mail := strings.HasPrefix .href "mailto:" }}
+                <a href="{{ .href | safeURL }}"{{ if $external }} target="_blank" rel="noopener"{{ end }}>{{ with .labelKey }}{{ i18n . }}{{ end }}{{ .label }}{{ if $external }} ↗{{ else if not $mail }} ↓{{ end }}</a>
                 {{ end }}
               </div>
               {{ end }}
@@ -84,10 +84,6 @@
           {{ range hugo.Data.journey.step1.basics }}
           <article class="journey-basic-card">
             <div class="journey-basic-head">
-              <div class="journey-basic-icon">
-                {{- $img := partial "img.html" (dict "src" .image "width" 60) }}
-                <img src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}"{{ end }} alt="{{ i18n .altKey }}" loading="lazy" width="60" height="60">
-              </div>
               <h3>{{ i18n .titleKey }}</h3>
             </div>
             <ul class="journey-basic-list">
@@ -116,7 +112,7 @@
 
       <aside class="journey-note">
         <h3>{{ i18n "journeyStep1MissedTitle" }}</h3>
-        <p>{{ i18n "journeyStep1MissedText" | safeHTML }}</p>
+        <p>{{ printf (i18n "journeyStep1MissedText") ("utas/" | relLangURL) | safeHTML }}</p>
       </aside>
 
       <section class="journey-next">
@@ -124,7 +120,7 @@
           <h3>{{ i18n "journeyStep1NextTitle" }}</h3>
           <p>{{ i18n "journeyStep1NextText" }}</p>
         </div>
-        <a href="{{ "journey/step-2/" | relLangURL }}" class="btn-primary journey-next-btn">{{ i18n "journeyStep1NextCta" }}</a>
+        <a href="{{ "journey/step-3/" | relLangURL }}" class="btn-primary journey-next-btn">{{ i18n "journeyStep1NextCta" }}</a>
       </section>
 
       <p class="journey-credit">{{ i18n "journeyStep1PhotoCredit" }}</p>

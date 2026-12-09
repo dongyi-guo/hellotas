@@ -34,7 +34,7 @@ creators:
         length: "5:34"
         year: 2025
   - name: "Meredith Castles"
-    href: "https://www.youtube.com/@MeredithCastles"
+    href: "https://www.youtube.com/@DoctorMeredith"
     avatar: "/images/fun-fitness/youtube-creators/meredith-castles-avatar.jpg"
     banner: "/images/fun-fitness/youtube-creators/meredith-castles-banner.jpg"
     subscribers: 439
@@ -78,9 +78,9 @@ creators:
           zh: "调查现场和幕后花絮的照片与短视频。"
           ne: "खोजीका क्रम र पर्दा पछाडिका फोटो तथा रिल्स।"
       - icon: "youtube"
-        name: "Meredith Castles Gaming"
-        handle: "@MeredithCastlesGaming"
-        href: "https://www.youtube.com/@MeredithCastlesGaming"
+        name: "Doctor Meredith Plays"
+        handle: "@DoctorMeredith_Plays"
+        href: "https://www.youtube.com/@DoctorMeredith_Plays"
         text:
           en: "Gaming videos, full stream replays and side quests."
           zh: "游戏视频、完整直播回放和各种支线冒险。"

@@ -1,0 +1,111 @@
+{{ define "main" }}
+{{- /* UTAS Motorsport team page (issue #27), after Meyching Vong's redesign draft.
+     Photos: static/images/utas/motorsport/. Text: motorsport* keys in i18n/. */ -}}
+{{- $dir := "/images/utas/motorsport/" -}}
+{{- $fb := "https://www.facebook.com/UniversityofTasmaniaMotorsport" -}}
+<div class="page-motorsport">
+  <section class="ms-hero">
+    {{- $img := partial "img.html" (dict "src" (print $dir "motorsport-track-day.jpg") "widths" (slice 800 1200)) }}
+    <img class="ms-hero-photo" src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}" sizes="100vw"{{ end }} alt="{{ i18n "motorsportHeroAlt" }}" width="1193" height="791" fetchpriority="high">
+    <div class="ms-hero-band">
+      <div class="container">
+        <h1>{{ i18n "motorsportTitle" }}</h1>
+        <p>{{ i18n "motorsportLead" }}</p>
+      </div>
+    </div>
+  </section>
+
+  {{ partial "passon-bar.html" (dict "page" . "message" (i18n "motorsportShareLabel")) }}
+
+  <div class="container">
+    <section class="ms-section">
+      <h2 class="ms-heading">{{ i18n "motorsportBuildTitle" }}</h2>
+      <p class="ms-lead">{{ i18n "motorsportBuildText" }}</p>
+      <figure class="ms-wide">
+        {{- $img := partial "img.html" (dict "src" (print $dir "motorsport-e44-campus.jpg") "widths" (slice 600 1000 1206)) }}
+        <img src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}" sizes="(max-width: 1100px) 100vw, 1060px"{{ end }} alt="{{ i18n "motorsportCampusAlt" }}" width="1206" height="776" loading="lazy">
+        <a class="ms-join" href="{{ $fb }}" target="_blank" rel="noopener">{{ i18n "motorsportJoinCta" }} ↗</a>
+      </figure>
+    </section>
+
+    <section class="ms-section ms-split">
+      <h2 class="ms-heading">{{ i18n "motorsportWhoTitle" }}</h2>
+      <div class="ms-split-grid">
+        {{- $img := partial "img.html" (dict "src" (print $dir "motorsport-team-night.jpg") "widths" (slice 480 965)) }}
+        <img class="ms-photo" src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}" sizes="(max-width: 800px) 100vw, 620px"{{ end }} alt="{{ i18n "motorsportTeamAlt" }}" width="965" height="616" loading="lazy">
+        <div class="ms-copy">
+          <p>{{ i18n "motorsportWhoText1" }}</p>
+          <p>{{ i18n "motorsportWhoText2" }}</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="ms-band">
+    <div class="container ms-band-grid">
+      <div>
+        <h2>{{ i18n "motorsportYearTitle" }}</h2>
+        <p>{{ i18n "motorsportYearText" }}</p>
+      </div>
+      {{- $img := partial "img.html" (dict "src" (print $dir "motorsport-ramp.jpg") "widths" (slice 480 943)) }}
+      <img class="ms-photo" src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}" sizes="(max-width: 800px) 100vw, 560px"{{ end }} alt="{{ i18n "motorsportRampAlt" }}" width="943" height="624" loading="lazy">
+    </div>
+  </section>
+
+  <div class="container">
+    <section class="ms-section ms-industry">
+      <div>
+        <h2 class="ms-heading">{{ i18n "motorsportIndustryTitle" }}</h2>
+        <p class="ms-lead">{{ i18n "motorsportIndustryLead" }}</p>
+      </div>
+      <dl class="ms-points">
+        {{ range slice "Design" "Partners" "Career" }}
+        <div>
+          <dt>{{ i18n (print "motorsport" . "Title") }}</dt>
+          <dd>{{ i18n (print "motorsport" . "Text") }}</dd>
+        </div>
+        {{ end }}
+      </dl>
+    </section>
+
+    <section class="ms-section">
+      <h2 class="ms-heading">{{ i18n "motorsportVideoTitle" }}</h2>
+      <figure class="ms-video">
+        <a href="https://www.youtube.com/watch?v=uUmh3PNkLBM" target="_blank" rel="noopener">
+          {{- $img := partial "img.html" (dict "src" (print $dir "motorsport-video.jpg") "widths" (slice 640 1280)) }}
+          <img src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}" sizes="(max-width: 1100px) 100vw, 1060px"{{ end }} alt="{{ i18n "motorsportVideoAlt" }}" width="1280" height="720" loading="lazy">
+          <span class="ms-video-cta">{{ i18n "motorsportVideoCta" }} ↗</span>
+        </a>
+        <figcaption>{{ i18n "motorsportVideoCaption" }}</figcaption>
+      </figure>
+    </section>
+
+    <section class="ms-section ms-contact">
+      <h2 class="ms-heading">{{ i18n "motorsportContactTitle" }}</h2>
+      <dl class="ms-points">
+        <div>
+          <dt>{{ i18n "motorsportContactJoinLabel" }}</dt>
+          <dd><a href="{{ $fb }}" target="_blank" rel="noopener">{{ i18n "motorsportContactJoinValue" }} ↗</a></dd>
+        </div>
+        <div>
+          <dt>{{ i18n "motorsportContactWhereLabel" }}</dt>
+          <dd>{{ i18n "motorsportContactWhereValue" }}</dd>
+        </div>
+        <div>
+          <dt>{{ i18n "motorsportContactWhenLabel" }}</dt>
+          <dd>{{ i18n "motorsportContactWhenValue" }}</dd>
+        </div>
+        <div>
+          <dt>{{ i18n "motorsportContactMoreLabel" }}</dt>
+          <dd>
+            <a href="https://www.utas.edu.au/about/academic-structure/engineering/motorsport-team" target="_blank" rel="noopener">{{ i18n "motorsportContactUtasLink" }} ↗</a><br>
+            <a href="https://www.saea.com.au/formula-sae-a" target="_blank" rel="noopener">{{ i18n "motorsportContactFsaeLink" }} ↗</a>
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+    <p class="journey-credit">{{ i18n "motorsportPhotoCredit" }}</p>
+  </div>
+</div>
+{{ end }}

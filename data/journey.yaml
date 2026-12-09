@@ -13,10 +13,18 @@ step1:
       links:
         - { label: CommBank, href: "https://www.commbank.com.au/moving-to-australia/study-in-australia.html" }
         - { labelKey: journeyStep1LinkHobartBranch, href: "https://www.commbank.com.au/personal/locate-us/tas/hobart/067000.html" }
+    - titleKey: journeyStep1FirstOshcTitle
+      textKey: journeyStep1FirstOshcText
+      links:
+        - { labelKey: journeyStep1LinkOshc, href: "https://www.privatehealth.gov.au/health_insurance/overseas/overseas_student_health_cover.htm" }
     - titleKey: journeyStep1First4Title
       textKey: journeyStep1First4Text
       links:
         - { labelKey: journeyStep1LinkAto, href: "https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn/foreign-passport-holders-permanent-migrants-and-temporary-visitors-tfn-application" }
+    - titleKey: journeyStep1FirstOrientationTitle
+      textKey: journeyStep1FirstOrientationText
+      links:
+        - { labelKey: journeyStep1LinkOrientation, href: "https://www.utas.edu.au/study/starting-at-the-university/orientation-program" }
     - titleKey: journeyStep1First5Title
       textKey: journeyStep1First5Text
       links:
@@ -27,6 +35,11 @@ step1:
         - { label: Seek, href: "https://www.seek.com.au/" }
         - { label: Indeed, href: "https://au.indeed.com/" }
         - { label: Jora, href: "https://au.jora.com/" }
+    - titleKey: journeyStep1FirstAdviserTitle
+      textKey: journeyStep1FirstAdviserText
+      links:
+        - { labelKey: journeyStep1LinkStudentGuide, href: "https://universitytasmania.sharepoint.com/sites/StudentPortal/SitePages/In.aspx#international-student-support" }
+        - { label: ISA@utas.edu.au, href: "mailto:ISA@utas.edu.au" }
   priorities:
     - image: images/journey/step-1/step-1-income-banner.jpg
       imagePosition: "50% 72%"
@@ -99,6 +112,7 @@ step1:
   checklist:
     - journeyStep1Checklist1
     - journeyStep1Checklist2
+    - journeyStep1ChecklistOshc
     - journeyStep1Checklist3
     - journeyStep1Checklist4
     - journeyStep1Checklist5

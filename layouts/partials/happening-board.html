@@ -154,7 +154,7 @@
   {{ with sort (where $events "pinned" "gt" 0) "pinned" }}
   <div class="hp-section hp-picks-section" id="recommended" data-picks>
     <div class="hp-head">
-      <h2>{{ partial "pin-icon.html" 24 }}{{ i18n "happeningPickedTitle" }}</h2>
+      <h2>{{ i18n "happeningPickedTitle" }}</h2>
       <p>{{ i18n "happeningPickedSub" }}</p>
     </div>
     <div class="hp-deck" data-deck aria-roledescription="carousel" aria-label="{{ i18n "happeningPickedTitle" }}">
@@ -205,7 +205,7 @@
           <span class="hp-row-day" data-day>{{ (time .start).Format "2" }}</span>
         </span>
         <span class="hp-row-main">
-          {{ if .pinned }}<span class="hp-row-pin">{{ partial "pin-icon.html" 12 }}{{ i18n "happeningPinned" }}</span>{{ end }}
+          {{ if .pinned }}<span class="hp-row-pin">{{ i18n "happeningPinned" }}</span>{{ end }}
           <span class="hp-row-title">{{ .title }}</span>
           {{ with .host }}<span class="hp-row-host">{{ . }}</span>{{ end }}
         </span>

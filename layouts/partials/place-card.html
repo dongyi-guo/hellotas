@@ -102,7 +102,7 @@
         {{ range . }}
         <div>
           <dt>{{ i18n .labelKey }}</dt>
-          <dd>{{ if .href }}<a href="{{ .href | safeURL }}"{{ if strings.HasPrefix .href "http" }} target="_blank" rel="noopener"{{ end }}>{{ i18n .valueKey }}</a>{{ else }}{{ i18n .valueKey }}{{ end }}</dd>
+          <dd>{{ if .href }}{{ $ext := strings.HasPrefix .href "http" }}<a href="{{ if or $ext (strings.HasPrefix .href "#") (strings.HasPrefix .href "mailto:") }}{{ .href | safeURL }}{{ else }}{{ .href | relLangURL }}{{ end }}"{{ if $ext }} target="_blank" rel="noopener"{{ end }}>{{ i18n .valueKey }}{{ if not $ext }} →{{ end }}</a>{{ else }}{{ i18n .valueKey }}{{ end }}</dd>
         </div>
         {{ end }}
       </dl>
