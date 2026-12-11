@@ -399,7 +399,7 @@ homeTrustStrip: "<strong>New to Tasmania? Settle in first.</strong> Find a place
 homeCommunitiesLabel: "Communities"
 homeCampusTitle: "UTAS"
 homeCampusLead: "Looking to broaden your horizons? TUSA is the home of over 100 diverse clubs and societies across the campus."
-homeCampusOrgs: "Or dive straight into hands-on tech communities like the <a href=\"%s\" target=\"_blank\" rel=\"noopener\">ICT Programming Club</a> and <a href=\"%s\" target=\"_blank\" rel=\"noopener\">UTAS Motorsport</a>."
+homeCampusOrgs: "Or dive straight into hands-on tech communities like the <a href=\"%s\" target=\"_blank\" rel=\"noopener\">ICT Programming Club</a> and <a href=\"%s\">UTAS Motorsport</a> (<a href=\"%s\" target=\"_blank\" rel=\"noopener\">official site ↗</a>)."
 homeCampusExplore: "Explore all UTAS clubs ↗"
 homeCampusCta: "FIND A TUSA CLUB"
 homeCampusImageAlt: "University of Tasmania staff at an Information and Communication Technology stall with a humanoid robot and arcade machine"

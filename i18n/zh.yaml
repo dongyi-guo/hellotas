@@ -398,7 +398,7 @@ homeTrustStrip: "<strong>刚到塔斯马尼亚？先安顿下来。</strong>找�
 homeCommunitiesLabel: "社区"
 homeCampusTitle: "UTAS"
 homeCampusLead: "想拓展视野？TUSA 是校园里 100 多个多元社团与学会的大本营。"
-homeCampusOrgs: "也可以直接加入动手型技术社区，例如 <a href=\"%s\" target=\"_blank\" rel=\"noopener\">ICT Programming Club</a> 和 <a href=\"%s\" target=\"_blank\" rel=\"noopener\">UTAS Motorsport</a>。"
+homeCampusOrgs: "也可以直接加入动手型技术社区，例如 <a href=\"%s\" target=\"_blank\" rel=\"noopener\">ICT Programming Club</a> 和 <a href=\"%s\">UTAS Motorsport</a>（<a href=\"%s\" target=\"_blank\" rel=\"noopener\">官方网站 ↗</a>）。"
 homeCampusExplore: "浏览全部 UTAS 社团 ↗"
 homeCampusCta: "查找 TUSA 社团"
 homeCampusImageAlt: "塔斯马尼亚大学教职工在信息与通信技术摊位上，旁有人形机器人和街机"

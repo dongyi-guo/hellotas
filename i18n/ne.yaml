@@ -399,7 +399,7 @@ homeTrustStrip: "<strong>तस्मानियामा नयाँ हु�
 homeCommunitiesLabel: "समुदायहरू"
 homeCampusTitle: "UTAS"
 homeCampusLead: "आफ्नो क्षितिज फराकिलो पार्न चाहनुहुन्छ? TUSA क्याम्पसमा 100 भन्दा बढी विविध क्लब र सोसाइटीहरूको घर हो।"
-homeCampusOrgs: "व्यावहारिक प्राविधिक समुदायमा पनि जोडिन सक्नुहुन्छ, जस्तै <a href=\"%s\" target=\"_blank\" rel=\"noopener\">ICT Programming Club</a> र <a href=\"%s\" target=\"_blank\" rel=\"noopener\">UTAS Motorsport</a>।"
+homeCampusOrgs: "व्यावहारिक प्राविधिक समुदायमा पनि जोडिन सक्नुहुन्छ, जस्तै <a href=\"%s\" target=\"_blank\" rel=\"noopener\">ICT Programming Club</a> र <a href=\"%s\">UTAS Motorsport</a> (<a href=\"%s\" target=\"_blank\" rel=\"noopener\">आधिकारिक वेबसाइट ↗</a>)।"
 homeCampusExplore: "सबै UTAS क्लब हेर्नुहोस् ↗"
 homeCampusCta: "TUSA क्लब खोज्नुहोस्"
 homeCampusImageAlt: "University of Tasmania का कर्मचारीहरू सूचना तथा सञ्चार प्रविधि स्टलमा, मानव आकारको रोबोट र आर्केड मेसिनसहित"
