@@ -31,7 +31,8 @@
           {{ with $photos }}
           {{ $from := partial "photo-sources.html" $event }}
           {{ $sources := slice }}{{ range . }}{{ $sources = $sources | append (index $from . | default ($event.Params.url | default "")) }}{{ end }}
-          {{ partial "carousel.html" (dict "images" . "sources" $sources "alt" $event.Title "class" "carousel--fit" "lazy" true "backdrop" true "lightbox" true) }}
+          {{- /* Photos fill the box (cropped at the edges); the lightbox still opens each one whole */ -}}
+          {{ partial "carousel.html" (dict "images" . "sources" $sources "alt" $event.Title "lazy" true "lightbox" true "sizes" "(max-width: 768px) 100vw, 640px") }}
           {{ end }}
         </div>
         <div class="hp-card-body">
