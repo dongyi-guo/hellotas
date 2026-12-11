@@ -24,8 +24,12 @@
     {{ if $facts.tbc }}
     <p class="event-detail-meta">{{ i18n "eventDetailsTBC" }}</p>
     {{ else }}
-    {{ with $facts.location }}<p class="event-detail-meta">{{ . }}</p>{{ end }}
-    {{ with $facts.when }}<p class="event-detail-meta">{{ . }}</p>{{ end }}
+    {{ if or $facts.when $facts.location }}
+    <ul class="hp-facts event-detail-facts">
+      {{ with $facts.when }}<li>{{ partial "fact-icon.html" "date" }}<span>{{ . }}</span></li>{{ end }}
+      {{ with $facts.location }}<li>{{ partial "fact-icon.html" "place" }}<span>{{ . }}</span></li>{{ end }}
+    </ul>
+    {{ end }}
     {{ end }}
     {{ partial "event-people.html" (dict "speakers" .Params.speakers "organisers" .Params.organisers "host" .Params.host) }}
 

@@ -151,7 +151,7 @@
                    it looks finished once that day has passed */ -}}
               {{- $multiDay := ne (time.Format "2006-01-02" .start) (time.Format "2006-01-02" .end) -}}
               {{- $sameYear := eq (time.Format "2006" .start) (time.Format "2006" .end) }}
-              <span class="latest-event-meta"><time datetime="{{ .start }}">{{ if $en }}{{ time.Format (cond (and $multiDay $sameYear) "Mon 2 Jan" "Mon 2 Jan 2006") .start }}{{ else }}{{ partial "date-short.html" .start }}{{ end }}</time>{{ if $multiDay }} – <time datetime="{{ .end }}">{{ if $en }}{{ time.Format "Mon 2 Jan 2006" .end }}{{ else }}{{ partial "date-short.html" .end }}{{ end }}</time>{{ end }}{{ with .host }} · {{ . }}{{ end }}{{ if eq .format "online" }} · {{ i18n "happeningFormatOnline" }}{{ end }}</span>
+              <span class="latest-event-meta fact-line">{{ partial "fact-icon.html" "date" }}<span><time datetime="{{ .start }}">{{ if $en }}{{ time.Format (cond (and $multiDay $sameYear) "Mon 2 Jan" "Mon 2 Jan 2006") .start }}{{ else }}{{ partial "date-short.html" .start }}{{ end }}</time>{{ if $multiDay }} – <time datetime="{{ .end }}">{{ if $en }}{{ time.Format "Mon 2 Jan 2006" .end }}{{ else }}{{ partial "date-short.html" .end }}{{ end }}</time>{{ end }}{{ with .host }} · {{ . }}{{ end }}{{ if eq .format "online" }} · {{ i18n "happeningFormatOnline" }}{{ end }}</span></span>
             </span>
           </a>
         </li>

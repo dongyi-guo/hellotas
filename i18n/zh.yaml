@@ -895,7 +895,7 @@ notFoundHome: "返回首页"
 # UTAS Motorsport team page (layouts/utas/motorsport.html, issue #27)
 motorsportTitle: "UTAS 赛车队"
 motorsportLead: "对任何想与业界合作、在学习期间积累实践技能的学生来说，这都是最好的经历。"
-motorsportShareLabel: "身边有人想亲手造一辆赛车吗？把这个页面转给他们。"
+motorsportOfficialCta: "车队官方页面"
 motorsportHeroAlt: "UTAS 赛车队成员在比赛日与赛车一起在赛道上"
 motorsportBuildTitle: "准备好造一辆赛车了吗？"
 motorsportBuildText: "加入由学生运营的 Formula SAE 车队，设计、制造一辆开轮式赛车，并参加全国比赛。"

@@ -3,6 +3,8 @@ title:
   zh: "Industry Connect：Intuit Technologies ICT 卓越体验日"
   ne: "Industry Connect: Intuit Technologies मा ICT Excellence Experience"
 # The date of the day wasn't announced; Intuit Technologies shared it on 4 December 2026
+# sort_date only places it in the events list (newest first); the page still shows event_time
+sort_date: "2026-12-04"
 event_time:
   en: "Late 2026, after the ICT Awards Night"
   zh: "2026 年底，ICT 颁奖之夜之后"

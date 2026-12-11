@@ -31,7 +31,7 @@
       {{- end }}
       {{- $caption := $.caption | default $.alt }}{{ with $.captions }}{{ with index . $i }}{{ $caption = printf "%s · %s" $caption . }}{{ end }}{{ end }}
       {{- $source := $.source | default "" }}{{ with $.sources }}{{ with index . $i }}{{ $source = . }}{{ end }}{{ end }}
-      {{- $img := partial "img.html" (dict "src" $src "widths" (slice 480 960 1600)) }}
+      {{- $img := partial "img.html" (dict "src" $src "widths" (slice 640 1080 1600 2400)) }}
       {{- $isLazy := or $.lazy (gt $i 0) }}
       <img src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}" sizes="{{ if $isLazy }}auto, {{ end }}{{ $sizes }}"{{ end }}{{ with $img.width }} width="{{ . }}" height="{{ $img.height }}"{{ end }} alt="{{ $.alt }}"{{ if $.lightbox }} data-full="{{ $img.full }}" data-caption="{{ $caption }}"{{ with $source }} data-source="{{ . }}"{{ end }}{{ end }}{{ if $isLazy }} loading="lazy"{{ end }} decoding="async">
       {{- with $.captions }}{{ with index . $i }}<span class="carousel-caption">{{ . }}</span>{{ end }}{{ end }}

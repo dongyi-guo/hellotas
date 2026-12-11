@@ -9,13 +9,17 @@
     <img class="ms-hero-photo" src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}" sizes="100vw"{{ end }} alt="{{ i18n "motorsportHeroAlt" }}" width="1193" height="791" fetchpriority="high">
     <div class="ms-hero-band">
       <div class="container">
-        <h1>{{ i18n "motorsportTitle" }}</h1>
+        <div class="ms-hero-head">
+          <h1>{{ i18n "motorsportTitle" }}</h1>
+          <div class="ms-hero-actions">
+            <a class="ms-hero-btn" href="https://www.utas.edu.au/about/academic-structure/engineering/motorsport-team" target="_blank" rel="noopener">{{ i18n "motorsportOfficialCta" }} ↗</a>
+            <button type="button" class="ms-hero-btn" data-copy="{{ .Permalink }}" data-share data-share-title="{{ i18n "motorsportTitle" }}" data-copied="{{ i18n "eventsLinkCopied" }}">{{ i18n "eventsShareTitle" }}</button>
+          </div>
+        </div>
         <p>{{ i18n "motorsportLead" }}</p>
       </div>
     </div>
   </section>
-
-  {{ partial "passon-bar.html" (dict "page" . "message" (i18n "motorsportShareLabel")) }}
 
   <div class="container">
     <section class="ms-section">
@@ -68,7 +72,7 @@
       </dl>
     </section>
 
-    <section class="ms-section">
+    <section class="ms-section ms-video-section">
       <h2 class="ms-heading">{{ i18n "motorsportVideoTitle" }}</h2>
       <figure class="ms-video">
         <a href="https://www.youtube.com/watch?v=uUmh3PNkLBM" target="_blank" rel="noopener">

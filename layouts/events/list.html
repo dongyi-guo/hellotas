@@ -45,8 +45,8 @@
             <h3 class="hp-card-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
           </div>
           <ul class="hp-facts">
-            {{ with $facts.when }}<li><span>{{ . }}</span></li>{{ end }}
-            {{ with $facts.location }}<li><span>{{ . }}</span></li>{{ end }}
+            {{ with $facts.when }}<li>{{ partial "fact-icon.html" "date" }}<span>{{ . }}</span></li>{{ end }}
+            {{ with $facts.location }}<li>{{ partial "fact-icon.html" "place" }}<span>{{ . }}</span></li>{{ end }}
           </ul>
           {{ with .Params.summary }}<p class="hp-summary">{{ . }}</p>{{ end }}
           <div class="hp-actions">
@@ -116,10 +116,16 @@
   <div class="year-divider"></div>
 
   <div class="events-grid">
-    {{- /* Newest first by date; events with no date yet go last, in weight order. Pinned ones are also up top. */ -}}
+    {{- /* Newest first. An event without a start date sorts by its sort_date (the day it was announced, say)
+         without showing it; events with neither go last, in weight order. */ -}}
     {{ $dated := slice }}{{ $undated := slice }}
-    {{ range $.Pages.ByWeight }}{{ if eq .Params.year $year }}{{ if .Date.IsZero }}{{ $undated = $undated | append . }}{{ else }}{{ $dated = $dated | append . }}{{ end }}{{ end }}{{ end }}
-    {{ range (sort $dated "Date" "desc") | append $undated }}
+    {{ range $.Pages.ByWeight }}{{ if eq .Params.year $year }}
+      {{ $key := "" }}
+      {{ if not .Date.IsZero }}{{ $key = .Date.UTC.Format "2006-01-02T15:04" }}{{ else }}{{ with .Params.sort_date }}{{ $key = (time .).UTC.Format "2006-01-02T15:04" }}{{ end }}{{ end }}
+      {{ if $key }}{{ $dated = $dated | append (dict "key" $key "page" .) }}{{ else }}{{ $undated = $undated | append . }}{{ end }}
+    {{ end }}{{ end }}
+    {{ $ordered := slice }}{{ range sort $dated "key" "desc" }}{{ $ordered = $ordered | append .page }}{{ end }}
+    {{ range $ordered | append $undated }}
     {{ if eq .Params.year $year }}
     {{ $event := . }}
     {{- /* Everything a visitor might search for: name, type and topics (kept as search words), place, date, cost, write-up and LinkedIn posts */ -}}
@@ -149,7 +155,10 @@
         {{ if $facts.tbc }}
         <p class="event-meta">{{ i18n "eventDetailsTBC" }}</p>
         {{ else if or $facts.location $facts.when }}
-        <p class="event-meta">{{ $facts.location }}{{ if and $facts.location $facts.when }} · {{ end }}{{ $facts.when }}</p>
+        <ul class="hp-facts event-facts">
+          {{ with $facts.when }}<li>{{ partial "fact-icon.html" "date" }}<span>{{ . }}</span></li>{{ end }}
+          {{ with $facts.location }}<li>{{ partial "fact-icon.html" "place" }}<span>{{ . }}</span></li>{{ end }}
+        </ul>
         {{ end }}
         {{ with .Params.summary }}<p class="event-summary">{{ . }}</p>{{ end }}
         {{ with .Params.student_voice }}

@@ -24,14 +24,14 @@
       {{- $main := false -}}
       {{- range $.widths -}}
         {{- if lt . $orig.Width -}}
-          {{- $copy := $orig.Resize (printf "%dx webp q76" .) -}}
+          {{- $copy := $orig.Resize (printf "%dx webp q82" .) -}}
           {{- $set = $set | append (printf "%s %dw" $copy.RelPermalink $copy.Width) -}}
           {{- if or (not $main) (le . 960) }}{{ $main = $copy }}{{ end -}}
         {{- end -}}
       {{- end -}}
       {{- /* The original's own size is the largest copy when it is smaller than the largest width asked for */ -}}
       {{- if le $orig.Width (index (last 1 $.widths) 0) -}}
-        {{- $copy := $orig.Process "webp q78" -}}
+        {{- $copy := $orig.Process "webp q84" -}}
         {{- $set = $set | append (printf "%s %dw" $copy.RelPermalink $copy.Width) -}}
         {{- if not $main }}{{ $main = $copy }}{{ end -}}
       {{- end -}}
@@ -39,11 +39,11 @@
     {{- else -}}
       {{- $want := $.width | default 800 -}}
       {{- $one := $orig -}}
-      {{- if gt $orig.Width $want }}{{ $one = $orig.Resize (printf "%dx webp q78" $want) }}{{ else }}{{ $one = $orig.Process "webp q80" }}{{ end -}}
+      {{- if gt $orig.Width $want }}{{ $one = $orig.Resize (printf "%dx webp q84" $want) }}{{ else }}{{ $one = $orig.Process "webp q85" }}{{ end -}}
       {{- $out = merge $out (dict "src" $one.RelPermalink "width" $one.Width "height" $one.Height) -}}
       {{- if gt $orig.Width $want -}}
         {{- $two := $orig -}}
-        {{- if gt $orig.Width (mul $want 2) }}{{ $two = $orig.Resize (printf "%dx webp q72" (mul $want 2)) }}{{ else }}{{ $two = $orig.Process "webp q75" }}{{ end -}}
+        {{- if gt $orig.Width (mul $want 2) }}{{ $two = $orig.Resize (printf "%dx webp q82" (mul $want 2)) }}{{ else }}{{ $two = $orig.Process "webp q84" }}{{ end -}}
         {{- $out = merge $out (dict "srcset" (printf "%s 1x, %s 2x" $one.RelPermalink $two.RelPermalink)) -}}
       {{- end -}}
     {{- end -}}

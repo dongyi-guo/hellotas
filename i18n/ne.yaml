@@ -898,7 +898,7 @@ notFoundHome: "गृहपृष्ठमा फर्कनुहोस्"
 # UTAS Motorsport team page (layouts/utas/motorsport.html, issue #27)
 motorsportTitle: "UTAS Motorsport"
 motorsportLead: "उद्योगसँग काम गर्न र पढ्दै गर्दा व्यावहारिक सीप सिक्न चाहने जुनसुकै विद्यार्थीका लागि उत्कृष्ट अनुभव।"
-motorsportShareLabel: "रेस कार बनाउन मन पराउने कोही चिन्नुहुन्छ? यो पेज उहाँलाई पठाउनुहोस्।"
+motorsportOfficialCta: "टोलीको आधिकारिक पेज"
 motorsportHeroAlt: "प्रतियोगिताको दिन ट्र्याकमा टोलीको कारसँग UTAS Motorsport का सदस्यहरू"
 motorsportBuildTitle: "रेस कार बनाउन तयार हुनुहुन्छ?"
 motorsportBuildText: "विद्यार्थीले चलाउने Formula SAE टोलीमा जोडिनुहोस्। राष्ट्रिय प्रतियोगितामा खुला-पाङ्ग्रे कार डिजाइन गर्नुहोस्, बनाउनुहोस् र दौडाउनुहोस्।"

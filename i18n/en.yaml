@@ -898,7 +898,7 @@ notFoundHome: "Back to the homepage"
 # UTAS Motorsport team page (layouts/utas/motorsport.html, issue #27)
 motorsportTitle: "UTAS Motorsport"
 motorsportLead: "The ultimate experience for any student who wants to work with industry and gain practical skills while studying."
-motorsportShareLabel: "Know someone who would love to build a race car? Pass this page on."
+motorsportOfficialCta: "Official team page"
 motorsportHeroAlt: "UTAS Motorsport members with the team car at the track on competition day"
 motorsportBuildTitle: "Ready to build a race car?"
 motorsportBuildText: "Join the student-run Formula SAE team. Design, build and race an open-wheel car in the national competition."

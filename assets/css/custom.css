@@ -1181,6 +1181,10 @@ html:has(.channel-dialog[open]) { overflow: hidden; }
   margin-bottom: 24px;
 }
 
+.event-detail-facts { gap: 8px; margin-bottom: 24px; }
+.event-detail-facts li { font-size: 16px; }
+.event-detail-facts svg { width: 17px; height: 17px; margin-top: 3px; }
+
 .event-detail-content {
   font-size: 17px;
   color: var(--text-dark);
@@ -3033,8 +3037,9 @@ img.author-avatar {
   padding-bottom: 96px;
 }
 
-/* UTAS and Tasmania Community: the cards use the page's full width, lined up with the share bar above */
+/* UTAS, Kickstart and Tasmania Community: the content uses the page's full width, lined up with the share bar above */
 .page-utas .journey-main,
+#step-1 .journey-main,
 #step-3 .journey-main { max-width: none; }
 
 .journey-priorities {
@@ -4125,6 +4130,18 @@ html:has(.lightbox[open]) { overflow: hidden; }
   font-size: 14px;
   color: var(--text-mid);
   line-height: 1.45;
+}
+
+.fact-line { display: flex; align-items: flex-start; gap: 7px; }
+.hp-facts svg,
+.fact-line > svg {
+  flex: none;
+  margin-top: 2px;
+  fill: none;
+  stroke: var(--brand);
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 
@@ -5821,14 +5838,26 @@ button[aria-busy="true"] { opacity: 0.6; cursor: progress; }
 }
 
 /* ===== UTAS Motorsport team page (layouts/utas/motorsport.html, issue #27), after Meyching Vong's draft ===== */
-.page-motorsport { --ms-glow: radial-gradient(120% 140% at 45% 50%, #F0566A 0%, #F4877A 45%, #F2C094 100%); }
-.ms-hero { position: relative; margin-bottom: 48px; }
+.page-motorsport { --ms-glow: radial-gradient(120% 140% at 45% 50%, #F0566A 0%, #F4877A 45%, #F2C094 100%); --ms-red: #C81E32; }
+.ms-hero { position: relative; }
+.ms-hero-head { display: flex; align-items: center; justify-content: space-between; gap: 16px 32px; flex-wrap: wrap; margin-bottom: 14px; }
+.ms-hero-head h1 { margin-bottom: 0; }
+.ms-hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.ms-hero-btn {
+  display: inline-flex; align-items: center; padding: 12px 24px; border: 0; border-radius: 999px;
+  background: #FFFFFF; color: var(--ms-red); font: inherit; font-size: 16px; font-weight: 700; text-decoration: none; cursor: pointer;
+  box-shadow: 0 6px 18px rgba(120, 20, 30, 0.18); transition: transform 0.2s, box-shadow 0.2s;
+}
+.ms-hero-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(120, 20, 30, 0.24); color: var(--ms-red); }
+.ms-hero-btn:active { transform: scale(0.97); }
 .ms-hero-photo { display: block; width: 100%; height: clamp(260px, 42vw, 520px); object-fit: cover; object-position: 50% 40%; }
 .ms-hero-band { background: var(--ms-glow); color: #FFFFFF; padding: 40px 0 44px; }
-.ms-hero-band h1 { font-size: clamp(40px, 6vw, 72px); font-weight: 800; letter-spacing: -1.5px; line-height: 1.05; margin-bottom: 14px; }
+.ms-hero-band h1 { font-size: clamp(40px, 6vw, 72px); font-weight: 800; letter-spacing: -1.5px; line-height: 1.05; }
 .ms-hero-band p { font-size: 19px; line-height: 1.5; max-width: 640px; }
 .ms-section { margin: 72px 0; }
-.ms-heading { font-size: clamp(30px, 4vw, 46px); font-weight: 800; letter-spacing: -1px; line-height: 1.1; color: var(--text-dark); margin-bottom: 18px; }
+.page-motorsport > .container:first-of-type > .ms-section:first-child { margin-top: 64px; }
+.ms-heading { font-size: clamp(30px, 4vw, 46px); font-weight: 800; letter-spacing: -1px; line-height: 1.1; color: var(--text-dark); margin-bottom: 20px; }
+.ms-split .ms-heading, .ms-contact .ms-heading, .ms-video-section .ms-heading { margin-bottom: 28px; }
 .ms-lead { font-size: 18px; line-height: 1.55; color: var(--text-mid); max-width: 640px; margin-bottom: 28px; }
 .ms-wide { position: relative; margin: 0; border-radius: 20px; overflow: hidden; box-shadow: var(--tint-shadow); }
 .ms-wide img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; object-position: 50% 62%; }

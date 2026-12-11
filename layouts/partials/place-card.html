@@ -52,7 +52,7 @@
     {{ end }}
     {{ with $p.feature }}
     <div class="place-map place-feature">
-      {{- $img := partial "img.html" (dict "src" .src "widths" (slice 480 760 1100)) }}
+      {{- $img := partial "img.html" (dict "src" .src "widths" (slice 480 760 1200)) }}
       <img src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}"{{ end }} sizes="(max-width: 900px) 100vw, 560px" alt="{{ i18n .altKey }}" width="{{ $img.width }}" height="{{ $img.height }}" loading="lazy" decoding="async">
       <a class="place-map-link" href="{{ .href }}" target="_blank" rel="noopener">{{ i18n .labelKey }} ↗</a>
     </div>

@@ -35,9 +35,9 @@
       <h3 class="hp-card-title">{{ .title }}</h3>
     </div>
     <ul class="hp-facts">
-      <li><time datetime="{{ .start }}" data-when>{{ .fallbackDate }}</time></li>
-      <li><span>{{ if eq .format "online" }}{{ .formatLabel }}{{ else }}{{ .location }}{{ end }}{{ with .host }} · {{ . }}{{ end }}</span></li>
-      {{ with .cost }}<li><span>{{ . }}</span></li>{{ end }}
+      <li>{{ partial "fact-icon.html" "date" }}<time datetime="{{ .start }}" data-when>{{ .fallbackDate }}</time></li>
+      <li>{{ partial "fact-icon.html" (cond (eq .format "online") "online" "place") }}<span>{{ if eq .format "online" }}{{ .formatLabel }}{{ else }}{{ .location }}{{ end }}{{ with .host }} · {{ . }}{{ end }}</span></li>
+      {{ with .cost }}<li>{{ partial "fact-icon.html" "cost" }}<span>{{ . }}</span></li>{{ end }}
     </ul>
     {{ partial "event-people.html" (dict "speakers" .speakers "organisers" .organisers "host" .host) }}
     {{ with .summary }}<p class="hp-summary">{{ . }}</p>{{ end }}

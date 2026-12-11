@@ -63,3 +63,9 @@ timeout = "10m"
   [cascade.target]
     kind = "section"
     path = "{/journey}"
+
+# Resized photo copies (layouts/partials/img.html): Lanczos keeps them sharp; the default (box) made them soft
+[imaging]
+  resampleFilter = "lanczos"
+  [imaging.webp]
+    hint = "photo"

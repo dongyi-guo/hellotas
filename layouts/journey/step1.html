@@ -41,8 +41,8 @@
         {{ range hugo.Data.journey.step1.priorities }}
         <article class="journey-priority-card{{ with .tips }} journey-priority-card--detailed{{ end }}"{{ with .id }} id="{{ . }}"{{ end }}>
           <div class="journey-priority-media">
-            {{- $img := partial "img.html" (dict "src" .image "widths" (slice 480 760 1100)) }}
-            <img src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}" sizes="(max-width: 1100px) 100vw, 980px"{{ end }} alt="{{ i18n .altKey }}" width="140" height="140"{{ with .imagePosition }} style="object-position: {{ . | safeCSS }}"{{ end }}>
+            {{- $img := partial "img.html" (dict "src" .image "widths" (slice 640 1100 1600 2400)) }}
+            <img src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}" sizes="(max-width: 1280px) 100vw, 1200px"{{ end }} alt="{{ i18n .altKey }}" width="140" height="140"{{ with .imagePosition }} style="object-position: {{ . | safeCSS }}"{{ end }}>
           </div>
           <div class="journey-priority-body">
             <div class="journey-priority-head">

@@ -209,7 +209,7 @@
           <span class="hp-row-title">{{ .title }}</span>
           {{ with .host }}<span class="hp-row-host">{{ . }}</span>{{ end }}
         </span>
-        <span class="hp-row-place">{{ if eq .format "online" }}{{ .formatLabel }}{{ else }}{{ .location }}{{ end }}</span>
+        <span class="hp-row-place fact-line">{{ partial "fact-icon.html" (cond (eq .format "online") "online" "place") }}<span>{{ if eq .format "online" }}{{ .formatLabel }}{{ else }}{{ .location }}{{ end }}</span></span>
         <span class="hp-row-when"><time datetime="{{ .start }}" data-when data-time-only>{{ .fallbackDate }}</time><span class="hp-when-slot" data-status hidden></span></span>
         {{ with .url }}<a class="hp-row-link" href="{{ . }}" target="_blank" rel="noopener">{{ i18n "happeningOfficialPage" }} <span aria-hidden="true">↗</span><span class="sr-only"> ({{ i18n "happeningNewTab" }})</span></a>{{ end }}
       </li>

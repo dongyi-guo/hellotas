@@ -714,6 +714,11 @@
     var timer;
     button.addEventListener('click', function () {
       var text = button.dataset.copy;
+      // data-share: open the device's share sheet where there is one, otherwise copy the link
+      if (button.hasAttribute('data-share') && navigator.share) {
+        navigator.share({ title: button.dataset.shareTitle || document.title, url: text }).catch(function () {});
+        return;
+      }
       var done = function () {
         button.textContent = button.dataset.copied;
         button.classList.add('is-copied');
