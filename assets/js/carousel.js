@@ -78,7 +78,7 @@
     });
   }
 
-  // Auto-advance ring, shared by the photo carousels and the Happening page (window.siteAutoAdvance).
+  // Auto-advance ring, shared by the photo carousels and the Happening page.
   // A small ring fills up over `delay` ms, then next() shows the next slide (the caller loops back to the first).
   // Clicking it pauses: it shows ⏸ until the pointer leaves, then ▶, and clicking ▶ plays again. reset() gives
   // the current slide a full turn (call it when someone moves the carousel by hand). The ring stops filling
@@ -129,8 +129,6 @@
     requestAnimationFrame(tick);
     return { reset: function () { elapsed = 0; } };
   }
-  window.siteRingButton = ringButton;
-  window.siteAutoAdvance = autoAdvance;
 
   // Deck: one wide card per slide, used by Happening's "Recommended by us" (happening.js) and the events page's
   // "Check This Out!" ([data-deck-static]).

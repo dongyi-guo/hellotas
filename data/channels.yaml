@@ -3,7 +3,7 @@
 # icon picks the glyph in layouts/partials/channel-icon.html.
 - icon: discord
   name: Discord
-  url: ""
+  url: "https://discord.gg/TAtXntsbj9"
 - icon: youtube
   name: YouTube
   url: ""

@@ -50,7 +50,6 @@ This is an early version. Some events are examples, and the full list is still b
 ## Built with
 
 - [Hugo](https://gohugo.io/) static site generator
-- [PaperMod](https://github.com/adityatelange/hugo-PaperMod) theme
 - GitHub Pages, deployed with GitHub Actions
 
 ## Run it locally

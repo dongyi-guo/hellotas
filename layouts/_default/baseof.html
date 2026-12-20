@@ -30,5 +30,6 @@
   {{ partial "community-strings.html" . }}
   {{ with resources.Get "js/community.js" }}{{ with . | minify | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}{{ end }}
   {{- end }}
+  {{ partial "tawkto.html" . }}
 </body>
 </html>

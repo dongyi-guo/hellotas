@@ -5,7 +5,7 @@
       "fun-fitness" "funFitnessFitLead" "noticeboard" "cmBoardWishLead" -}}
 {{- $steps := dict "step1" "journeyStep1Lead" "step2" "journeyStep2Lead" "step3" "journeyStep3Lead" -}}
 {{- $desc := .Description | default .Params.summary -}}
-{{- if not $desc }}{{ with index $steps (.Params.layout | default "") }}{{ $desc = i18n . }}{{ end }}{{ end -}}
+{{- if not $desc }}{{ with index $steps (.Layout | default "") }}{{ $desc = i18n . }}{{ end }}{{ end -}}
 {{- if not $desc }}{{ with index $intro (.Section | default (.File | default dict).ContentBaseName | default "") }}{{ $desc = i18n . }}{{ end }}{{ end -}}
 {{- if not $desc }}{{ $desc = i18n "homeHeroSubtitle" }}{{ end -}}
 {{- $desc = $desc | plainify | strings.TrimSpace | truncate 200 -}}
