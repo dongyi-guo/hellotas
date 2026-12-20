@@ -1,9 +1,10 @@
 {{- /* Every link of the Social page as one flat list, gathered from data/social.yaml, data/channels.yaml and
      data/fun_fitness/fun/youtube-creators.yaml. Context: the language code. Returns, in page order:
-       creators   [{ id, name, avatar, text }]
-       platforms  [{ id, name, colour }]
-       links      [{ creator, platform, href, label, text }]: creator and platform are entries of the lists above, so a
-                  view is this list filtered by one of them; label is the channel's own name, if any, and its handle */ -}}
+       creators   [{ id, name, avatar, banner, text, videos, highlights }]
+       platforms  [{ id, name, colour, colour2, action }]
+       links      [{ creator, platform, href, name, handle, text, image, wide }]: creator and platform are entries of the lists
+                  above, so a view is this list filtered by one of them; name is the channel's own name, if it has one,
+                  and image is its picture: its own, or the creator's banner (wide: true) */ -}}
 {{- $lang := . -}}
 {{- $data := partial "event-localize.html" (dict "v" hugo.Data.social "lang" $lang) -}}
 {{- $channels := partial "event-localize.html" (dict "v" hugo.Data.channels "lang" $lang) -}}
@@ -12,16 +13,17 @@
 {{- $creators := slice -}}
 {{- $links := slice -}}
 {{- range $i, $c := $data.creators -}}
-  {{- $creator := dict "id" (printf "creator-%d" $i) "name" $c.name "avatar" $c.avatar "text" $c.text -}}
+  {{- $creator := dict "id" (printf "creator-%d" $i) "name" $c.name "avatar" $c.avatar "banner" $c.banner "text" $c.text "highlights" $c.highlights "videos" slice -}}
   {{- $found := slice -}}
   {{- if $c.channels }}{{ range $channels }}{{ if .url }}
-    {{- $found = $found | append (dict "platform" .icon "href" .url "handle" .handle "text" .text) -}}
+    {{- $found = $found | append (dict "platform" .icon "href" .url "handle" .handle "text" .text "image" .image) -}}
   {{- end }}{{ end }}{{ end -}}
   {{- with $c.youtube }}{{ range where $tubers "name" . -}}
-    {{- $creator = merge $creator (dict "avatar" ($c.avatar | default .avatar) "text" ($c.text | default .text)) -}}
     {{- $stats := printf "%s · %s" (i18n "funFitnessSubscribers" (int .subscribers)) (i18n "funFitnessVideos" (int .count)) -}}
-    {{- $found = $found | append (dict "platform" "youtube" "href" .href "handle" (path.Base .href) "text" $stats) -}}
-    {{- range .elsewhere }}{{ $found = $found | append (dict "platform" .icon "href" .href "name" .name "handle" .handle "text" .text) }}{{ end -}}
+    {{- $creator = merge $creator (dict "avatar" ($c.avatar | default .avatar) "banner" ($c.banner | default .banner) "text" ($c.text | default .text) "videos" .videos) -}}
+    {{- $still := "" }}{{ range first 1 .videos }}{{ $still = printf "/images/fun-fitness/youtube-creators/video-%s.jpg" .id }}{{ end -}}
+    {{- $found = $found | append (dict "platform" "youtube" "href" .href "handle" (path.Base .href) "text" $stats "image" $still) -}}
+    {{- range .elsewhere }}{{ $found = $found | append (merge . (dict "platform" .icon)) }}{{ end -}}
   {{- else }}{{ errorf "data/social.yaml: no creator named %q in data/fun_fitness/fun/youtube-creators.yaml" . -}}
   {{- end }}{{ end -}}
   {{- range $c.links }}{{ $found = $found | append . }}{{ end -}}
@@ -29,13 +31,11 @@
   {{- range $found -}}
     {{- $platform := index (where $platforms "id" .platform) 0 -}}
     {{- if not $platform -}}
-      {{- $platform = dict "id" .platform "name" (title .platform) "colour" "var(--brand)" -}}
+      {{- $platform = dict "id" .platform "name" (title .platform) "colour" "#C8102E" "action" "visit" -}}
       {{- $platforms = $platforms | append $platform -}}
     {{- end -}}
-    {{- $label := slice -}}
-    {{- if and .name (ne .name $platform.name) }}{{ $label = $label | append .name }}{{ end -}}
-    {{- with .handle }}{{ $label = $label | append . }}{{ end -}}
-    {{- $links = $links | append (dict "creator" $creator "platform" $platform "href" .href "label" (delimit $label " · ") "text" .text) -}}
+    {{- $name := cond (eq (.name | default $platform.name) $platform.name) "" .name -}}
+    {{- $links = $links | append (dict "creator" $creator "platform" $platform "href" .href "name" $name "handle" .handle "text" .text "image" (.image | default $creator.banner) "wide" (not .image)) -}}
   {{- end -}}
 {{- end -}}
 {{- return (dict "creators" $creators "platforms" $platforms "links" $links) -}}

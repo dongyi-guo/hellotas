@@ -1,67 +1,101 @@
 {{- /*
-  Social page (/social/, data/social.yaml): the same links in two views, "By Creator" and "By Platform". Both are made
-  from the one list in partials/social-links.html. The switch is initSwitch in assets/js/carousel.js; without it the
-  creators are shown. Nothing links to this page yet: it is out of the sitemap and search results (front matter).
+  Social page (/social/, data/social.yaml): the same links in two views, "By Creator" (one card per creator, after the
+  creators on Fun & Fitness) and "By Platform" (one panel per platform, in its colours). Both are made from the one list in
+  partials/social-links.html. The switch is initSwitch in assets/js/carousel.js; without it the creators are shown.
+  Nothing links to this page yet: it is out of the sitemap and search results (front matter).
 */ -}}
 {{ define "main" }}
 {{- $social := partial "social-links.html" .Language.Lang -}}
-<section class="hero-section">
-  <div class="container">
-    <h1>{{ .Title }}</h1>
-    {{ with .Description }}<p class="hero-sub">{{ . }}</p>{{ end }}
+{{- $fill := "--platform: %s; --platform-2: %s" -}}
+<div data-switch="social-view">
+<section class="hero-section hub-hero">
+  <div class="container hub-hero-inner">
+    <div>
+      <h1>{{ .Title }}</h1>
+      {{ with .Description }}<p class="hero-sub">{{ . }}</p>{{ end }}
+      <div class="hp-view-toggle hub-toggle" data-segmented role="group" aria-label="{{ i18n "socialViewLabel" }}">
+        <button type="button" class="hp-view-btn" data-switch-to="creator" aria-pressed="true">{{ i18n "socialByCreator" }}</button>
+        <button type="button" class="hp-view-btn" data-switch-to="platform" aria-pressed="false">{{ i18n "socialByPlatform" }}</button>
+      </div>
+    </div>
+    <div class="hub-cloud" aria-hidden="true">
+      {{- range $social.platforms }}{{ if where $social.links "platform.id" .id }}
+      <span class="hub-fill" style="{{ printf $fill .colour (.colour2 | default "var(--platform-deep)") | safeCSS }}">{{ partial "channel-icon.html" .id }}</span>
+      {{- end }}{{ end }}
+    </div>
   </div>
 </section>
 
-<div class="container hub-page" data-switch="social-view">
-  <div class="hp-view-toggle hub-toggle" data-segmented role="group" aria-label="{{ i18n "socialViewLabel" }}">
-    <button type="button" class="hp-view-btn" data-switch-to="creator" aria-pressed="true">{{ i18n "socialByCreator" }}</button>
-    <button type="button" class="hp-view-btn" data-switch-to="platform" aria-pressed="false">{{ i18n "socialByPlatform" }}</button>
-  </div>
-
-  <div class="hub-groups" data-switch-view="creator">
+<div class="container">
+  <div class="hub-creators" data-switch-view="creator">
     {{- range $creator := $social.creators }}
     {{- with where $social.links "creator.id" $creator.id }}
-    <section class="hub-group" aria-labelledby="{{ $creator.id }}">
-      <div class="hub-group-head">
-        {{ with $creator.avatar }}<img class="hub-avatar" src="{{ strings.TrimPrefix "/" . | relURL }}" alt="" width="64" height="64">{{ end }}
-        <div>
-          <h2 class="hub-group-title" id="{{ $creator.id }}">{{ $creator.name }}</h2>
-          {{ with $creator.text }}<p class="hub-group-text">{{ . }}</p>{{ end }}
+    <article class="hub-card" aria-labelledby="{{ $creator.id }}">
+      {{- $banner := partial "img.html" (dict "src" ($creator.banner | default "") "widths" (slice 800 1280 1920)) }}
+      <div class="hub-banner">{{ if $creator.banner }}<img src="{{ $banner.src }}"{{ with $banner.srcset }} srcset="{{ . }}" sizes="(max-width: 1280px) 100vw, 1200px"{{ end }} alt="">{{ end }}</div>
+      <div class="hub-body">
+        <div class="hub-who">
+          {{ with $creator.avatar }}<img class="hub-avatar" src="{{ strings.TrimPrefix "/" . | relURL }}" alt="" width="112" height="112">{{ end }}
+          <h2 class="hub-name" id="{{ $creator.id }}">{{ $creator.name }}</h2>
+          {{ with $creator.text }}<p class="hub-text">{{ . }}</p>{{ end }}
         </div>
+        {{- if or $creator.videos $creator.highlights }}
+        <ul class="hub-media">
+          {{- range first 2 $creator.videos }}
+          <li>{{ partial "yt-video.html" . }}</li>
+          {{- else }}{{ range first 2 $creator.highlights }}
+          <li>
+            <a class="yt-video" href="{{ .page | relLangURL }}">
+              {{- $img := partial "img.html" (dict "src" .image "width" 320) }}
+              <span class="yt-thumb"><img src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}"{{ end }} alt="" loading="lazy" decoding="async" width="480" height="270"></span>
+              <span class="yt-video-title">{{ .title }} <span aria-hidden="true">→</span></span>
+            </a>
+          </li>
+          {{- end }}{{ end }}
+        </ul>
+        {{- end }}
       </div>
-      <ul class="hub-grid">
+      <ul class="hub-links">
         {{- range . }}
         <li>
-          <a class="yt-platform" style="--platform: {{ .platform.colour | safeCSS }}" href="{{ .href }}" target="_blank" rel="noopener">
-            <span class="yt-platform-icon">{{ partial "channel-icon.html" .platform.id }}</span>
-            <span class="yt-platform-name">{{ .platform.name }} <span aria-hidden="true">↗</span></span>
-            {{ with .label }}<span class="yt-platform-handle">{{ . }}</span>{{ end }}
-            {{ with .text }}<span class="yt-platform-text">{{ . }}</span>{{ end }}
+          <a class="hub-link hub-fill" style="{{ printf $fill .platform.colour (.platform.colour2 | default "var(--platform-deep)") | safeCSS }}" href="{{ .href }}" target="_blank" rel="noopener">
+            <span class="hub-link-icon">{{ partial "channel-icon.html" .platform.id }}</span>
+            <span class="hub-link-copy">
+              <span class="hub-link-name">{{ .name | default .platform.name }}</span>
+              {{ with .handle }}<span class="hub-link-handle">{{ . }}</span>{{ end }}
+              {{ with .text }}<span class="hub-link-text">{{ . }}</span>{{ end }}
+            </span>
+            <span class="hub-link-arrow" aria-hidden="true">↗</span>
           </a>
         </li>
         {{- end }}
       </ul>
-    </section>
+    </article>
     {{- end }}
     {{- end }}
   </div>
 
-  <div class="hub-groups" data-switch-view="platform" hidden>
+  <div class="hub-platforms" data-switch-view="platform" hidden>
     {{- range $platform := $social.platforms }}
     {{- with where $social.links "platform.id" $platform.id }}
-    <section class="hub-group" aria-labelledby="platform-{{ $platform.id }}" style="--platform: {{ $platform.colour | safeCSS }}">
-      <div class="hub-group-head">
-        <span class="yt-platform-icon hub-platform-icon">{{ partial "channel-icon.html" $platform.id }}</span>
-        <h2 class="hub-group-title" id="platform-{{ $platform.id }}">{{ $platform.name }}</h2>
+    <section class="hub-panel hub-fill" aria-labelledby="platform-{{ $platform.id }}" style="--count: {{ len . }}; {{ printf $fill $platform.colour ($platform.colour2 | default "var(--platform-deep)") | safeCSS }}">
+      <span class="hub-mark" aria-hidden="true">{{ partial "channel-icon.html" $platform.id }}</span>
+      <div class="hub-panel-head">
+        <span class="hub-panel-icon" aria-hidden="true">{{ partial "channel-icon.html" $platform.id }}</span>
+        <h2 class="hub-panel-title" id="platform-{{ $platform.id }}">{{ $platform.name }}</h2>
       </div>
-      <ul class="hub-grid">
+      <ul class="hub-members">
         {{- range . }}
         <li>
-          <a class="yt-platform" href="{{ .href }}" target="_blank" rel="noopener">
-            {{ with .creator.avatar }}<img class="hub-card-avatar" src="{{ strings.TrimPrefix "/" . | relURL }}" alt="" width="40" height="40" loading="lazy">{{ end }}
-            <span class="yt-platform-name">{{ .creator.name }} <span aria-hidden="true">↗</span></span>
-            {{ with .label }}<span class="yt-platform-handle">{{ . }}</span>{{ end }}
-            {{ with .text }}<span class="yt-platform-text">{{ . }}</span>{{ end }}
+          <a class="hub-member" href="{{ .href }}" target="_blank" rel="noopener">
+            <span class="hub-member-photo">
+              {{- $wide := .wide }}{{ with .image }}{{ $img := partial "img.html" (dict "src" . "widths" (slice 480 800 1280)) }}<img{{ if $wide }} class="is-wide"{{ end }} src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}" sizes="(max-width: 700px) 90vw, 400px"{{ end }} alt="" loading="lazy" decoding="async">{{ end -}}
+            </span>
+            {{ with .creator.avatar }}<img class="hub-member-avatar" src="{{ strings.TrimPrefix "/" . | relURL }}" alt="" width="56" height="56" loading="lazy">{{ end }}
+            <span class="hub-member-name">{{ .name | default .creator.name }}</span>
+            {{ with .handle }}<span class="hub-member-handle">{{ . }}</span>{{ end }}
+            {{ with .text }}<span class="hub-member-text">{{ . }}</span>{{ end }}
+            <span class="hub-member-go">{{ i18n (printf "social%s" (strings.FirstUpper ($platform.action | default "visit"))) }} <span aria-hidden="true">↗</span></span>
           </a>
         </li>
         {{- end }}
@@ -70,5 +104,6 @@
     {{- end }}
     {{- end }}
   </div>
+</div>
 </div>
 {{ end }}

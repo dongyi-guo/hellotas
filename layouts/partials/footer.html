@@ -16,8 +16,6 @@
         <a href="{{ "utas/" | relLangURL }}">{{ i18n "utas" }}</a>
         <a href="{{ "journey/step-3/" | relLangURL }}">{{ i18n "localCommunity" }}</a>
         <a href="{{ "events/" | relLangURL }}">{{ i18n "ictIndustry" }}</a>
-      </div>
-      <div class="footer-col">
         <a href="{{ with .Site.GetPage "/fun-fitness" }}{{ .RelPermalink }}{{ else }}{{ relURL "fun-fitness/" }}{{ end }}">{{ i18n "funTime" }}</a>
         <a href="{{ with .Site.GetPage "/happening" }}{{ .RelPermalink }}{{ else }}{{ relURL "happening/" }}{{ end }}">{{ i18n "happening" }}</a>
         {{- if site.Params.communityAPI }}

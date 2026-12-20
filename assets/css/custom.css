@@ -2358,7 +2358,7 @@ img.author-avatar {
 }
 
 .footer-brand { flex: 1 1 320px; max-width: 480px; }
-.footer-country { margin-top: 16px; font-size: 13px; line-height: 1.65; color: var(--text-mid); }
+.footer-country { margin-top: 36px; font-size: 13px; line-height: 1.65; color: var(--text-mid); }
 .footer-country-title { margin-bottom: 4px; font-size: 14px; font-weight: 700; color: var(--text-dark); }
 
 .footer-links {
@@ -2791,30 +2791,12 @@ main:has(> .page-home) + .site-footer {
 /* Homepage: sponsors (partials/sponsors.html, data/sponsors.yaml). --supporters-speed is the time for one full round. */
 .supporters {
   --supporters-gap: 80px;
-  --supporters-speed: 45s;
+  --supporters-speed: 52s;
   background: #FFFFFF;
   border-top: 1px solid var(--border);
   padding: 48px 0 56px;
 }
-.supporters-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 28px; }
-.supporters-title { font-size: 22px; font-weight: 800; }
-.supporters-pause {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  border: 0;
-  border-radius: 50%;
-  background: var(--brand-light);
-  color: var(--brand);
-  cursor: pointer;
-}
-.supporters-pause[hidden] { display: none; }
-.supporters-pause:hover { background: var(--brand); color: #FFFFFF; }
-.supporters-icon-play,
-.is-paused .supporters-icon-pause { display: none; }
-.is-paused .supporters-icon-play { display: inline; }
+.supporters-title { margin-bottom: 28px; font-size: 22px; font-weight: 800; }
 .supporters-window {
   display: flex;
   overflow: hidden;
@@ -2834,8 +2816,7 @@ main:has(> .page-home) + .site-footer {
   animation: supporters-roll var(--supporters-speed) linear infinite;
 }
 .supporters-window:hover .supporters-row,
-.supporters-window:focus-within .supporters-row,
-.is-paused .supporters-row { animation-play-state: paused; }
+.supporters-window:focus-within .supporters-row { animation-play-state: paused; }
 @keyframes supporters-roll { to { transform: translateX(-100%); } }
 .supporter { display: block; border-radius: 8px; transition: transform 0.2s; }
 .supporter:hover { transform: scale(1.04); }
@@ -2853,13 +2834,12 @@ main:has(> .page-home) + .site-footer {
   color: #000000;
 }
 @media (max-width: 768px) {
-  .supporters { --supporters-gap: 52px; --supporters-speed: 36s; padding: 40px 0 44px; }
+  .supporters { --supporters-gap: 52px; --supporters-speed: 42s; padding: 40px 0 44px; }
   .supporters-row { zoom: 0.8; }
 }
 @media (prefers-reduced-motion: reduce) {
   .supporters-row { flex: 1; flex-wrap: wrap; gap: 32px 56px; padding: 8px 0; animation: none; }
-  .supporters-row[aria-hidden],
-  .supporters-pause { display: none; }
+  .supporters-row[aria-hidden] { display: none; }
   .supporters-window { -webkit-mask-image: none; mask-image: none; }
 }
 
@@ -5714,27 +5694,92 @@ button[aria-busy="true"] { opacity: 0.6; cursor: progress; }
   .yt-more-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
-/* ===== Social page (layouts/_default/social.html). The tiles are .yt-platform above; --platform is the platform's colour. The classes say
-   "hub" because ad blockers hide buttons whose class says "social" ===== */
-.hub-toggle { margin-bottom: 28px; }
-.hub-groups { display: grid; gap: 28px; }
-.hub-groups[hidden] { display: none; }
-.hub-group { padding: 28px; border-radius: 20px; background: var(--tint-surface); box-shadow: var(--tint-shadow); }
-.hub-group-head { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
-.hub-avatar { flex: none; width: 64px; height: 64px; border-radius: 50%; border: 3px solid #FFFFFF; background: #FFFFFF; object-fit: cover; box-shadow: 0 4px 14px rgba(15, 23, 42, 0.12); }
-.hub-group-title { font-size: 22px; font-weight: 800; line-height: 1.25; color: var(--text-dark); }
-.hub-group-text { max-width: 760px; margin: 4px 0 0; font-size: 15px; line-height: 1.6; color: #334155; }
-.hub-platform-icon { flex: none; width: 48px; height: 48px; margin: 0; }
-.hub-platform-icon svg { width: 26px; height: 26px; }
-.hub-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(230px, 100%), 1fr)); gap: 14px; }
-.hub-card-avatar { width: 40px; height: 40px; margin-bottom: 8px; border-radius: 50%; background: #FFFFFF; object-fit: cover; }
-/* Inside a platform's group the tiles take the group's colour */
-.hub-group[style] .yt-platform { --platform: inherit; }
+/* ===== Social page (layouts/_default/social.html). Classes say "hub" because ad blockers hide buttons whose class says
+   "social". --platform and --platform-2 are the platform's colours, from data/social.yaml ===== */
+.hub-fill {
+  --platform-deep: color-mix(in srgb, var(--platform) 62%, #14061F);
+  background: linear-gradient(135deg, var(--platform), var(--platform-2));
+  color: #FFFFFF;
+}
+.hub-hero { padding: 56px 0; }
+.hub-hero-inner { display: flex; align-items: center; justify-content: space-between; gap: 48px; }
+.hub-hero .hero-sub { max-width: 620px; margin-bottom: 28px; }
+.hub-cloud { flex: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; width: 340px; }
+.hub-cloud span { display: flex; align-items: center; justify-content: center; width: 92px; height: 92px; border-radius: 26px; box-shadow: 0 14px 30px rgba(15, 23, 42, 0.2); transform: rotate(var(--tilt, -6deg)); }
+.hub-cloud span:nth-child(even) { --tilt: 7deg; margin-top: 14px; }
+.hub-cloud span:nth-child(3n) { --tilt: -3deg; }
+.hub-cloud svg { width: 46px; height: 46px; }
+@media (prefers-reduced-motion: no-preference) {
+  .hub-cloud span { animation: hub-float 5s ease-in-out infinite alternate; }
+  .hub-cloud span:nth-child(even) { animation-duration: 6.5s; animation-delay: -2s; }
+  .hub-cloud span:nth-child(3n) { animation-duration: 5.8s; animation-delay: -3.5s; }
+}
+@keyframes hub-float { to { transform: translateY(-12px) rotate(calc(var(--tilt, -6deg) * -0.6)); } }
+
+/* By Creator */
+.hub-creators { display: grid; gap: 36px; }
+.hub-creators[hidden], .hub-platforms[hidden] { display: none; }
+.hub-card { border-radius: 24px; overflow: hidden; background: #FFFFFF; box-shadow: var(--tint-shadow); }
+.hub-banner { height: clamp(110px, 16.5vw, 200px); background: var(--tint-surface); }
+.hub-banner img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 36%; }
+.hub-body { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 40px; padding: 0 32px; }
+.hub-avatar { position: relative; display: block; width: 112px; height: 112px; margin: -56px 0 14px; border: 5px solid #FFFFFF; border-radius: 50%; background: #FFFFFF; object-fit: cover; box-shadow: 0 6px 18px rgba(15, 23, 42, 0.16); }
+.hub-name { font-size: 28px; font-weight: 800; letter-spacing: -0.4px; line-height: 1.2; color: var(--text-dark); }
+.hub-text { margin: 12px 0 0; font-size: 16px; line-height: 1.65; color: #334155; }
+.hub-media { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.hub-links { list-style: none; margin: 0; padding: 28px 32px 32px; display: flex; flex-wrap: wrap; gap: 14px; }
+.hub-links li { flex: 1 1 300px; min-width: 0; }
+.hub-link { height: 100%; display: flex; align-items: center; gap: 14px; padding: 16px 18px; border-radius: 18px; transition: transform 0.2s, box-shadow 0.2s; }
+.hub-link:hover { transform: translateY(-3px); box-shadow: 0 12px 26px rgba(15, 23, 42, 0.24); color: #FFFFFF; }
+.hub-link-icon { flex: none; display: flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 15px; background: rgba(0, 0, 0, 0.2); transition: transform 0.25s; }
+.hub-link:hover .hub-link-icon { transform: rotate(-8deg) scale(1.08); }
+.hub-link-icon svg { width: 28px; height: 28px; }
+.hub-link-copy { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.hub-link-name { font-size: 17px; font-weight: 800; line-height: 1.3; }
+.hub-link-handle { font-size: 13px; font-weight: 600; overflow-wrap: anywhere; }
+.hub-link-text { margin-top: 4px; font-size: 13.5px; line-height: 1.45; }
+.hub-link-arrow { flex: none; font-size: 20px; font-weight: 700; }
+
+/* By Platform: a panel is as wide as it has channels (--count), and every row of panels fills the page */
+.hub-platforms { display: flex; flex-wrap: wrap; gap: 20px; }
+.hub-panel { position: relative; overflow: hidden; display: flex; flex-direction: column; flex: var(--count) 1 min(100%, calc(var(--count) * 215px + 40px)); min-width: 0; padding: 24px 20px 20px; border-radius: 24px; box-shadow: 0 16px 36px rgba(15, 23, 42, 0.18); }
+.hub-mark { position: absolute; top: -34px; right: -26px; opacity: 0.16; transform: rotate(14deg); pointer-events: none; transition: transform 0.6s; }
+.hub-panel:hover .hub-mark { transform: rotate(4deg) scale(1.08); }
+.hub-mark svg { display: block; width: 190px; height: 190px; }
+.hub-panel-head { position: relative; display: flex; align-items: center; gap: 14px; margin-bottom: 20px; }
+.hub-panel-icon { flex: none; display: flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 15px; background: #FFFFFF; color: var(--platform); }
+.hub-panel-icon svg { width: 30px; height: 30px; }
+.hub-panel-title { font-size: 28px; font-weight: 800; letter-spacing: -0.4px; line-height: 1.2; }
+.hub-members { position: relative; flex: 1; list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 14px; }
+.hub-members li { flex: 1 1 190px; min-width: 0; }
+.hub-member { height: 100%; display: flex; flex-direction: column; align-items: flex-start; padding: 0 16px 16px; border-radius: 18px; overflow: hidden; background: #FFFFFF; color: var(--text-dark); transition: transform 0.2s, box-shadow 0.2s; }
+.hub-member:hover { transform: translateY(-4px); box-shadow: 0 14px 28px rgba(0, 0, 0, 0.26); color: var(--text-dark); }
+.hub-member-photo { display: block; align-self: stretch; margin: 0 -16px; height: 136px; overflow: hidden; background: var(--brand-light); }
+.hub-member-photo img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 0.35s; }
+.hub-member-photo .is-wide { object-position: 74% 50%; } /* a banner: the people in it are right of the middle */
+.hub-member:hover .hub-member-photo img { transform: scale(1.06); }
+.hub-member-avatar { position: relative; width: 56px; height: 56px; margin-top: -28px; border: 3px solid #FFFFFF; border-radius: 50%; background: #FFFFFF; object-fit: cover; }
+.hub-member-name { margin-top: 8px; font-size: 16px; font-weight: 800; line-height: 1.3; }
+.hub-member-handle { font-size: 13px; color: var(--text-mid); overflow-wrap: anywhere; }
+.hub-member-text { margin-top: 6px; font-size: 13.5px; line-height: 1.5; color: #334155; }
+.hub-member-text { margin-bottom: 14px; }
+.hub-member-go { align-self: stretch; margin-top: auto; padding: 9px 14px; border-radius: 999px; background: var(--platform); color: #FFFFFF; font-size: 14px; font-weight: 700; text-align: center; }
+@media (max-width: 900px) {
+  .hub-hero-inner { flex-direction: column; align-items: flex-start; gap: 28px; }
+  .hub-cloud { order: -1; width: auto; gap: 12px; justify-content: flex-start; }
+  .hub-cloud span { width: 52px; height: 52px; border-radius: 15px; }
+  .hub-cloud span:nth-child(even) { margin-top: 0; }
+  .hub-cloud svg { width: 26px; height: 26px; }
+  .hub-body { grid-template-columns: minmax(0, 1fr); gap: 0; }
+}
 @media (max-width: 600px) {
-  .hub-group { padding: 20px 18px; }
-  .hub-group-head { align-items: flex-start; }
-  .hub-avatar { width: 52px; height: 52px; }
-  .hub-group-title { font-size: 19px; }
+  .hub-hero { padding: 36px 0 40px; }
+  .hub-body { padding: 0 18px; }
+  .hub-links { padding: 22px 18px 20px; }
+  .hub-avatar { width: 92px; height: 92px; margin-top: -46px; }
+  .hub-name, .hub-panel-title { font-size: 23px; }
+  .hub-media { gap: 12px; }
+  .hub-media .yt-play { width: 36px; height: 36px; margin: -18px 0 0 -18px; }
 }
 
 /* ===== UTAS Motorsport team page (layouts/utas/motorsport.html, issue #27), after Meyching Vong's draft ===== */

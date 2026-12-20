@@ -9,11 +9,13 @@
 # creators, in page order:
 #   name       the name, or one per language
 #   channels   true: include the channels in data/channels.yaml that have a url
-#   youtube    the creator's name in youtube-creators.yaml: brings the photo, the description, the YouTube channel and
-#              everything under "elsewhere"
-#   avatar     a picture under static/ (not needed with youtube)
+#   youtube    the creator's name in youtube-creators.yaml: brings the photo, the banner, the description, two videos, the
+#              YouTube channel and everything under "elsewhere"
+#   avatar     the round picture, a file under static/ (not needed with youtube)
+#   banner     the wide picture at the top of the card; also used for links without an image (not needed with youtube)
 #   text       one or two sentences about the creator (not needed with youtube)
-#   links      more links: { platform, href } and, if wanted, name, handle and text (each one text, or en/zh/ne)
+#   highlights two picture tiles next to the text, where creators with YouTube have videos: image, title, page (on this site)
+#   links      more links: { platform, href } and, if wanted, name, handle, text (each one text, or en/zh/ne) and image
 #                - platform: whatsapp
 #                  href: "https://chat.whatsapp.com/..."
 #                  handle: { en: "Group chat", zh: "群聊", ne: "समूह च्याट" }
@@ -21,10 +23,18 @@ creators:
   - name: { en: "ICT Futures in Tasmania", zh: "塔斯马尼亚 ICT Futures", ne: "ICT Futures in Tasmania" }
     channels: true
     avatar: "favicon.svg"
+    banner: "images/home/hero-tasict-awards-2026.jpg"
     text:
       en: "The channels run by this website's team, for everyone studying or thinking of studying ICT in Tasmania."
       zh: "由本网站团队运营的频道，欢迎所有正在塔斯马尼亚学习 ICT 或有此打算的人。"
       ne: "यस वेबसाइटको टोलीले चलाएका च्यानलहरू, Tasmania मा ICT पढिरहेका वा पढ्ने सोचमा रहेका सबैका लागि।"
+    highlights:
+      - image: "images/home/section-industry-event.png"
+        title: { en: "See what is happening this month", zh: "看看本月有什么活动", ne: "यो महिना के भइरहेको छ हेर्नुहोस्" }
+        page: "happening/"
+      - image: "images/home/section-community-workshop.png"
+        title: { en: "Look back at the events so far", zh: "回顾往期活动", ne: "अहिलेसम्मका कार्यक्रमहरू हेर्नुहोस्" }
+        page: "events/"
     links: []
   - name: "Meredith Castles"
     youtube: "Meredith Castles"
@@ -35,20 +45,22 @@ creators:
 
 # Platforms, in the order of "By Platform" (one without links is not shown). id is the name used for platform and icon
 # above and in the other two files; the glyph is in layouts/partials/channel-icon.html. A platform that is not listed
-# still appears, last, with a globe and the site's red.
+# still appears, last, with a globe and the site's red. colour fills the platform's panel and tiles (white text has to be
+# readable on it); colour2, if given, is the other end of the gradient. action is the word on the buttons: join, watch,
+# follow or visit.
 platforms:
-  - { id: discord, name: "Discord", colour: "#5865F2" }
-  - { id: whatsapp, name: "WhatsApp", colour: "#128C4B" }
-  - { id: youtube, name: "YouTube", colour: "#E60000" }
-  - { id: twitch, name: "Twitch", colour: "#9146FF" }
-  - { id: tiktok, name: "TikTok", colour: "#111111" }
-  - { id: instagram, name: "Instagram", colour: "#D62E67" }
-  - { id: facebook, name: "Facebook", colour: "#0866FF" }
-  - { id: linkedin, name: "LinkedIn", colour: "#0A66C2" }
-  - { id: github, name: "GitHub", colour: "#1F2328" }
-  - { id: x, name: "X", colour: "#111111" }
-  - { id: threads, name: "Threads", colour: "#111111" }
-  - { id: reddit, name: "Reddit", colour: "#D93A00" }
-  - { id: bilibili, name: "Bilibili", colour: "#008AC5" }
-  - { id: wechat, name: "WeChat", colour: "#078C43" }
-  - { id: website, name: "Website", colour: "#C8102E" }
+  - { id: discord, name: "Discord", colour: "#5865F2", action: join }
+  - { id: whatsapp, name: "WhatsApp", colour: "#128C4B", action: join }
+  - { id: youtube, name: "YouTube", colour: "#E60000", action: watch }
+  - { id: twitch, name: "Twitch", colour: "#9146FF", action: watch }
+  - { id: tiktok, name: "TikTok", colour: "#111111", colour2: "#5B1235", action: watch }
+  - { id: instagram, name: "Instagram", colour: "#D62E67", colour2: "#7A35B0", action: follow }
+  - { id: facebook, name: "Facebook", colour: "#0866FF", action: follow }
+  - { id: linkedin, name: "LinkedIn", colour: "#0A66C2", action: follow }
+  - { id: github, name: "GitHub", colour: "#1F2328", action: visit }
+  - { id: x, name: "X", colour: "#111111", action: follow }
+  - { id: threads, name: "Threads", colour: "#111111", action: follow }
+  - { id: reddit, name: "Reddit", colour: "#D93A00", action: follow }
+  - { id: bilibili, name: "Bilibili", colour: "#00719F", action: watch }
+  - { id: wechat, name: "WeChat", colour: "#078C43", action: follow }
+  - { id: website, name: "Website", colour: "#C8102E", action: visit }

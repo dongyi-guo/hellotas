@@ -78,17 +78,6 @@
     });
   }
 
-  // Homepage sponsors: the rolling itself is CSS; this is its pause button
-  function initSupporters(section) {
-    var button = section.querySelector('[data-supporters-pause]');
-    button.hidden = false;
-    button.addEventListener('click', function () {
-      var label = button.getAttribute(section.classList.toggle('is-paused') ? 'data-play' : 'data-pause');
-      button.setAttribute('aria-label', label);
-      button.title = label;
-    });
-  }
-
   // Auto-advance ring, shared by the photo carousels and the Happening page.
   // A small ring fills up over `delay` ms, then next() shows the next slide (the caller loops back to the first).
   // Clicking it pauses: it shows ⏸ until the pointer leaves, then ▶, and clicking ▶ plays again. reset() gives
@@ -1106,7 +1095,6 @@
   document.querySelectorAll('[data-series]').forEach(initSeries);
   document.querySelectorAll('[data-reader]').forEach(initReader);
   document.querySelectorAll('[data-switch]').forEach(initSwitch);
-  document.querySelectorAll('[data-supporters]').forEach(initSupporters);
   initLightbox();
   // After the deferred page scripts (happening.js builds its calendar toggle) have run
   document.addEventListener('DOMContentLoaded', function () {

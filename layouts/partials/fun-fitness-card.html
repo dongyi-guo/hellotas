@@ -59,18 +59,7 @@
       <p class="yt-text">{{ .text }}</p>
       <ul class="yt-videos">
         {{ range .videos }}
-        <li>
-          <a class="yt-video" href="https://www.youtube.com/watch?v={{ .id }}" target="_blank" rel="noopener">
-            <span class="yt-thumb">
-              {{- $img := partial "img.html" (dict "src" (printf "/images/fun-fitness/youtube-creators/video-%s.jpg" .id) "width" 320) }}
-              <img src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}"{{ end }} alt="" loading="lazy" decoding="async" width="480" height="270">
-              <span class="yt-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
-              <span class="yt-length">{{ .length }}</span>
-            </span>
-            <span class="yt-video-title">{{ .title }}</span>
-            <span class="yt-video-year">{{ .year }}</span>
-          </a>
-        </li>
+        <li>{{ partial "yt-video.html" . }}</li>
         {{ end }}
       </ul>
       <a class="btn-primary yt-visit" href="{{ .href }}" target="_blank" rel="noopener">{{ i18n "funFitnessVisitChannel" }} <span aria-hidden="true">↗</span><span class="sr-only">: {{ .name }}</span></a>

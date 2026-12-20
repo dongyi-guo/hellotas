@@ -13,6 +13,8 @@ intro:
 #   videos     two videos: YouTube id, title, length, year
 #   elsewhere  the creator's other channels, shown in a section of their own under the cards:
 #              icon (twitch, tiktok, instagram, youtube, discord), name, handle, href, text
+#              and image, the picture on the Social page (a still from one of the creator's videos); without it the
+#              banner is used
 creators:
   - name: "Lindsay Wells"
     href: "https://www.youtube.com/@LindsayWells"
@@ -57,6 +59,7 @@ creators:
         name: "Twitch"
         handle: "MeredithCastles"
         href: "https://www.twitch.tv/MeredithCastles"
+        image: "/images/fun-fitness/youtube-creators/video-d3YRBSLqdjY.jpg"
         text:
           en: "A weekly live science show: science basics through chat and video games."
           zh: "每周一次的直播科学节目：边聊天边玩游戏，学习科学基础。"
@@ -65,6 +68,7 @@ creators:
         name: "TikTok"
         handle: "@meredithcastles"
         href: "https://www.tiktok.com/@meredithcastles"
+        image: "/images/fun-fitness/youtube-creators/video-LXMeIxywjrg.jpg"
         text:
           en: "Short clips of haunted tech, weird science and the Tesla ghost experiments."
           zh: "“闹鬼”科技、奇怪科学和 Tesla 见鬼实验的短视频。"
@@ -73,6 +77,7 @@ creators:
         name: "Instagram"
         handle: "@meredithcastles"
         href: "https://www.instagram.com/meredithcastles/"
+        image: "/images/fun-fitness/youtube-creators/video-QcIMWImj6AM.jpg"
         text:
           en: "Photos and reels from the investigations and behind the scenes."
           zh: "调查现场和幕后花絮的照片与短视频。"
@@ -81,6 +86,7 @@ creators:
         name: "Doctor Meredith Plays"
         handle: "@DoctorMeredith_Plays"
         href: "https://www.youtube.com/@DoctorMeredith_Plays"
+        image: "/images/fun-fitness/youtube-creators/video-6W3h4Y5mY1s.jpg"
         text:
           en: "Gaming videos, full stream replays and side quests."
           zh: "游戏视频、完整直播回放和各种支线冒险。"

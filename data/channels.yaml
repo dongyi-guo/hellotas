@@ -1,10 +1,12 @@
 # Our channels, shown as icons in the header (and in the ☰ menu on phones), in this order.
 # Leave url empty until the account exists: the icon then opens a "coming soon" note instead of a link.
 # icon picks the glyph in layouts/partials/channel-icon.html.
-# Every channel with a url is also on the Social page (data/social.yaml), where handle and text (both optional) are shown.
+# Every channel with a url is also on the Social page (data/social.yaml), where handle, text and image
+# (all optional) are shown.
 - icon: discord
   name: Discord
   url: "https://discord.gg/TAtXntsbj9"
+  image: "images/home/section-community-workshop.png"
   handle: { en: "Community server", zh: "社区服务器", ne: "समुदाय सर्भर" }
   text:
     en: "Meet other ICT students, ask questions and hear what is on."
