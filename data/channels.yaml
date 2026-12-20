@@ -1,9 +1,15 @@
 # Our channels, shown as icons in the header (and in the ☰ menu on phones), in this order.
 # Leave url empty until the account exists: the icon then opens a "coming soon" note instead of a link.
 # icon picks the glyph in layouts/partials/channel-icon.html.
+# Every channel with a url is also on the Social page (data/social.yaml), where handle and text (both optional) are shown.
 - icon: discord
   name: Discord
   url: "https://discord.gg/TAtXntsbj9"
+  handle: { en: "Community server", zh: "社区服务器", ne: "समुदाय सर्भर" }
+  text:
+    en: "Meet other ICT students, ask questions and hear what is on."
+    zh: "认识其他 ICT 同学，提问交流，了解最新活动。"
+    ne: "अन्य ICT विद्यार्थीहरूलाई भेट्नुहोस्, प्रश्न सोध्नुहोस् र के भइरहेको छ थाहा पाउनुहोस्।"
 - icon: youtube
   name: YouTube
   url: ""

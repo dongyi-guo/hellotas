@@ -12,7 +12,7 @@ speakers:
     role: { en: "Web Developer, Australian Antarctic Division", zh: "Australian Antarctic Division 网页开发者", ne: "Australian Antarctic Division का वेब डेभलपर" }
   - name: "Yuba Raj Panta"
     role: { en: "Senior SRE/DevOps Engineer, PageUp", zh: "PageUp 高级 SRE/DevOps 工程师", ne: "PageUp का वरिष्ठ SRE/DevOps इन्जिनियर" }
-organisers: ["Roshani Ghimire"]
+organisers: ["Roshani Ghimire", "Sachin Kharel"]
 location: "Room 132, Centenary Building, UTAS Sandy Bay"
 cost:
   en: "RSVP via GDG Hobart"

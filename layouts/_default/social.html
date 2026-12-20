@@ -1,0 +1,74 @@
+{{- /*
+  Social page (/social/, data/social.yaml): the same links in two views, "By Creator" and "By Platform". Both are made
+  from the one list in partials/social-links.html. The switch is initSwitch in assets/js/carousel.js; without it the
+  creators are shown. Nothing links to this page yet: it is out of the sitemap and search results (front matter).
+*/ -}}
+{{ define "main" }}
+{{- $social := partial "social-links.html" .Language.Lang -}}
+<section class="hero-section">
+  <div class="container">
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="hero-sub">{{ . }}</p>{{ end }}
+  </div>
+</section>
+
+<div class="container hub-page" data-switch="social-view">
+  <div class="hp-view-toggle hub-toggle" data-segmented role="group" aria-label="{{ i18n "socialViewLabel" }}">
+    <button type="button" class="hp-view-btn" data-switch-to="creator" aria-pressed="true">{{ i18n "socialByCreator" }}</button>
+    <button type="button" class="hp-view-btn" data-switch-to="platform" aria-pressed="false">{{ i18n "socialByPlatform" }}</button>
+  </div>
+
+  <div class="hub-groups" data-switch-view="creator">
+    {{- range $creator := $social.creators }}
+    {{- with where $social.links "creator.id" $creator.id }}
+    <section class="hub-group" aria-labelledby="{{ $creator.id }}">
+      <div class="hub-group-head">
+        {{ with $creator.avatar }}<img class="hub-avatar" src="{{ strings.TrimPrefix "/" . | relURL }}" alt="" width="64" height="64">{{ end }}
+        <div>
+          <h2 class="hub-group-title" id="{{ $creator.id }}">{{ $creator.name }}</h2>
+          {{ with $creator.text }}<p class="hub-group-text">{{ . }}</p>{{ end }}
+        </div>
+      </div>
+      <ul class="hub-grid">
+        {{- range . }}
+        <li>
+          <a class="yt-platform" style="--platform: {{ .platform.colour | safeCSS }}" href="{{ .href }}" target="_blank" rel="noopener">
+            <span class="yt-platform-icon">{{ partial "channel-icon.html" .platform.id }}</span>
+            <span class="yt-platform-name">{{ .platform.name }} <span aria-hidden="true">↗</span></span>
+            {{ with .label }}<span class="yt-platform-handle">{{ . }}</span>{{ end }}
+            {{ with .text }}<span class="yt-platform-text">{{ . }}</span>{{ end }}
+          </a>
+        </li>
+        {{- end }}
+      </ul>
+    </section>
+    {{- end }}
+    {{- end }}
+  </div>
+
+  <div class="hub-groups" data-switch-view="platform" hidden>
+    {{- range $platform := $social.platforms }}
+    {{- with where $social.links "platform.id" $platform.id }}
+    <section class="hub-group" aria-labelledby="platform-{{ $platform.id }}" style="--platform: {{ $platform.colour | safeCSS }}">
+      <div class="hub-group-head">
+        <span class="yt-platform-icon hub-platform-icon">{{ partial "channel-icon.html" $platform.id }}</span>
+        <h2 class="hub-group-title" id="platform-{{ $platform.id }}">{{ $platform.name }}</h2>
+      </div>
+      <ul class="hub-grid">
+        {{- range . }}
+        <li>
+          <a class="yt-platform" href="{{ .href }}" target="_blank" rel="noopener">
+            {{ with .creator.avatar }}<img class="hub-card-avatar" src="{{ strings.TrimPrefix "/" . | relURL }}" alt="" width="40" height="40" loading="lazy">{{ end }}
+            <span class="yt-platform-name">{{ .creator.name }} <span aria-hidden="true">↗</span></span>
+            {{ with .label }}<span class="yt-platform-handle">{{ . }}</span>{{ end }}
+            {{ with .text }}<span class="yt-platform-text">{{ . }}</span>{{ end }}
+          </a>
+        </li>
+        {{- end }}
+      </ul>
+    </section>
+    {{- end }}
+    {{- end }}
+  </div>
+</div>
+{{ end }}

@@ -1,0 +1,36 @@
+# Sponsors on the homepage: their logos roll to the left in this order, and each one links to the sponsor's site.
+# To add one, put the logo in static/images/supporters/ and add an entry here. The look and the speed are .supporters in
+# custom.css; folder and classes say "supporters" because ad blockers tend to hide what is called "sponsors".
+#   name           read out by screen readers and shown when the pointer rests on the logo
+#   url            the sponsor's site
+#   logo           the file under static/ (SVG, or a PNG with a transparent background)
+#   width, height  the size it is shown at, in pixels; keep the file's proportions
+#   text           only for a sponsor without a logo of its own: this text, in the UTAS typeface (Montserrat), becomes
+#                  the logo, with the logo file as the mark at its top right corner. Change the words here; the look is
+#                  .supporter-lockup in custom.css
+- name: "School of ICT, University of Tasmania"
+  url: "https://www.utas.edu.au/ict"
+  text: "School of ICT"
+  logo: "images/supporters/utas-lion.svg"
+  width: 69
+  height: 56
+- name: "University of Tasmania"
+  url: "https://www.utas.edu.au/"
+  logo: "images/supporters/utas.svg"
+  width: 267
+  height: 56
+- name: "Tasmanian University Student Association (TUSA)"
+  url: "https://tusa.org.au/"
+  logo: "images/supporters/tusa.svg"
+  width: 165
+  height: 48
+- name: "TUSA Food Hub"
+  url: "https://tusa.org.au/food-hub/"
+  logo: "images/supporters/tusa-food-hub.png"
+  width: 198
+  height: 76
+- name: "EightyOptions"
+  url: "https://www.eightyoptions.com.au/"
+  logo: "images/supporters/eightyoptions.png"
+  width: 199
+  height: 52

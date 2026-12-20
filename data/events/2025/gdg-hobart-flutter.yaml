@@ -12,7 +12,7 @@ speakers:
     role: { en: "Lecturer in ICT, University of Tasmania", zh: "塔斯马尼亚大学 ICT 讲师", ne: "University of Tasmania मा ICT लेक्चरर" }
   - name: "Luke Moody"
     role: { en: "Founder, Cleer Consulting", zh: "Cleer Consulting 创始人", ne: "Cleer Consulting का संस्थापक" }
-organisers: ["Roshani Ghimire", "Yu Wang"]
+organisers: ["Roshani Ghimire", "Yu Wang", "Sachin Kharel"]
 location: "Room 134, Centenary Building, UTAS Sandy Bay"
 cost:
   en: "RSVP via GDG Hobart"

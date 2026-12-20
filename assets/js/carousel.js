@@ -54,9 +54,9 @@
     if (window.ResizeObserver) new ResizeObserver(place).observe(group);
   }
 
-  // Cards / List switch on a section ([data-switch="storage key"]): buttons [data-switch-to="cards"|"list"] show the
-  // matching [data-switch-view] blocks and hide the others; the choice is remembered on this device. Without this
-  // script the views the HTML leaves visible stay as they are (cards on the GDG Hobart page).
+  // View switch on a section ([data-switch="storage key"]): buttons [data-switch-to="cards"], "list"… show the matching
+  // [data-switch-view] blocks and hide the others; the choice is remembered on this device. Without this script the
+  // views the HTML leaves visible stay as they are (cards on the GDG Hobart page, creators on the Social page).
   function initSwitch(section) {
     var key = section.getAttribute('data-switch');
     var buttons = section.querySelectorAll('[data-switch-to]');
@@ -67,7 +67,7 @@
     }
     var start = null;
     try { start = localStorage.getItem(key); } catch (err) { /* private mode */ }
-    if (start === 'list' || start === 'cards') set(start);
+    buttons.forEach(function (b) { if (b.getAttribute('data-switch-to') === start) set(start); });
     buttons.forEach(function (b) {
       b.addEventListener('click', function () {
         var value = b.getAttribute('data-switch-to');
@@ -75,6 +75,17 @@
         transition(function () { set(value); });
         try { localStorage.setItem(key, value); } catch (err) { /* private mode */ }
       });
+    });
+  }
+
+  // Homepage sponsors: the rolling itself is CSS; this is its pause button
+  function initSupporters(section) {
+    var button = section.querySelector('[data-supporters-pause]');
+    button.hidden = false;
+    button.addEventListener('click', function () {
+      var label = button.getAttribute(section.classList.toggle('is-paused') ? 'data-play' : 'data-pause');
+      button.setAttribute('aria-label', label);
+      button.title = label;
     });
   }
 
@@ -1095,6 +1106,7 @@
   document.querySelectorAll('[data-series]').forEach(initSeries);
   document.querySelectorAll('[data-reader]').forEach(initReader);
   document.querySelectorAll('[data-switch]').forEach(initSwitch);
+  document.querySelectorAll('[data-supporters]').forEach(initSupporters);
   initLightbox();
   // After the deferred page scripts (happening.js builds its calendar toggle) have run
   document.addEventListener('DOMContentLoaded', function () {

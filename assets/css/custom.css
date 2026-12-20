@@ -2357,6 +2357,10 @@ img.author-avatar {
   margin: 0 0 8px;
 }
 
+.footer-brand { flex: 1 1 320px; max-width: 480px; }
+.footer-country { margin-top: 16px; font-size: 13px; line-height: 1.65; color: var(--text-mid); }
+.footer-country-title { margin-bottom: 4px; font-size: 14px; font-weight: 700; color: var(--text-dark); }
+
 .footer-links {
   display: flex;
   gap: 56px;
@@ -2382,7 +2386,7 @@ img.author-avatar {
 }
 
 /* ===== Homepage ===== */
-.page-home .site-footer {
+main:has(> .page-home) + .site-footer {
   margin-top: 0;
 }
 
@@ -2784,34 +2788,79 @@ img.author-avatar {
   }
 }
 
-/* Homepage: sources & acknowledgements (issue #20) */
-.home-sources {
+/* Homepage: sponsors (partials/sponsors.html, data/sponsors.yaml). --supporters-speed is the time for one full round. */
+.supporters {
+  --supporters-gap: 80px;
+  --supporters-speed: 45s;
   background: #FFFFFF;
   border-top: 1px solid var(--border);
   padding: 48px 0 56px;
 }
-
-.home-sources-title {
-  font-size: 22px;
-  font-weight: 800;
-  margin-bottom: 12px;
-}
-
-.home-sources-text {
-  font-size: 14px;
-  color: var(--text-mid);
-  line-height: 1.6;
-  margin-bottom: 6px;
-}
-
-.home-sources-text a {
+.supporters-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 28px; }
+.supporters-title { font-size: 22px; font-weight: 800; }
+.supporters-pause {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--brand-light);
   color: var(--brand);
-  font-weight: 600;
-  word-break: break-word;
+  cursor: pointer;
 }
-
-.home-sources-text a:hover {
-  text-decoration: underline;
+.supporters-pause[hidden] { display: none; }
+.supporters-pause:hover { background: var(--brand); color: #FFFFFF; }
+.supporters-icon-play,
+.is-paused .supporters-icon-pause { display: none; }
+.is-paused .supporters-icon-play { display: inline; }
+.supporters-window {
+  display: flex;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+}
+.supporters-row {
+  flex: none;
+  min-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: var(--supporters-gap);
+  margin: 0;
+  padding: 8px var(--supporters-gap) 8px 0;
+  list-style: none;
+  animation: supporters-roll var(--supporters-speed) linear infinite;
+}
+.supporters-window:hover .supporters-row,
+.supporters-window:focus-within .supporters-row,
+.is-paused .supporters-row { animation-play-state: paused; }
+@keyframes supporters-roll { to { transform: translateX(-100%); } }
+.supporter { display: block; border-radius: 8px; transition: transform 0.2s; }
+.supporter:hover { transform: scale(1.04); }
+.supporter img { display: block; max-width: none; }
+/* A name set as a logo, after the UTAS lockup: the words on the left, the lion at the top right corner */
+.supporter-lockup { display: flex; align-items: flex-start; gap: 10px; }
+.supporter-lockup-text {
+  align-self: flex-end;
+  font-family: "Montserrat", sans-serif;
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  line-height: 1;
+  white-space: nowrap;
+  color: #000000;
+}
+@media (max-width: 768px) {
+  .supporters { --supporters-gap: 52px; --supporters-speed: 36s; padding: 40px 0 44px; }
+  .supporters-row { zoom: 0.8; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .supporters-row { flex: 1; flex-wrap: wrap; gap: 32px 56px; padding: 8px 0; animation: none; }
+  .supporters-row[aria-hidden],
+  .supporters-pause { display: none; }
+  .supporters-window { -webkit-mask-image: none; mask-image: none; }
 }
 
 .page-simple {
@@ -5663,6 +5712,29 @@ button[aria-busy="true"] { opacity: 0.6; cursor: progress; }
 @media (max-width: 480px) {
   .yt-more { padding: 18px; }
   .yt-more-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ===== Social page (layouts/_default/social.html). The tiles are .yt-platform above; --platform is the platform's colour. The classes say
+   "hub" because ad blockers hide buttons whose class says "social" ===== */
+.hub-toggle { margin-bottom: 28px; }
+.hub-groups { display: grid; gap: 28px; }
+.hub-groups[hidden] { display: none; }
+.hub-group { padding: 28px; border-radius: 20px; background: var(--tint-surface); box-shadow: var(--tint-shadow); }
+.hub-group-head { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
+.hub-avatar { flex: none; width: 64px; height: 64px; border-radius: 50%; border: 3px solid #FFFFFF; background: #FFFFFF; object-fit: cover; box-shadow: 0 4px 14px rgba(15, 23, 42, 0.12); }
+.hub-group-title { font-size: 22px; font-weight: 800; line-height: 1.25; color: var(--text-dark); }
+.hub-group-text { max-width: 760px; margin: 4px 0 0; font-size: 15px; line-height: 1.6; color: #334155; }
+.hub-platform-icon { flex: none; width: 48px; height: 48px; margin: 0; }
+.hub-platform-icon svg { width: 26px; height: 26px; }
+.hub-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(230px, 100%), 1fr)); gap: 14px; }
+.hub-card-avatar { width: 40px; height: 40px; margin-bottom: 8px; border-radius: 50%; background: #FFFFFF; object-fit: cover; }
+/* Inside a platform's group the tiles take the group's colour */
+.hub-group[style] .yt-platform { --platform: inherit; }
+@media (max-width: 600px) {
+  .hub-group { padding: 20px 18px; }
+  .hub-group-head { align-items: flex-start; }
+  .hub-avatar { width: 52px; height: 52px; }
+  .hub-group-title { font-size: 19px; }
 }
 
 /* ===== UTAS Motorsport team page (layouts/utas/motorsport.html, issue #27), after Meyching Vong's draft ===== */

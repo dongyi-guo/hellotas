@@ -112,13 +112,6 @@
     </div>
   </section>
 
-
-  <section class="home-sources" aria-labelledby="home-sources-title">
-    <div class="container">
-      <h2 class="home-sources-title" id="home-sources-title">{{ i18n "homeSourcesTitle" }}</h2>
-      <p class="home-sources-text">{{ i18n "homeSourcesIntro" }}</p>
-      <p class="home-sources-text">{{ i18n "homeSourcesIctLead" }} <a href="https://www.utas.edu.au/ict" target="_blank" rel="noopener">https://www.utas.edu.au/ict</a></p>
-    </div>
-  </section>
+  {{ partial "sponsors.html" . }}
 </div>
 {{ end }}

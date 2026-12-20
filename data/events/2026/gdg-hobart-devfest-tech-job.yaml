@@ -10,7 +10,7 @@ host: "GDG Hobart"
 speakers:
   - name: "Geshan Manandhar"
     role: { en: "Technical Lead, Safewill", zh: "Safewill 技术负责人", ne: "Safewill का प्राविधिक प्रमुख" }
-organisers: ["Roshani Ghimire"]
+organisers: ["Roshani Ghimire", "Sachin Kharel"]
 location:
   en: "Room 132, Centenary Building, UTAS Sandy Bay"
   zh: "UTAS Sandy Bay校区Centenary Building 132室"

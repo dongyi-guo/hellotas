@@ -1,0 +1,54 @@
+# The Social page (/social/): every social link of the School of ICT's community, once. The page groups the same links
+# "By Creator" and "By Platform", so a link added in one place appears in both views.
+#
+# Where to add a link:
+#   ICT Futures in Tasmania, also in the header's menu    data/channels.yaml (fill in the url)
+#   a creator on the Fun & Fitness page                   "elsewhere" in data/fun_fitness/fun/youtube-creators.yaml
+#   only on the Social page                               "links" of the creator below
+#
+# creators, in page order:
+#   name       the name, or one per language
+#   channels   true: include the channels in data/channels.yaml that have a url
+#   youtube    the creator's name in youtube-creators.yaml: brings the photo, the description, the YouTube channel and
+#              everything under "elsewhere"
+#   avatar     a picture under static/ (not needed with youtube)
+#   text       one or two sentences about the creator (not needed with youtube)
+#   links      more links: { platform, href } and, if wanted, name, handle and text (each one text, or en/zh/ne)
+#                - platform: whatsapp
+#                  href: "https://chat.whatsapp.com/..."
+#                  handle: { en: "Group chat", zh: "群聊", ne: "समूह च्याट" }
+creators:
+  - name: { en: "ICT Futures in Tasmania", zh: "塔斯马尼亚 ICT Futures", ne: "ICT Futures in Tasmania" }
+    channels: true
+    avatar: "favicon.svg"
+    text:
+      en: "The channels run by this website's team, for everyone studying or thinking of studying ICT in Tasmania."
+      zh: "由本网站团队运营的频道，欢迎所有正在塔斯马尼亚学习 ICT 或有此打算的人。"
+      ne: "यस वेबसाइटको टोलीले चलाएका च्यानलहरू, Tasmania मा ICT पढिरहेका वा पढ्ने सोचमा रहेका सबैका लागि।"
+    links: []
+  - name: "Meredith Castles"
+    youtube: "Meredith Castles"
+    links: []
+  - name: "Lindsay Wells"
+    youtube: "Lindsay Wells"
+    links: []
+
+# Platforms, in the order of "By Platform" (one without links is not shown). id is the name used for platform and icon
+# above and in the other two files; the glyph is in layouts/partials/channel-icon.html. A platform that is not listed
+# still appears, last, with a globe and the site's red.
+platforms:
+  - { id: discord, name: "Discord", colour: "#5865F2" }
+  - { id: whatsapp, name: "WhatsApp", colour: "#128C4B" }
+  - { id: youtube, name: "YouTube", colour: "#E60000" }
+  - { id: twitch, name: "Twitch", colour: "#9146FF" }
+  - { id: tiktok, name: "TikTok", colour: "#111111" }
+  - { id: instagram, name: "Instagram", colour: "#D62E67" }
+  - { id: facebook, name: "Facebook", colour: "#0866FF" }
+  - { id: linkedin, name: "LinkedIn", colour: "#0A66C2" }
+  - { id: github, name: "GitHub", colour: "#1F2328" }
+  - { id: x, name: "X", colour: "#111111" }
+  - { id: threads, name: "Threads", colour: "#111111" }
+  - { id: reddit, name: "Reddit", colour: "#D93A00" }
+  - { id: bilibili, name: "Bilibili", colour: "#008AC5" }
+  - { id: wechat, name: "WeChat", colour: "#078C43" }
+  - { id: website, name: "Website", colour: "#C8102E" }

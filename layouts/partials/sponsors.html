@@ -1,0 +1,34 @@
+{{- /* Homepage sponsors (data/sponsors.yaml): the logos roll to the left without end. The row is printed twice, so the
+     second copy follows the first without a gap; the copy is hidden from screen readers and the keyboard. It stops under
+     the pointer, when a logo has keyboard focus, and with the pause button ([data-supporters] in carousel.js). People who
+     prefer reduced motion get one still row. */ -}}
+{{- with hugo.Data.sponsors }}
+<section class="supporters" aria-labelledby="supporters-title" data-supporters>
+  <div class="container">
+    <div class="supporters-head">
+      <h2 class="supporters-title" id="supporters-title">{{ i18n "sponsorsTitle" }}</h2>
+      <button type="button" class="supporters-pause" data-supporters-pause data-pause="{{ i18n "sponsorsPause" }}" data-play="{{ i18n "sponsorsPlay" }}" aria-label="{{ i18n "sponsorsPause" }}" title="{{ i18n "sponsorsPause" }}" hidden>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path class="supporters-icon-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="supporters-icon-play" d="M8 5v14l11-7z"/></svg>
+      </button>
+    </div>
+    <div class="supporters-window">
+      {{- $items := . }}
+      {{- range $copy := slice false true }}
+      <ul class="supporters-row"{{ if $copy }} aria-hidden="true"{{ end }}>
+        {{- range $items }}
+        <li>
+          <a class="supporter" href="{{ .url }}" target="_blank" rel="noopener" title="{{ .name }}"{{ if $copy }} tabindex="-1"{{ end }}>
+            {{- if .text }}
+            <span class="supporter-lockup"><span class="supporter-lockup-text" aria-hidden="true">{{ .text }}</span><img src="{{ .logo | relURL }}" alt="{{ .name }}" width="{{ .width }}" height="{{ .height }}"></span>
+            {{- else }}
+            <img src="{{ .logo | relURL }}" alt="{{ .name }}" width="{{ .width }}" height="{{ .height }}">
+            {{- end }}
+          </a>
+        </li>
+        {{- end }}
+      </ul>
+      {{- end }}
+    </div>
+  </div>
+</section>
+{{- end }}
